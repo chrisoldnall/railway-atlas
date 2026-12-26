@@ -50,15 +50,13 @@ async function start() {
         weight: historical ? 7 : 4,
         dashArray: historical ? "10 7" : null,
       },
-    })
-      .bindTooltip(title(p.name))
-      .addTo(map);
+    }).bindTooltip(title(p.name));
     layers.addLayer(line);
     const label = document.createElement("label"),
       toggle = document.createElement("input");
     toggle.type = "checkbox";
     toggle.checked = true;
-    toggle.onchange = () => (toggle.checked ? line.addTo(map) : line.remove());
+    toggle.onchange = () => (toggle.checked ? line.addTo(map).bringToBack() : line.remove());
     label.style.color = color;
     label.append(toggle, p.name + " · " + p.period);
     el("routes").append(label);
@@ -87,7 +85,7 @@ async function start() {
       weight: 2,
       fillOpacity: 1,
       fillColor: colours[p.status],
-    }).addTo(map);
+    });
     marker.bindPopup(
       title(p.name + " · " + p.status + (p.note ? " — " + p.note : "")),
     );
@@ -107,7 +105,9 @@ async function start() {
     map.closePopup();
     map.fitBounds(layers.getBounds(), { padding: [24, 24], maxZoom: 16 });
   };
+  // Initialise the viewport before Leaflet clips any SVG paths.
   el("fit").onclick();
+  layers.addTo(map);
 }
 start().catch((e) => {
   console.error(e);
