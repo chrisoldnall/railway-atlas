@@ -12,7 +12,7 @@ python3 build.py
 python3 -m http.server 8000 --directory _site
 ```
 
-Open [the atlas](http://localhost:8000/) or [the Liverpool explorer](http://localhost:8000/regions/liverpool/). The Python build uses only the standard library. Rebuild after editing. The build replaces the ignored _site directory. The shared map uses vendored Leaflet and online OpenStreetMap tiles. The Liverpool explorer has its own cached basemap.
+Open [the atlas](http://localhost:8000/), [the Liverpool guide](http://localhost:8000/regions/liverpool/) or [the map explorer](http://localhost:8000/regions/liverpool/explorer.html). The Python build uses only the standard library. Rebuild after editing. The build replaces the ignored _site directory. The shared map uses vendored Leaflet and online OpenStreetMap tiles. The Liverpool explorer has its own cached basemap.
 
 ## Add a region
 

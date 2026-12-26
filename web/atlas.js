@@ -445,7 +445,7 @@ async function start() {
   el("dismiss").onclick = () => el("about").close();
   new ResizeObserver(() => map.invalidateSize()).observe(el("map"));
 }
-start().catch((error) => {
+if (!document.querySelector("article[data-chapter]")) start().catch((error) => {
   console.error(error);
   el("message").textContent = "Map unavailable. Refresh to retry.";
 });

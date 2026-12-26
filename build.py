@@ -82,6 +82,9 @@ def build(root=ROOT):
                             raise ValueError(f'Invalid survey tile: {name}')
                         (target / 'assets' / name).write_bytes(archive.read(name))
                 (target / 'network.json').write_text(json.dumps(liverpool.network(sites, routes)))
+                import guide
+                (target / "index.html").rename(target / "explorer.html")
+                guide.build(target)
         catalogue.append(meta)
     (out / 'regions.json').write_text(json.dumps(catalogue, indent=2))
     print(f'Built {len(catalogue)} region(s) in {out}')
