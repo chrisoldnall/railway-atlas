@@ -1,5 +1,6 @@
 """The four Liverpool walks through the atlas, rendered as standalone pages."""
 from html import escape
+from plates import archive, engineering
 
 sources = {
     'Exchange station history': 'https://en.wikipedia.org/wiki/Liverpool_Exchange_railway_station',
@@ -89,16 +90,16 @@ def build(folder):
         next_title = nxt[3] if nxt else 'Explore the full atlas'
         (folder/f'{slug}.html').write_text(f'''<!doctype html>
 <html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} · Railway Atlas</title><link rel="stylesheet" href="../../vendor/leaflet.css"><link rel="stylesheet" href="../../guide.css">
+<title>{title} · Railway Atlas</title><link rel="stylesheet" href="../../vendor/leaflet.css"><link rel="stylesheet" href="../../guide.css?v=5">
 <header><a href="../../?region=liverpool">← Railway Atlas</a><a href="explorer.html">Map explorer ↗</a></header>
 <main><nav aria-label="Chapters">{nav}</nav>
 <article data-chapter="{i}"><aside>Liverpool &amp; Merseyside &nbsp; / &nbsp; Chapter 0{i+1}</aside>
 <h1>{title}</h1><p class="intro">{intro}</p>
 <section><div id="map" aria-label="Interactive route map"></div><div id="points"></div>
 <p id="caption">{caption} Routes are reconstructed on a modern map.</p></section>
-<h2>{h1}</h2><p>{a}</p><h2>{h2}</h2><p>{b}</p>
+<h2>{h1}</h2><p>{a}</p>{archive(i)}<h2>{h2}</h2><p>{b}</p>
 <div class="pair">{diagram(d1)}{diagram(d2)}</div>
-<h2>{h3}</h2><p>{c}</p>
+<h2>{h3}</h2><p>{c}</p>{engineering(i)}
 <footer>Sources and further reading<ul>{links}</ul></footer>
 <a class="next" href="{forward}">{next_title} →</a></article></main>
 <script src="../../vendor/leaflet.js"></script><script src="../../atlas.js?v=4"></script><script src="../../guide.js"></script></html>''', encoding='utf8')
