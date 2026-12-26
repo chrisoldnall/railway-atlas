@@ -1,0 +1,17 @@
+{
+  "name": "Liverpool & Merseyside",
+  "description": "Trace the routes from Exchange and Central High Level alongside today’s Northern Line.",
+  "story": "How Liverpool joined its railways",
+  "osm": {
+    "bbox": [
+      -2.998,
+      53.401,
+      -2.976,
+      53.42
+    ],
+    "refs": [
+      "HXS1",
+      "HXS2"
+    ]
+  }
+}

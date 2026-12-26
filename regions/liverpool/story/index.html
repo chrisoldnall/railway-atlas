@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Liverpool Exchange and the Link tunnel</title
+  ><link rel="stylesheet" href="style.css" />
+  <body><a href="../../?region=liverpool">← Railway Atlas</a>
+    <div id="merseyex">
+      <h2>How Liverpool joined its railways</h2>
+      <div class="bar">
+        <button class="btn" aria-pressed="true">City centre</button
+        ><button class="btn" aria-pressed="false">Network</button
+        ><button class="btn" aria-pressed="false">Exchange</button>
+      </div>
+      <label class="form-label"
+        >Railway era
+        <select id="era" class="form-select">
+          <option>Then and now</option>
+          <option>Historic termini</option>
+          <option>1977 · Link tunnel</option>
+          <option>1978 · Garston</option>
+          <option>1983 · Hunts Cross</option>
+          <option>Today</option>
+        </select></label
+      >
+      <div class="bar text-small">
+        <span><span style="color: #c55e00">━━</span> Exchange</span
+        ><span><span style="color: #0077ed">━━</span> Central High Level</span
+        ><span><span style="color: #ea345d">━━</span> Northern Line</span>
+      </div>
+      <div class="bar text-small">
+        <span><span style="color: #008054">●</span> Open today</span
+        ><span><span style="color: #c36a00">●</span> Remains</span
+        ><span><span style="color: #9239cc">●</span> Demolished</span
+        ><span><span style="color: #677183">●</span> Unconfirmed</span>
+      </div>
+      <div class="maparea">
+        <canvas
+          role="img"
+          aria-label="Liverpool Exchange, Central High Level and the Northern Line Link tunnel"
+        ></canvas>
+        <div class="zoom">
+          <button class="btn" aria-label="Zoom in">＋</button
+          ><button class="btn" aria-label="Zoom out">−</button
+          ><button class="btn" aria-label="Fit route">Fit</button>
+        </div>
+        <div class="credit text-small">
+          © OpenStreetMap · OpenFreeMap · NLS
+        </div>
+      </div>
+      <label class="form-label"
+        >Follow route<select class="form-select" id="branch">
+          <option>Historic · Lord Street</option>
+          <option>Northern · Southport</option>
+          <option>Northern · Ormskirk</option>
+          <option>Northern · Headbolt Lane</option>
+        </select></label
+      >
+      <div class="bar">
+        <button class="btn">Follow</button
+        ><input
+          type="range"
+          class="form-range"
+          min="0"
+          max="1000"
+          value="0"
+          aria-label="Journey position"
+        /><button class="btn" aria-label="Previous station">‹</button
+        ><button class="btn" aria-label="Next station">›</button>
+      </div>
+      <div class="text-small" aria-live="polite"></div>
+      <label class="form-label"
+        >Station site<select class="form-select">
+          <option value="-1">Choose a station</option>
+        </select></label
+      >
+      <output class="text-small" aria-live="polite"></output>
+      <label class="form-label"
+        >Modern map ↔ Historic survey<input
+          type="range"
+          class="form-range"
+          min="0"
+          max="100"
+          value="0"
+      /></label>
+      <div class="text-small text-muted">
+        Selected stations · Colours show present status · Approximate track
+        centres
+      </div>
+      <script src="atlas.js" defer></script>
+    </div>
+    <details>
+      <summary>How to read the map and sources</summary>
+      <p>
+        Tap a marker or choose a station to centre the map. Use the survey
+        slider at close zoom to inspect the historical alignment. The six-inch
+        OS sheets are from different dates. Not all stations operated at the
+        same time. The markers represent the approximate station sites, not
+        entrances. The colours describe station structures, not surviving rails
+        or tracks.
+      </p>
+      <p>
+        The Exchange approach was traced from the historic OS survey. The three
+        local corridors use present-day track geometry north of Sandhills. The
+        Kirkby route continued towards Wigan. The historic view combines
+        different dates and uses selected station sites. The shared southern
+        section and the Northern Line use present-day rail geometry with the
+        historic approaches reconstructed. Tracks through junctions and tunnels
+        are approximate. Close-up survey coverage is concentrated on the
+        historical route. Follow shows connected tracks, which may require a
+        change of train.
+      </p>
+      <p>
+        Railway history from the
+        <a href="https://www.class507.org.uk/railway200/merseyrail-underground/"
+          >Class 507 Preservation Society</a
+        >
+        and
+        <a
+          href="https://8dassociation.org/8d/downloads/On_Shed_Vol_8_No2_June_2018.pdf"
+          >8D Association</a
+        >. Mapping from
+        <a href="https://maps.nls.uk/geo/explore/"
+          >National Library of Scotland, OS six-inch second edition</a
+        >
+        and <a href="https://openfreemap.org/">OpenFreeMap</a> with
+        <a href="https://www.openstreetmap.org/copyright"
+          >© OpenStreetMap contributors, ODbL</a
+        >. Station evidence includes
+        <a
+          href="https://8dassociation.org/8d/downloads/On_Shed_Vol_12_No1_March_2022.pdf"
+          >8D Association</a
+        >, <a href="https://www.railscot.co.uk/img/63/231/">RailScot</a>,
+        <a
+          href="https://historicengland.org.uk/images-books/photos/item/EFC01/01/05/005/39359"
+          >Historic England</a
+        >, <a href="https://www.merseyrail.org/">Merseyrail</a> and
+        <a href="https://www.northernrailway.co.uk/">Northern</a>.
+      </p>
+    </details>
+  </body>
+</html>

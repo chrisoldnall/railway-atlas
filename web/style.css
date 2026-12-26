@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #173046;
+  background: #f7f9fc;
+  font: 16px/1.45 system-ui;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 14px 4%;
+  background: #102e43;
+  color: white;
+}
+strong {
+  font: bold 26px Georgia;
+}
+main {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+}
+aside {
+  padding: 24px;
+}
+h1 {
+  font: bold 28px Georgia;
+  margin: 0;
+}
+h2 {
+  font-size: 17px;
+  margin: 20px 0 8px;
+}
+a {
+  color: #005d81;
+}
+select,
+button,
+#story {
+  font: inherit;
+  color: #103247;
+  background: white;
+  border: 1px solid #c8d4db;
+  border-radius: 8px;
+  padding: 8px;
+  max-width: 100%;
+}
+#story {
+  background: #046654;
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 12px;
+}
+#story[hidden] {
+  display: none;
+}
+#routes label {
+  display: block;
+  padding: 4px 0;
+}
+input {
+  margin-right: 8px;
+}
+#map {
+  height: calc(100dvh - 74px);
+  position: sticky;
+  top: 0;
+  background: #e4ebef;
+}
+footer,
+#key {
+  font-size: 14px;
+  margin-top: 18px;
+}
+#key span {
+  display: inline-block;
+  margin-right: 9px;
+}
+button,
+select {
+  cursor: pointer;
+}
+@media (max-width: 720px) {
+  main {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  #map {
+    position: relative;
+    height: 49dvh;
+  }
+  aside {
+    padding: 18px;
+  }
+  header {
+    padding: 10px 14px;
+  }
+  strong {
+    font-size: 21px;
+  }
+}

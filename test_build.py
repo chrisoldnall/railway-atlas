@@ -1,0 +1,51 @@
+import unittest
+from build import region, ROOT
+from liverpool import network, project
+
+
+class AtlasTests(unittest.TestCase):
+    def test_projection(self):
+        x, y = project((-2.911926, 53.428724))
+        self.assertAlmostEqual(x, 367.2, places=2)
+        self.assertAlmostEqual(y, 785.1, places=2)
+        with self.assertRaises(ValueError):
+            project((53.43, -2.91))
+
+    def test_stations(self):
+        tracks = network(*region(ROOT / "regions" / "liverpool")[1:])
+        stops = [[p[2] for p in row if len(p) > 2] for row in tracks]
+        self.assertEqual(len(set(sum(stops, []))), 52)
+        self.assertEqual(len(set(sum(stops[1:5], []))), 37)
+        self.assertEqual(stops[-1], ['Liverpool Exchange', 'Sandhills'])
+        self.assertEqual(stops[1][-3:], ['Liverpool Central', 'Moorfields', 'Sandhills'])
+        for row in stops[2:5]:
+            self.assertEqual(row[0], 'Sandhills')
+
+
+class ExpansionTests(unittest.TestCase):
+    def test_region_discovery(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from build import build
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'web').mkdir()
+            for slug in ('example-one', 'example-two'):
+                folder = root / 'regions' / slug
+                folder.mkdir(parents=True)
+                (folder / 'region.json').write_text(json.dumps({'name': slug}))
+                def feature(kind, key, coords, **props):
+                    return dict(type='Feature', properties=dict(id=key, name='Central', **props),
+                                geometry=dict(type=kind, coordinates=coords))
+                a, b = [13.4, 52.5], [13.5, 52.51]
+                stations = [feature('Point', 'a', a, status='open'),
+                            feature('Point', 'b', b, status='unknown')]
+                routes = [feature('LineString', 'local', [a,b], stops=['a','b'], period='current')]
+                for name, rows in [('stations', stations), ('routes', routes)]:
+                    (folder / (name+'.geojson')).write_text(json.dumps(dict(type='FeatureCollection', features=rows)))
+            self.assertEqual(len(build(root)), 2)
+            self.assertTrue((root / '_site/regions/example-two/routes.geojson').exists())
+            (folder / 'stations.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=stations[:1])))
+            with self.assertRaisesRegex(ValueError, 'station references'):
+                build(root)

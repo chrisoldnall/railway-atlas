@@ -1,0 +1,837 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.97904587,
+          53.40435385
+        ]
+      },
+      "properties": {
+        "name": "Liverpool Central High Level",
+        "status": "demolished",
+        "note": "The surface terminus was demolished. Liverpool Central still serves passengers underground.",
+        "id": "liverpool-central-high-level"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95351021,
+          53.37595122
+        ]
+      },
+      "properties": {
+        "name": "St Michaels",
+        "status": "open",
+        "note": "",
+        "id": "st-michaels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.92659576,
+          53.36452439
+        ]
+      },
+      "properties": {
+        "name": "Aigburth",
+        "status": "open",
+        "note": "",
+        "id": "aigburth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.91210342,
+          53.35868893
+        ]
+      },
+      "properties": {
+        "name": "Cressington",
+        "status": "open",
+        "note": "",
+        "id": "cressington"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.89489265,
+          53.35718538
+        ]
+      },
+      "properties": {
+        "name": "Garston",
+        "status": "unknown",
+        "note": "Closed in 2006. Liverpool South Parkway is a separate station farther east.",
+        "id": "garston"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.85542084,
+          53.36076161
+        ]
+      },
+      "properties": {
+        "name": "Hunts Cross",
+        "status": "open",
+        "note": "",
+        "id": "hunts-cross"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.85960388,
+          53.38410652
+        ]
+      },
+      "properties": {
+        "name": "Gateacre",
+        "status": "unknown",
+        "note": "Signal box foundations have been recorded nearby. Station fabric is unconfirmed.",
+        "id": "gateacre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8762207,
+          53.39704627
+        ]
+      },
+      "properties": {
+        "name": "Childwall",
+        "status": "unknown",
+        "note": "The Loop Line path follows the former railway here.",
+        "id": "childwall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.90157166,
+          53.41707874
+        ]
+      },
+      "properties": {
+        "name": "Knotty Ash",
+        "status": "remains",
+        "note": "Platform remains have been documented along the Loop Line.",
+        "id": "knotty-ash"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.91192627,
+          53.42872385
+        ]
+      },
+      "properties": {
+        "name": "West Derby",
+        "status": "remains",
+        "note": "The station building and platforms have been documented.",
+        "id": "west-derby"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95811554,
+          53.46310782
+        ]
+      },
+      "properties": {
+        "name": "Warbreck",
+        "status": "remains",
+        "note": "The station building and platform remains have been documented.",
+        "id": "warbreck"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95806885,
+          53.47313093
+        ]
+      },
+      "properties": {
+        "name": "Aintree Central",
+        "status": "demolished",
+        "note": "Cleared and infilled. The current Aintree station is on a separate alignment.",
+        "id": "aintree-central"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95848083,
+          53.50830465
+        ]
+      },
+      "properties": {
+        "name": "Sefton & Maghull",
+        "status": "unknown",
+        "note": "",
+        "id": "sefton-maghull"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.97351837,
+          53.5317376
+        ]
+      },
+      "properties": {
+        "name": "Lydiate",
+        "status": "unknown",
+        "note": "",
+        "id": "lydiate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0135498,
+          53.56755596
+        ]
+      },
+      "properties": {
+        "name": "Mossbridge",
+        "status": "demolished",
+        "note": "The station site was recorded as cleared in 2013.",
+        "id": "mossbridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.04094696,
+          53.58842921
+        ]
+      },
+      "properties": {
+        "name": "Woodvale",
+        "status": "unknown",
+        "note": "",
+        "id": "woodvale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.05673981,
+          53.60701077
+        ]
+      },
+      "properties": {
+        "name": "Ainsdale Beach",
+        "status": "demolished",
+        "note": "The station was demolished. This is separate from Ainsdale station.",
+        "id": "ainsdale-beach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.01217651,
+          53.64500416
+        ]
+      },
+      "properties": {
+        "name": "Southport Lord Street",
+        "status": "remains",
+        "note": "The frontage and clock tower survive. The trains now terminate at Southport on Chapel Street.",
+        "id": "southport-lord-street"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.88920242,
+          53.35705096
+        ]
+      },
+      "properties": {
+        "name": "Liverpool South Parkway",
+        "status": "open",
+        "note": "",
+        "id": "liverpool-south-parkway"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.97601913,
+          53.38321738
+        ]
+      },
+      "properties": {
+        "name": "Brunswick",
+        "status": "open",
+        "note": "",
+        "id": "brunswick"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.97954712,
+          53.40419379
+        ]
+      },
+      "properties": {
+        "name": "Liverpool Central",
+        "status": "open",
+        "note": "",
+        "id": "liverpool-central"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.99054718,
+          53.40854133
+        ]
+      },
+      "properties": {
+        "name": "Moorfields",
+        "status": "open",
+        "note": "The Northern Line platforms opened in 1977 beside the former Exchange terminus.",
+        "id": "moorfields"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.99210312,
+          53.42955517
+        ]
+      },
+      "properties": {
+        "name": "Sandhills",
+        "status": "open",
+        "note": "",
+        "id": "sandhills"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.98774429,
+          53.4379223
+        ]
+      },
+      "properties": {
+        "name": "Bank Hall",
+        "status": "open",
+        "note": "",
+        "id": "bank-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.99565102,
+          53.44670245
+        ]
+      },
+      "properties": {
+        "name": "Bootle Oriel Road",
+        "status": "open",
+        "note": "",
+        "id": "bootle-oriel-road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9945874,
+          53.45278345
+        ]
+      },
+      "properties": {
+        "name": "Bootle New Strand",
+        "status": "open",
+        "note": "",
+        "id": "bootle-new-strand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.00489944,
+          53.46553145
+        ]
+      },
+      "properties": {
+        "name": "Seaforth & Litherland",
+        "status": "open",
+        "note": "",
+        "id": "seaforth-litherland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.02526947,
+          53.47461445
+        ]
+      },
+      "properties": {
+        "name": "Waterloo",
+        "status": "open",
+        "note": "",
+        "id": "waterloo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.04045395,
+          53.4877187
+        ]
+      },
+      "properties": {
+        "name": "Blundellsands & Crosby",
+        "status": "open",
+        "note": "",
+        "id": "blundellsands-crosby"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.04969757,
+          53.49762816
+        ]
+      },
+      "properties": {
+        "name": "Hall Road",
+        "status": "open",
+        "note": "",
+        "id": "hall-road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.05715179,
+          53.52538831
+        ]
+      },
+      "properties": {
+        "name": "Hightown",
+        "status": "open",
+        "note": "",
+        "id": "hightown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.07089844,
+          53.55431608
+        ]
+      },
+      "properties": {
+        "name": "Formby",
+        "status": "open",
+        "note": "",
+        "id": "formby"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.07191811,
+          53.56621026
+        ]
+      },
+      "properties": {
+        "name": "Freshfield",
+        "status": "open",
+        "note": "",
+        "id": "freshfield"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.04267181,
+          53.60186906
+        ]
+      },
+      "properties": {
+        "name": "Ainsdale",
+        "status": "open",
+        "note": "",
+        "id": "ainsdale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.02540199,
+          53.62153618
+        ]
+      },
+      "properties": {
+        "name": "Hillside",
+        "status": "open",
+        "note": "",
+        "id": "hillside"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0145887,
+          53.63387967
+        ]
+      },
+      "properties": {
+        "name": "Birkdale",
+        "status": "open",
+        "note": "",
+        "id": "birkdale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.00278114,
+          53.64685409
+        ]
+      },
+      "properties": {
+        "name": "Southport",
+        "status": "open",
+        "note": "",
+        "id": "southport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.98116829,
+          53.44078419
+        ]
+      },
+      "properties": {
+        "name": "Kirkdale",
+        "status": "open",
+        "note": "",
+        "id": "kirkdale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.966082,
+          53.45639418
+        ]
+      },
+      "properties": {
+        "name": "Walton",
+        "status": "open",
+        "note": "",
+        "id": "walton"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9628994,
+          53.46171015
+        ]
+      },
+      "properties": {
+        "name": "Orrell Park",
+        "status": "open",
+        "note": "",
+        "id": "orrell-park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95635704,
+          53.4738163
+        ]
+      },
+      "properties": {
+        "name": "Aintree",
+        "status": "open",
+        "note": "",
+        "id": "aintree"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.95069016,
+          53.48692242
+        ]
+      },
+      "properties": {
+        "name": "Old Roan",
+        "status": "open",
+        "note": "",
+        "id": "old-roan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.93105003,
+          53.50647969
+        ]
+      },
+      "properties": {
+        "name": "Maghull",
+        "status": "open",
+        "note": "",
+        "id": "maghull"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.92122688,
+          53.51673833
+        ]
+      },
+      "properties": {
+        "name": "Maghull North",
+        "status": "open",
+        "note": "",
+        "id": "maghull-north"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.90440544,
+          53.54301427
+        ]
+      },
+      "properties": {
+        "name": "Town Green",
+        "status": "open",
+        "note": "",
+        "id": "town-green"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.89527374,
+          53.5541574
+        ]
+      },
+      "properties": {
+        "name": "Aughton Park",
+        "status": "open",
+        "note": "",
+        "id": "aughton-park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.88095032,
+          53.5695361
+        ]
+      },
+      "properties": {
+        "name": "Ormskirk",
+        "status": "open",
+        "note": "",
+        "id": "ormskirk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.96307655,
+          53.45749234
+        ]
+      },
+      "properties": {
+        "name": "Rice Lane",
+        "status": "open",
+        "note": "",
+        "id": "rice-lane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.93695518,
+          53.46897229
+        ]
+      },
+      "properties": {
+        "name": "Fazakerley",
+        "status": "open",
+        "note": "",
+        "id": "fazakerley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.90280212,
+          53.48638557
+        ]
+      },
+      "properties": {
+        "name": "Kirkby",
+        "status": "open",
+        "note": "",
+        "id": "kirkby"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.88390015,
+          53.49154338
+        ]
+      },
+      "properties": {
+        "name": "Headbolt Lane",
+        "status": "open",
+        "note": "",
+        "id": "headbolt-lane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.99140549,
+          53.4096792
+        ]
+      },
+      "properties": {
+        "name": "Liverpool Exchange",
+        "status": "remains",
+        "note": "The frontage survives on Tithebarn Street. The platforms closed in April 1977 and Moorfields took over the city-centre stop.",
+        "id": "liverpool-exchange"
+      }
+    }
+  ]
+}

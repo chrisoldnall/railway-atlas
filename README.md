@@ -1,0 +1,50 @@
+# Railway Atlas
+
+An interactive atlas of railway history and current networks. Liverpool and Merseyside is the first region. Its [story](regions/liverpool/story/) compares Exchange, Central High Level and the Northern Line across six eras.
+
+## Develop
+
+From the repository root with Python 3.11 or newer, run
+
+```sh
+python3 -m unittest
+python3 build.py
+python3 -m http.server 8000 --directory _site
+```
+
+Open [the atlas](http://localhost:8000/) or [the Liverpool explorer](http://localhost:8000/regions/liverpool/). The Python build uses only the standard library. Rebuild after editing. The build replaces the ignored _site directory. The shared map uses vendored Leaflet and online OpenStreetMap tiles. The Liverpool explorer has its own cached basemap.
+
+## Add a region
+
+Create a folder under regions/ with a lowercase slug, for example regions/edinburgh/. Add three UTF-8 files. No new code or deployment configuration is needed for a standard region.
+
+1. **region.json** contains a required name and optional description. For example, `{"name":"Edinburgh","description":"Historic and current routes"}`.
+2. **stations.geojson** is a WGS84 FeatureCollection of Points in longitude, latitude order. Each has properties id, name, status and optionally note. Use open, remains, demolished or unknown for current conditions.
+3. **routes.geojson** is a WGS84 FeatureCollection of LineStrings. Each has properties id, name, period (historic or current), stops (ordered station IDs, possibly empty) and optionally source.
+
+IDs use lowercase letters, digits and single hyphens. They are unique within a layer and region. Display names can repeat. Edit the files in QGIS. See [the first region](regions/liverpool/) for examples. Add sources, dates and uncertainty in notes. Use the tests before publishing.
+
+The builder discovers regions, generates regions.json and publishes their GeoJSON. Link to a region with `?region=edinburgh`. The map fits the regional extent. A custom story is optional. Set the story property to a link title and supply story/index.html with its own assets. The Liverpool adapter in liverpool.py is specific to the original archived basemap and time slider.
+
+## Source railway data
+
+```sh
+python3 source_osm.py --region liverpool
+python3 source_osm.py --region liverpool path/to/local.osm
+```
+
+The first command uses the small city-centre bounding box in [region.json](regions/liverpool/region.json). The second reads a complete OSM XML extract. Configure osm.bbox as west, south, east, north and optionally osm.refs as an array of railway references. Without a reference filter all railway=rail ways are included. For wider areas use a local extract. Remove raw/REGION/extract.osm to refresh a cached download. Review raw/REGION/tracks.geojson in QGIS before editing any curated routes. Raw data stays out of Git and the public site.
+
+## GitHub Pages
+
+The intended deployment is [Railway Atlas](https://chrisoldnall.github.io/railway-atlas/). Select GitHub Actions under Settings → Pages. Push main and run the Railway atlas workflow manually if Pages was enabled after the first push. Subsequent main pushes deploy automatically. Pull requests only test and build. All paths are relative so the project works under any repository name. See [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Sources and limitations
+
+[Leaflet 1.9.4](https://leafletjs.com/) is included with its [licence](web/vendor/leaflet-LICENSE.txt). The shared map uses [OpenStreetMap tiles](https://operations.osmfoundation.org/policies/tiles/). Review tile usage before increasing traffic. The original Liverpool alignment is an estimate, especially through junctions, closed sites and tunnels. The six segments include an Exchange approach and three northern branches. The historical view combines different years. Source snapshots do not update automatically.
+
+- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL, via [OpenFreeMap](https://openfreemap.org/) and the OSM API.
+- Historical OS six-inch mapping courtesy of the [National Library of Scotland](https://maps.nls.uk/geo/explore/). Check [reuse terms](https://maps.nls.uk/copyright.html) before publication.
+- [8D Association](https://8dassociation.org/), [Class 507 Preservation Society](https://www.class507.org.uk/railway200/merseyrail-underground/) and [Merseyrail](https://www.merseyrail.org/).
+
+Third-party materials retain their own terms. No blanket licence is applied.

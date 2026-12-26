@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Railway Atlas</title
+  ><link rel="stylesheet" href="vendor/leaflet.css" /><link
+    rel="stylesheet"
+    href="style.css"
+  />
+  <body>
+    <header>
+      <strong>Railway Atlas</strong
+      ><label
+        >Region
+        <select id="region"></select
+      ></label>
+    </header>
+    <main>
+      <aside>
+        <h1></h1>
+        <p id="description"></p>
+        <a hidden id="story"></a>
+        <h2>Routes</h2>
+        <div id="routes"></div>
+        <h2>Stations</h2>
+        <select aria-label="Find station" id="stations"></select>
+        <p id="key"></p>
+        <button id="fit">Show whole region</button>
+        <footer>
+          <a id="linefile">Routes GeoJSON</a> ·
+          <a id="pointfile">Stations GeoJSON</a>
+          <p>Approximate alignments. Station colours show present condition.</p>
+        </footer>
+      </aside>
+      <div id="map" aria-label="Interactive railway map"></div>
+    </main>
+    <script src="vendor/leaflet.js"></script>
+    <script src="atlas.js"></script>
+  </body>
+</html>
