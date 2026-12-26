@@ -85,6 +85,8 @@ def build(root=ROOT):
                 import guide
                 (target / "index.html").rename(target / "explorer.html")
                 guide.build(target)
+                import station_pages
+                station_pages.build(folder, target, sites, routes)
         catalogue.append(meta)
     (out / 'regions.json').write_text(json.dumps(catalogue, indent=2))
     print(f'Built {len(catalogue)} region(s) in {out}')

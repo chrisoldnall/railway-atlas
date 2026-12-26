@@ -4,6 +4,22 @@ from liverpool import network, project
 
 
 class AtlasTests(unittest.TestCase):
+    def test_profiles(self):
+        import tempfile
+        from pathlib import Path
+        import station_pages
+        folder = ROOT / "regions" / "liverpool"
+        _, sites, routes = region(folder)
+        with tempfile.TemporaryDirectory() as tmp:
+            station_pages.build(folder, Path(tmp), sites, routes)
+            profiles = Path(tmp) / "stations"
+            directory = (profiles / "index.html").read_text()
+            for key in sites:
+                self.assertIn(f'href="{key}.html"', directory)
+                page = (profiles / (key + ".html")).read_text()
+                self.assertIn(f'station={key}"', page)
+                self.assertIn('class="line"', page)
+
     def test_projection(self):
         x, y = project((-2.911926, 53.428724))
         self.assertAlmostEqual(x, 367.2, places=2)

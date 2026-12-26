@@ -96,6 +96,8 @@ async function guide() {
   button("Overview", fit);
   ids.forEach((id, j) => {
     const name = stops[id].properties.name;
+    const profile = text("a", name + " · Station history →");
+    profile.href = "stations/" + id + ".html";
     const marker = L.marker(ll(id), {
       title: name,
       icon: L.divIcon({
@@ -105,7 +107,7 @@ async function guide() {
       }),
     })
       .addTo(map)
-      .bindPopup(text("strong", name));
+      .bindPopup(profile);
     button(j + 1 + " · " + name, () => {
       map.setView(
         ll(id),

@@ -128,6 +128,10 @@ async function start() {
   document.title = region.name + " · Railway Atlas";
   el("description").textContent = region.description || "";
   if (region.story) {
+    if (region.id === "liverpool") {
+      el("directory").hidden = false;
+      el("directory").href = base + "stations/";
+    }
     for (const id of ["story", "mobileStory"]) {
       el(id).hidden = false;
       el(id).href = base;
@@ -285,6 +289,12 @@ async function start() {
       "&q=" +
       encodeURIComponent(p.name);
     popup.append(document.createElement("br"), link);
+    if (region.id === "liverpool") {
+      const profile = text("a", "Read station history →");
+      profile.href = base + "stations/" + p.id + ".html";
+      profile.className = "profile";
+      popup.append(profile);
+    }
     marker.bindPopup(popup, {
       autoPanPaddingTopLeft: [20, 80],
       autoPanPaddingBottomRight: [60, 70],
@@ -400,6 +410,12 @@ async function start() {
     b.onclick = () => filter(b.dataset.period);
   map.on("moveend resize", updateLabels);
   renderRoutes();
+  const selected = new URLSearchParams(location.search).get("station");
+  const target = markers.find((m) => m.p.id === selected);
+  if (target) {
+    map.setView(target.ll, 16, { animate: false });
+    target.marker.openPopup();
+  }
   const search = el("search"),
     results = el("results");
   function hide() {
@@ -445,7 +461,8 @@ async function start() {
   el("dismiss").onclick = () => el("about").close();
   new ResizeObserver(() => map.invalidateSize()).observe(el("map"));
 }
-if (!document.querySelector("article[data-chapter]")) start().catch((error) => {
-  console.error(error);
-  el("message").textContent = "Map unavailable. Refresh to retry.";
-});
+if (!document.querySelector("article[data-chapter]"))
+  start().catch((error) => {
+    console.error(error);
+    el("message").textContent = "Map unavailable. Refresh to retry.";
+  });

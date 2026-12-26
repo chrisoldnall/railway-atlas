@@ -474,3 +474,22 @@ dialog::backdrop {
 .leaflet-tooltip-pane {
   pointer-events: none;
 }
+#directory {
+  margin-left: auto;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+#directory:not([hidden]) + #info {
+  margin-left: 0;
+}
+.profile {
+  display: block;
+  font-weight: 700;
+  margin-top: 10px;
+}
+@media (max-width: 500px) {
+  header:has(#directory:not([hidden])) #region:has(option:only-child) {
+    display: none;
+  }
+}

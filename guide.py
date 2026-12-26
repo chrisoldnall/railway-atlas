@@ -91,7 +91,7 @@ def build(folder):
         (folder/f'{slug}.html').write_text(f'''<!doctype html>
 <html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Railway Atlas</title><link rel="stylesheet" href="../../vendor/leaflet.css"><link rel="stylesheet" href="../../guide.css?v=5">
-<header><a href="../../?region=liverpool">← Railway Atlas</a><a href="explorer.html">Map explorer ↗</a></header>
+<header><a href="../../?region=liverpool">← Railway Atlas</a><a href="stations/">Stations</a><a href="explorer.html">Explorer ↗</a></header>
 <main><nav aria-label="Chapters">{nav}</nav>
 <article data-chapter="{i}"><aside>Liverpool &amp; Merseyside &nbsp; / &nbsp; Chapter 0{i+1}</aside>
 <h1>{title}</h1><p class="intro">{intro}</p>
@@ -102,4 +102,4 @@ def build(folder):
 <h2>{h3}</h2><p>{c}</p>{engineering(i)}
 <footer>Sources and further reading<ul>{links}</ul></footer>
 <a class="next" href="{forward}">{next_title} →</a></article></main>
-<script src="../../vendor/leaflet.js"></script><script src="../../atlas.js?v=4"></script><script src="../../guide.js"></script></html>''', encoding='utf8')
+<script src="../../vendor/leaflet.js"></script><script src="../../atlas.js?v=4"></script><script src="../../guide.js?v=6"></script></html>''', encoding='utf8')
