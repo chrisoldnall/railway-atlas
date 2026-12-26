@@ -1,42 +1,134 @@
 <!doctype html>
-<html lang="en">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1"
-  />
-  <title>Railway Atlas</title
-  ><link rel="stylesheet" href="vendor/leaflet.css" /><link
-    rel="stylesheet"
-    href="style.css"
-  />
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102f36" />
+    <title>Railway Atlas</title>
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
   <body>
     <header>
-      <strong>Railway Atlas</strong
-      ><label
-        >Region
-        <select id="region"></select
-      ></label>
+      <div class="brand">
+        <svg
+          width="36"
+          height="34"
+          viewBox="0 0 36 34"
+          aria-hidden="true"
+          fill="none"
+          stroke-width="3.5"
+          stroke-linecap="round"
+        >
+          <path stroke="#ffaf72" d="M5 29V17Q5 12 11 12H22Q30 12 30 5" />
+          <path stroke="#95e5c0" d="M5 5q0 15 14 15h5q6 0 6 9" />
+          <circle cx="5" cy="5" r="3" fill="#95e5c0" />
+          <circle cx="30" cy="5" r="3" fill="#ffaf72" /></svg
+        >Railway Atlas
+      </div>
+      <select id="region" aria-label="Region"></select>
+      <button id="info">About</button>
     </header>
     <main>
-      <aside>
+      <aside id="panel">
+        <div class="sheetbar">
+          <span id="summary"></span><button id="close">Done</button>
+        </div>
         <h1></h1>
-        <p id="description"></p>
-        <a hidden id="story"></a>
+        <p id="count"></p>
+        <div id="period" class="group">
+          <button aria-pressed="true" data-period="all">Compare</button
+          ><button data-period="historic">Historic</button
+          ><button data-period="current">Today</button>
+        </div>
         <h2>Routes</h2>
         <div id="routes"></div>
-        <h2>Stations</h2>
-        <select aria-label="Find station" id="stations"></select>
-        <p id="key"></p>
-        <button id="fit">Show whole region</button>
-        <footer>
-          <a id="linefile">Routes GeoJSON</a> ·
-          <a id="pointfile">Stations GeoJSON</a>
-          <p>Approximate alignments. Station colours show present condition.</p>
-        </footer>
+        <h2>Station sites</h2>
+        <div id="key"></div>
+        <a id="story" hidden
+          ><small>Explore the timeline <span>↗</span></small
+          ><strong></strong
+        ></a>
       </aside>
-      <div id="map" aria-label="Interactive railway map"></div>
+      <section id="frame" aria-label="Railway map">
+        <div id="map"></div>
+        <div id="top">
+          <label class="find"
+            ><svg
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" /></svg
+            ><input
+              id="search"
+              placeholder="Find a station"
+              aria-label="Find a station"
+              autocomplete="off"
+              type="search"
+          /></label>
+          <div id="results" hidden></div>
+        </div>
+        <div id="tools">
+          <button
+            id="fit"
+            title="Show whole network"
+            aria-label="Show whole network"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+              <circle cx="12" cy="12" r="3" />
+            </svg></button
+          ><button id="plus" aria-label="Zoom in">+</button
+          ><button id="minus" aria-label="Zoom out">−</button>
+        </div>
+        <div id="layers" class="group" hidden>
+          <button id="atlas" aria-pressed="true">Atlas</button
+          ><button id="street">Streets</button>
+        </div>
+        <div id="message" role="status">Loading railways…</div>
+      </section>
+      <div class="dock">
+        <button id="open" aria-controls="panel" aria-expanded="false">
+          Routes &amp; stations</button
+        ><a id="mobileStory" hidden>Timeline ↗</a>
+      </div>
     </main>
+    <dialog id="about">
+      <button id="dismiss">Close</button>
+      <h2>About Railway Atlas</h2>
+      <p id="description"></p>
+      <p>
+        Historic routes combine different years. The lines show approximate
+        track centres and the colours of station markers describe what survives
+        today.
+      </p>
+      <p>
+        Mapping ©
+        <a href="https://www.openstreetmap.org/copyright"
+          >OpenStreetMap contributors</a
+        >
+        via <a href="https://openfreemap.org/">OpenFreeMap</a>. Historical maps
+        courtesy of the
+        <a href="https://maps.nls.uk/">National Library of Scotland</a>.
+      </p>
+      <h3>Download GeoJSON</h3>
+      <a id="linefile">Routes</a> · <a id="pointfile">Stations</a>
+    </dialog>
     <script src="vendor/leaflet.js"></script>
-    <script src="atlas.js"></script>
+    <script src="atlas.js?v=3"></script>
   </body>
 </html>

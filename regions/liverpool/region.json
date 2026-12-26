@@ -13,5 +13,37 @@
       "HXS1",
       "HXS2"
     ]
+  },
+  "basemap": {
+    "origin": [
+      1006,
+      660
+    ],
+    "bounds": [
+      [
+        53.26,
+        -3.16
+      ],
+      [
+        53.74,
+        -2.61
+      ]
+    ],
+    "priority": [
+      "liverpool-central",
+      "liverpool-exchange",
+      "southport",
+      "southport-lord-street",
+      "ormskirk",
+      "headbolt-lane",
+      "hunts-cross",
+      "gateacre",
+      "aintree-central",
+      "sandhills",
+      "west-derby",
+      "formby",
+      "kirkby",
+      "maghull"
+    ]
   }
 }

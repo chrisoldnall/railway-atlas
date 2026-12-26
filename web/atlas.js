@@ -1,26 +1,138 @@
 const el = (id) => document.getElementById(id);
-async function read(url) {
+const text = (tag, value) => {
+  const n = document.createElement(tag);
+  n.textContent = value;
+  return n;
+};
+const states = {
+  open: ["Open", "#008267"],
+  remains: ["Remains", "#ba6000"],
+  demolished: ["Demolished", "#9344b9"],
+  unknown: ["Unconfirmed", "#647080"],
+};
+async function read(url, compressed = false) {
   const response = await fetch(url);
   if (!response.ok) throw Error(url);
-  return response.json();
+  return compressed
+    ? new Response(
+        response.body.pipeThrough(new DecompressionStream("gzip")),
+      ).json()
+    : response.json();
+}
+// The archived Liverpool basemap uses local zoom-11 Mercator coordinates.
+async function basemap(base, spec) {
+  const [geo, places] = await read(base + "region.bin", true);
+  const paths = {};
+  function make(rows, divisor) {
+    const path = new Path2D();
+    for (const row of rows) {
+      path.moveTo(row[0] / divisor, row[1] / divisor);
+      for (let i = 2; i < row.length; i += 2)
+        path.lineTo(row[i] / divisor, row[i + 1] / divisor);
+    }
+    return path;
+  }
+  for (const [k, rows] of Object.entries(geo)) paths[k] = make(rows, 4);
+  const [ox, oy] = spec.origin;
+  const Layer = L.GridLayer.extend({
+    createTile({ x, y, z }) {
+      const canvas = document.createElement("canvas"),
+        g = canvas.getContext("2d");
+      const d = Math.min(2, window.devicePixelRatio || 1),
+        s = 2 ** (z - 11);
+      canvas.width = canvas.height = 256 * d;
+      g.fillStyle = x < ox * s ? "#deeaed" : "#f4f3ec";
+      g.fillRect(0, 0, canvas.width, canvas.height);
+      g.setTransform(
+        d * s,
+        0,
+        0,
+        d * s,
+        d * (ox * s - x) * 256,
+        d * (oy * s - y) * 256,
+      );
+      function paint(k, color, w) {
+        if (!paths[k]) return;
+        if (!w) {
+          g.fillStyle = color;
+          g.fill(paths[k]);
+          return;
+        }
+        g.lineWidth = w / s;
+        g.strokeStyle = color;
+        g.stroke(paths[k]);
+      }
+      paint("farmland", "#e6efe0");
+      paint("grass", "#cfe7c6");
+      paint("wood", "#badfb9");
+      paint("landuse", "#e8e6e2");
+      paint("sand", "#eee5c7");
+      paint("water", "#aed8ea");
+      paint("waterway", "#aed8ea", 2);
+      if (z >= 13) paint("minor", "#fff", 1.8);
+      for (const [i, k] of [
+        "tertiary",
+        "secondary",
+        "primary",
+        "trunk",
+        "motorway",
+      ].entries()) {
+        let w = Math.min(7, (1 + i * 0.34) * Math.sqrt(s));
+        if (i >= 2) paint(k, "#dcdcd2", w + 1);
+        paint(k, i < 3 ? "#fff" : "#ffe6ac", w);
+      }
+      paint("rail", "#b1b8b8", 0.9);
+      return canvas;
+    },
+  });
+  const layer = new Layer({
+    zIndex: 1,
+    noWrap: true,
+    attribution:
+      '© <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://osm.org/copyright">OpenStreetMap contributors</a>',
+  });
+  let pending = false;
+  layer.on("add tileload", async () => {
+    if (pending || !layer._map || layer._map.getZoom() < 13) return;
+    pending = true;
+    try {
+      const rows = await Promise.all(
+        ["roads", "north"].map((k) => read(base + k + ".bin", true)),
+      );
+      paths.minor = make(
+        rows
+          .flat()
+          .filter((r) => !r[0])
+          .map((r) => r[1]),
+        128,
+      );
+      if (layer._map) layer.redraw();
+    } catch (error) {
+      console.warn(error);
+    }
+  });
+  return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json");
-  const query = new URLSearchParams(location.search);
+  const regions = await read("regions.json?v=3");
   const region =
-    regions.find((r) => r.id === query.get("region")) || regions[0];
+    regions.find(
+      (r) => r.id === new URLSearchParams(location.search).get("region"),
+    ) || regions[0];
   for (const item of regions) el("region").add(new Option(item.name, item.id));
   el("region").value = region.id;
   el("region").onchange = (e) =>
     (location.search = "?region=" + e.target.value);
   const base = "regions/" + region.id + "/";
   document.querySelector("h1").textContent = region.name;
+  document.title = region.name + " · Railway Atlas";
   el("description").textContent = region.description || "";
   if (region.story) {
-    const link = el("story");
-    link.hidden = false;
-    link.href = base;
-    link.textContent = region.story + " →";
+    for (const id of ["story", "mobileStory"]) {
+      el(id).hidden = false;
+      el(id).href = base;
+    }
+    el("story").querySelector("strong").textContent = region.story;
   }
   el("linefile").href = base + "routes.geojson";
   el("pointfile").href = base + "stations.geojson";
@@ -28,89 +140,312 @@ async function start() {
     read(el("linefile").href),
     read(el("pointfile").href),
   ]);
-  const map = L.map("map");
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution:
-      '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
-  }).addTo(map);
-  const layers = L.featureGroup();
-  function title(text) {
-    const node = document.createElement("span");
-    node.textContent = text;
-    return node;
+  el("count").textContent =
+    lines.features.length +
+    " routes · " +
+    points.features.length +
+    " station sites";
+  const map = L.map("map", {
+    zoomControl: false,
+    zoomSnap: 0.25,
+    zoomDelta: 0.75,
+    preferCanvas: true,
+  });
+  map.attributionControl.setPrefix(false);
+  const bounds = L.latLngBounds();
+  for (const f of lines.features)
+    for (const [x, y] of f.geometry.coordinates) bounds.extend([y, x]);
+  for (const f of points.features)
+    bounds.extend([...f.geometry.coordinates].reverse());
+  function fit() {
+    map.closePopup();
+    map.invalidateSize();
+    const narrow = map.getSize().x < 550;
+    map.fitBounds(bounds, {
+      paddingTopLeft: [narrow ? 22 : 90, 86],
+      paddingBottomRight: [narrow ? 24 : 90, 76],
+      maxZoom: 16,
+      animate: false,
+    });
   }
-  for (const feature of lines.features) {
-    const p = feature.properties,
-      historical = p.period === "historic",
-      color = historical ? "#ae4612" : "#005ec2";
-    const line = L.geoJSON(feature, {
-      style: {
-        color,
-        weight: historical ? 7 : 4,
-        dashArray: historical ? "10 7" : null,
-      },
-    }).bindTooltip(title(p.name));
-    layers.addLayer(line);
+  // Always initialise the viewport before attaching renderers.
+  fit();
+  el("fit").onclick = fit;
+  el("plus").onclick = () => map.zoomIn();
+  el("minus").onclick = () => map.zoomOut();
+  const streets = L.tileLayer(
+    "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    {
+      maxZoom: 19,
+      zIndex: 2,
+      attribution:
+        '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
+    },
+  );
+  const spec = region.basemap;
+  let local,
+    places = [],
+    streetMode = !spec;
+  function layerMode(enabled) {
+    streetMode = enabled;
+    if (enabled) streets.addTo(map);
+    else streets.remove();
+    el("street").setAttribute("aria-pressed", enabled);
+    el("atlas").setAttribute("aria-pressed", !enabled);
+  }
+  if (spec) {
+    map.setMaxBounds(L.latLngBounds(spec.bounds));
+    map.setMinZoom(Math.min(9, map.getZoom()));
+    map.setMaxZoom(19);
+    basemap(base + "assets/", spec)
+      .then((data) => {
+        local = data.layer;
+        places = data.places;
+        local.addTo(map);
+        el("layers").hidden = false;
+        updateLabels();
+      })
+      .catch((error) => {
+        console.warn(error);
+        layerMode(true);
+      });
+  } else layerMode(true);
+  el("street").onclick = () => {
+    layerMode(true);
+    updateLabels();
+  };
+  el("atlas").onclick = () => {
+    layerMode(false);
+    updateLabels();
+  };
+  streets.on("tileerror", () => {
+    if (local && streetMode) {
+      layerMode(false);
+      updateLabels();
+      el("message").textContent = "Street tiles unavailable · Showing Atlas";
+      setTimeout(() => (el("message").textContent = ""), 2800);
+    }
+  });
+  const pane = map.createPane("stations");
+  pane.style.zIndex = 450;
+  const routeList = [],
+    markers = [];
+  const namedColours = { central: "#c14e14", exchange: "#8844b0" };
+  for (const f of lines.features) {
+    const p = f.properties,
+      old = p.period === "historic",
+      color = old ? namedColours[p.id] || "#c14e14" : "#075bc5";
+    const line = L.geoJSON(f, {
+      style: { weight: old ? 5 : 4, color, dashArray: old ? "9 7" : null },
+    }).bindTooltip(text("span", p.name));
     const label = document.createElement("label"),
-      toggle = document.createElement("input");
+      toggle = document.createElement("input"),
+      sample = document.createElement("i");
+    sample.className = "swatch" + (old ? " old" : "");
+    sample.style.setProperty("--c", color);
     toggle.type = "checkbox";
     toggle.checked = true;
-    toggle.onchange = () => (toggle.checked ? line.addTo(map).bringToBack() : line.remove());
-    label.style.color = color;
-    label.append(toggle, p.name + " · " + p.period);
+    toggle.onchange = () => {
+      renderRoutes();
+      document
+        .querySelectorAll("[data-period]")
+        .forEach((b) => b.setAttribute("aria-pressed", false));
+    };
+    label.append(sample, text("span", p.name), toggle);
     el("routes").append(label);
+    routeList.push({ line, toggle, p, old });
   }
-  const colours = {
-    open: "#007059",
-    remains: "#b75d00",
-    demolished: "#8735bd",
-    unknown: "#505867",
-  };
-  for (const [key, color] of Object.entries(colours)) {
-    const label = title("● " + key);
-    label.style.color = color;
-    el("key").append(label);
+  for (const [key, [name, color]] of Object.entries(states)) {
+    const item = text("span", name),
+      dot = document.createElement("i");
+    dot.style.setProperty("--c", color);
+    item.prepend(dot);
+    el("key").append(item);
   }
-  const markers = new Map(),
-    list = el("stations");
-  list.add(new Option("Find a station…", ""));
-  for (const feature of points.features.sort((a, b) =>
-    a.properties.name.localeCompare(b.properties.name),
-  )) {
-    const p = feature.properties;
-    const marker = L.circleMarker([...feature.geometry.coordinates].reverse(), {
+  for (const f of points.features) {
+    const p = f.properties,
+      [status, color] = states[p.status],
+      ll = L.latLng([...f.geometry.coordinates].reverse());
+    const marker = L.circleMarker(ll, {
+      pane: "stations",
       radius: 6,
       color: "white",
       weight: 2,
       fillOpacity: 1,
-      fillColor: colours[p.status],
+      fillColor: color,
     });
-    marker.bindPopup(
-      title(p.name + " · " + p.status + (p.note ? " — " + p.note : "")),
-    );
-    marker.on("click", () => (list.value = p.id));
-    markers.set(p.id, marker);
-    layers.addLayer(marker);
-    list.add(new Option(p.name, p.id));
+    const popup = text("div", status + (p.note ? " · " + p.note : ""));
+    popup.prepend(text("strong", p.name));
+    const link = text("a", "View in Apple Maps ↗");
+    link.href =
+      "https://maps.apple.com/?ll=" +
+      ll.lat +
+      "," +
+      ll.lng +
+      "&q=" +
+      encodeURIComponent(p.name);
+    popup.append(document.createElement("br"), link);
+    marker.bindPopup(popup, {
+      autoPanPaddingTopLeft: [20, 80],
+      autoPanPaddingBottomRight: [60, 70],
+      maxWidth: 230,
+    });
+    markers.push({ marker, ll, p });
   }
-  list.onchange = () => {
-    const m = markers.get(list.value);
-    if (m) {
-      map.setView(m.getLatLng(), 16);
-      m.openPopup();
+  const priority = spec?.priority || [];
+  const rank = (m) =>
+    priority.includes(m.p.id) ? priority.indexOf(m.p.id) : 100;
+  markers.sort((a, b) => rank(a) - rank(b));
+  const labels = L.layerGroup().addTo(map);
+  function updateLabels() {
+    labels.clearLayers();
+    const { x: w, y: h } = map.getSize(),
+      zoom = map.getZoom();
+    const taken = [
+      [0, 0, 320, 73],
+      [w - 73, 0, w, 170],
+      [0, h - 76, 165, h],
+      [0, h - 22, w, h],
+    ];
+    const visible = markers.filter((m) => map.hasLayer(m.marker));
+    for (const { ll } of visible) {
+      const { x, y } = map.latLngToContainerPoint(ll);
+      taken.push([x - 5, y - 5, x + 5, y + 5]);
     }
+    function place(ll, name, isStation) {
+      const { x, y } = map.latLngToContainerPoint(ll),
+        width = name.length * 7.4 + 12;
+      if (x < 0 || x > w || y < 0 || y > h) return;
+      for (const [dx, dy] of isStation
+        ? [
+            [width / 2 + 7, 0],
+            [-width / 2 - 7, 0],
+            [0, 21],
+            [0, -21],
+          ]
+        : [[0, 0]]) {
+        let l = x + dx - width / 2,
+          r = l + width,
+          t = y + dy - 10,
+          b = t + 20;
+        if (
+          l < 3 ||
+          r > w - 3 ||
+          t < 3 ||
+          b > h - 3 ||
+          taken.some(
+            ([a, c, d, e]) => l < d + 1 && r > a - 1 && t < e + 1 && b > c - 1,
+          )
+        )
+          continue;
+        taken.push([l, t, r, b]);
+        L.tooltip({
+          permanent: true,
+          interactive: false,
+          className: "place" + (isStation ? "" : " town"),
+          direction: "center",
+          offset: [dx, dy],
+          opacity: 1,
+        })
+          .setLatLng(ll)
+          .setContent(text("span", name))
+          .addTo(labels);
+        break;
+      }
+    }
+    for (const { ll, p } of visible) place(ll, p.name, true);
+    if (!streetMode && spec)
+      for (const [rank, x, y, name] of places) {
+        if (zoom < 10 + rank || visible.some((m) => m.p.name === name))
+          continue;
+        place(
+          map.unproject(
+            [spec.origin[0] * 256 + x, spec.origin[1] * 256 + y],
+            11,
+          ),
+          name,
+          false,
+        );
+      }
+  }
+  function renderRoutes() {
+    const stops = new Set();
+    for (const { line } of routeList) line.remove();
+    for (const { line, toggle, p } of routeList
+      .filter((v) => v.toggle.checked)
+      .sort((a, b) => a.old - b.old)) {
+      line.addTo(map);
+      p.stops.forEach((id) => stops.add(id));
+    }
+    for (const { marker, p } of markers)
+      if (stops.has(p.id)) marker.addTo(map);
+      else marker.remove();
+    el("summary").textContent = stops.size + " stations shown";
+    el("message").textContent = routeList.some((v) => v.toggle.checked)
+      ? ""
+      : "Select a route to see it on the map";
+    updateLabels();
+  }
+  function filter(period) {
+    document
+      .querySelectorAll("[data-period]")
+      .forEach((b) =>
+        b.setAttribute("aria-pressed", b.dataset.period === period),
+      );
+    for (const v of routeList)
+      v.toggle.checked = period === "all" || period === v.p.period;
+    renderRoutes();
+  }
+  for (const b of document.querySelectorAll("[data-period]"))
+    b.onclick = () => filter(b.dataset.period);
+  map.on("moveend resize", updateLabels);
+  renderRoutes();
+  const search = el("search"),
+    results = el("results");
+  function hide() {
+    results.hidden = true;
+  }
+  function find() {
+    const q = search.value.toLowerCase().trim();
+    results.replaceChildren();
+    const matches = markers
+      .filter((m) => m.p.name.toLowerCase().includes(q))
+      .slice(0, 15);
+    for (const { p, ll, marker } of matches) {
+      const b = text("button", p.name);
+      b.onclick = () => {
+        hide();
+        search.blur();
+        search.value = "";
+        if (!map.hasLayer(marker)) filter("all");
+        map.setView(ll, 16, { animate: false });
+        marker.openPopup();
+      };
+      results.append(b);
+    }
+    if (!matches.length) results.append(text("button", "No matching stations"));
+    results.hidden = false;
+  }
+  search.onfocus = search.oninput = find;
+  search.onkeydown = (e) => {
+    if (e.key === "Escape") hide();
+    if (e.key === "Enter") results.firstElementChild?.click();
   };
-  el("fit").onclick = () => {
-    map.closePopup();
-    map.fitBounds(layers.getBounds(), { padding: [24, 24], maxZoom: 16 });
-  };
-  // Initialise the viewport before Leaflet clips any SVG paths.
-  el("fit").onclick();
-  layers.addTo(map);
+  document.addEventListener("click", (e) => {
+    if (!el("top").contains(e.target)) hide();
+  });
+  function panel(open) {
+    el("panel").classList.toggle("expanded", open);
+    el("open").setAttribute("aria-expanded", open);
+  }
+  el("open").onclick = () => panel(true);
+  el("close").onclick = () => panel(false);
+  map.on("click", () => panel(false));
+  el("info").onclick = () => el("about").showModal();
+  el("dismiss").onclick = () => el("about").close();
+  new ResizeObserver(() => map.invalidateSize()).observe(el("map"));
 }
-start().catch((e) => {
-  console.error(e);
-  el("description").textContent =
-    "Could not load the atlas. Check the local server and regional data.";
+start().catch((error) => {
+  console.error(error);
+  el("message").textContent = "Map unavailable. Refresh to retry.";
 });
