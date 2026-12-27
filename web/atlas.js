@@ -130,6 +130,7 @@ async function start() {
   if (region.story) {
     if (region.id === "liverpool") {
       el("directory").hidden = false;
+      document.querySelectorAll(".replay-link").forEach(a=>a.hidden=false);
       el("directory").href = base + "stations/";
     }
     for (const id of ["story", "mobileStory"]) {
@@ -461,7 +462,7 @@ async function start() {
   el("dismiss").onclick = () => el("about").close();
   new ResizeObserver(() => map.invalidateSize()).observe(el("map"));
 }
-if (!document.querySelector("article[data-chapter]"))
+if (document.getElementById("region"))
   start().catch((error) => {
     console.error(error);
     el("message").textContent = "Map unavailable. Refresh to retry.";

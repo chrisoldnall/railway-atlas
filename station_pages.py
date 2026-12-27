@@ -1,3 +1,4 @@
+from station_changes import timeline
 """Build static, shareable station profiles from the Liverpool atlas."""
 from html import escape
 from urllib.parse import quote
@@ -18,9 +19,15 @@ def source(key, name):
 
 
 def page(title, body):
+    assets = ''
+    if 'id="timeline"' in body:
+        assets = """<link rel="stylesheet" href="../../../vendor/leaflet.css">
+        <script defer src="../../../vendor/leaflet.js"></script>
+        <script defer src="../../../atlas.js?v=9"></script>
+        <script defer src="../../../changes.js"></script>"""
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=8">
+{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=9">
 <header><a href="../../../?region=liverpool">← Railway Atlas</a><a href="../">History</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
@@ -96,6 +103,7 @@ def build(folder, target, sites, routes):
         body = f'''<a href="./">← All stations</a><article><small>{STATUS[status]} · Key year {year}</small>
         <h1>{name(key)}</h1><p>{escape(story)} {lead}</p>
         <a class="map" href="../../../?region=liverpool&amp;station={key}">Locate on the atlas ↗</a>
+        {timeline(key, sites[key], source(key,p['name']))}
         {narrative}{picture}{note}<h2>Follow the railway</h2>
         <div>Adjacent sites in the atlas · selected stops across different years</div>
         {''.join(lines)}{bibliography}<footer><a href="../{slug}.html">{title} →</a>
@@ -104,6 +112,7 @@ def build(folder, target, sites, routes):
     options = ''.join(f'<option value="{k}">{escape(r["properties"]["name"])}</option>' for k,r in routes.items())
     directory = f'''<small>Liverpool &amp; Merseyside</small><h1>Station stories</h1>
     <p>Explore the stations that shaped the railway. Select a station to enlarge the photographs, read its history and locate it on the map. Dates refer to the photographs.</p>
+    <a href="../1911.html">Watch the 1911 trains</a> · <a href="blundellsands-crosby.html#timeline">Trace Crosby’s three sites</a>
     <form onsubmit="return false"><input type="search" aria-label="Find a station" placeholder="Find a station">
     <select aria-label="Route"><option value="">All routes</option>{options}</select>
     <select aria-label="Status"><option value="">All stations</option><option value="open">Open</option>

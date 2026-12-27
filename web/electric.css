@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #12333a;
+  background: #f8f7f1;
+  font: 15px system-ui;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+button,
+select {
+  font: inherit;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 12px;
+  background: #e4efeb;
+  color: #103138;
+  cursor: pointer;
+}
+button:hover {
+  filter: brightness(0.92);
+}
+header,
+.banner,
+.jump,
+.key,
+#tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+header {
+  background: #103138;
+  color: white;
+  padding: 12px 3vw;
+}
+header a {
+  color: #a5ebda;
+  text-decoration: none;
+  font-weight: 600;
+}
+h1,
+h2 {
+  font: 26px Georgia;
+  margin: 0;
+}
+main {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+#map {
+  flex: 1;
+  background: #e9efe9;
+}
+#tools,
+section {
+  z-index: 1000;
+  background: #fffefa;
+  box-shadow: 0 4px 24px #10313829;
+  position: absolute;
+  border-radius: 17px;
+}
+#tools {
+  top: 16px;
+  right: 16px;
+  flex-direction: column;
+  padding: 6px;
+}
+#tools button {
+  width: 100%;
+  font-size: 18px;
+}
+#tools #fit {
+  font-size: 13px;
+}
+section {
+  top: 24px;
+  left: 24px;
+  width: 338px;
+  padding: 20px;
+}
+small {
+  font-size: 12px;
+  color: #466964;
+  font-weight: 600;
+}
+#clock {
+  font: 600 38px/1.2 system-ui;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1px;
+}
+#play {
+  background: #006953;
+  color: white;
+  min-width: 68px;
+}
+select {
+  padding: 9px 4px;
+}
+input {
+  width: 100%;
+  accent-color: #006953;
+  margin: 12px 0 0;
+  height: 26px;
+  cursor: pointer;
+}
+.jump button,
+#how {
+  background: none;
+  font-size: 12px;
+  padding: 5px 0;
+  color: #246458;
+}
+.key {
+  margin: 13px 0;
+  justify-content: start;
+  gap: 14px;
+  font-size: 12px;
+}
+.local {
+  --c: #0056be;
+}
+.fast {
+  --c: #b4430c;
+}
+.short {
+  --c: #8539a0;
+}
+.key span:before {
+  content: "";
+  background: var(--c);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+#details {
+  border-block: 1px solid #dae3df;
+  padding: 12px 0;
+  min-height: 72px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+#details b {
+  display: block;
+}
+#details button {
+  float: right;
+  padding: 4px 7px;
+}
+.note {
+  display: block;
+  margin-top: 6px;
+}
+#how {
+  text-decoration: underline;
+}
+.train {
+  background: transparent;
+  border: none;
+}
+.train span {
+  display: block;
+  position: absolute;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 2px solid white;
+  box-shadow: 0 1px 5px #102f3677;
+  left: 6px;
+  top: 6px;
+}
+.train span:after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  border-bottom: 8px solid white;
+  border-inline: 4.5px solid transparent;
+}
+.train.selected span {
+  outline: 3px solid #112f35;
+  z-index: 5;
+}
+.place,
+.place:before {
+  border: none;
+  box-shadow: none;
+  background: none;
+  color: #12333a;
+  font: bold 13px system-ui;
+  text-shadow:
+    0 0 3px white,
+    0 0 4px white,
+    1px 0 1px white;
+}
+dialog {
+  padding: 26px;
+  border: 0;
+  border-radius: 16px;
+  width: min(94vw, 530px);
+  line-height: 1.5;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #0b2835aa;
+}
+dialog a {
+  color: #006953;
+}
+#close {
+  float: right;
+}
+@media (max-width: 840px) {
+  header {
+    padding: 10px;
+    font-size: 13px;
+  }
+  h1 {
+    font-size: clamp(15px, 4.4vw, 21px);
+  }
+  header button {
+    padding: 7px;
+  }
+  section {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    border-radius: 0;
+    padding: 10px 16px max(9px, env(safe-area-inset-bottom));
+  }
+  .banner {
+    justify-content: start;
+  }
+  .banner > div {
+    margin-right: auto;
+  }
+  #clock {
+    font-size: 31px;
+  }
+  input {
+    margin: 0;
+  }
+  .key {
+    margin: 6px 0 9px;
+  }
+  #details {
+    min-height: 58px;
+    padding: 6px 0;
+  }
+  #tools {
+    right: 7px;
+    top: 7px;
+    gap: 3px;
+  }
+  #tools button {
+    padding: 7px;
+  }
+  .note {
+    margin: 0;
+  }
+  .place {
+    font-size: 11px;
+  }
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  section {
+    position: absolute;
+    left: 6px;
+    top: 6px;
+    width: 292px;
+    padding: 8px;
+  }
+  .key {
+    gap: 7px;
+  }
+  header {
+    padding: 4px 10px;
+  }
+}

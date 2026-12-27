@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>1911 · Liverpool to Southport | Railway Atlas</title>
+    <link rel="stylesheet" href="../../vendor/leaflet.css" />
+    <link rel="stylesheet" href="../../electric.css" />
+  </head>
+  <body>
+    <header>
+      <a href="../../?region=liverpool">← Atlas</a>
+      <h1>Exchange to Southport</h1>
+      <button id="about">Sources</button>
+    </header>
+    <main>
+      <div
+        id="map"
+        aria-label="Train positions on the Liverpool and Southport line"
+      ></div>
+      <div id="tools">
+        <button id="fit">Full line</button
+        ><button id="plus" aria-label="Zoom in">+</button
+        ><button id="minus" aria-label="Zoom out">−</button>
+      </div>
+      <section>
+        <div class="banner">
+          <div>
+            <small>1911 · Electric service</small>
+            <div id="clock">08:30</div>
+          </div>
+          <button id="play" disabled>Play</button>
+          <select id="speed" aria-label="Playback speed">
+            <option value="1">1×</option>
+            <option value="30">30×</option>
+            <option selected value="60">60×</option>
+            <option value="180">180×</option>
+            <option value="600">600×</option>
+          </select>
+        </div>
+        <input
+          type="range"
+          aria-label="Time of day"
+          id="slider"
+          min="300"
+          max="1450"
+          step="0.016666666666666666"
+          value="510"
+        />
+        <div class="jump">
+          <button data-at="300">05:00</button
+          ><button data-at="510">08:30</button
+          ><button data-at="720">Noon</button
+          ><button data-at="1050">17:30</button
+          ><button data-at="1435">23:55</button>
+        </div>
+        <div class="key">
+          <span class="local">Southport local</span
+          ><span class="short">Hall Road</span><span class="fast">Express</span>
+        </div>
+        <div id="details">Loading the timetable…</div>
+        <small class="note"
+          >Estimated positions ·
+          <button id="how">How to read this</button></small
+        >
+      </section>
+    </main>
+    <dialog>
+      <button id="close">Close</button>
+      <h2>A day on the electric railway</h2>
+      <p>
+        Dick, Kerr &amp; Co. drew the Lancashire and Yorkshire Railway’s 1911
+        timetable as five graphs. Time runs across each graph and distance runs
+        upwards. A line climbing from the bottom represents a departure from
+        Liverpool Exchange. A descending line heads towards Liverpool.
+      </p>
+      <p>
+        Starts are approximate readings from the printed grid. Solid lines
+        represent stopping trains, including the short workings to Hall Road.
+        Dashed lines represent expresses. Close crossings, faint strokes and the
+        breaks between graphs make some workings uncertain. This reconstruction
+        is selective.
+      </p>
+      <p>
+        For local journeys we use typical running times of 17 minutes to Hall
+        Road and 37–40 minutes to Southport, with a timing point at Hall Road
+        for through locals. Express durations follow the dashed lines. The clock
+        interpolates distance between timing points, without modelling stops,
+        acceleration or delays.
+      </p>
+      <p>
+        The tracks follow the atlas alignment over a modern map. The two sides
+        of the line separate directions visually. Only the Exchange–Southport
+        corridor is shown. Select a train to see its journey or a station to
+        read its history.
+      </p>
+      <a
+        id="source"
+        href="https://lyrs.org.uk/new/wp-content/uploads/2022/04/Document_1911_Dick_Kerr_Lpool_SPort_Electrification_Booklet.pdf#page=13"
+        >Original electric diagram · Figure 2, page 13 ↗</a
+      >
+    </dialog>
+    <script src="../../vendor/leaflet.js"></script>
+    <script src="../../atlas.js?v=9"></script>
+    <script src="../../electric.js"></script>
+  </body>
+</html>

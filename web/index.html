@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#102f36" />
     <title>Railway Atlas</title>
     <link rel="stylesheet" href="vendor/leaflet.css" />
-    <link rel="stylesheet" href="style.css?v=6" />
+    <link rel="stylesheet" href="style.css?v=9" />
   </head>
   <body>
     <header>
@@ -41,6 +41,7 @@
           ><button data-period="historic">Historic</button
           ><button data-period="current">Today</button>
         </div>
+        <a class="replay-link" href="regions/liverpool/1911.html" hidden>▶  Ride the 1911 timetable</a>
         <h2>Routes</h2>
         <div id="routes"></div>
         <h2>Station sites</h2>
@@ -102,6 +103,7 @@
         <div id="message" role="status">Loading railways…</div>
       </section>
       <div class="dock">
+        <a class="replay-link" href="regions/liverpool/1911.html" hidden>▶ 1911</a>
         <button id="open" aria-controls="panel" aria-expanded="false">
           Routes &amp; stations</button
         ><a id="mobileStory" hidden>History ↗</a>
@@ -129,6 +131,6 @@
       <a id="linefile">Routes</a> · <a id="pointfile">Stations</a>
     </dialog>
     <script src="vendor/leaflet.js"></script>
-    <script src="atlas.js?v=6"></script>
+    <script src="atlas.js?v=9"></script>
   </body>
 </html>

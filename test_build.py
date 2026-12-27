@@ -4,7 +4,19 @@ from liverpool import network, project
 
 
 class AtlasTests(unittest.TestCase):
+    def test_electric_day(self):
+        from replay import journeys
+        runs = journeys()
+        self.assertEqual(len(runs), 230)
+        self.assertLess(min(r['start'] for r in runs), 320)
+        self.assertTrue(1440 < max(r['finish'] for r in runs) <= 1450)
+        for r in runs:
+            self.assertLess(r['start'], r['finish'])
+            if r['hall']:
+                self.assertTrue(r['start'] < r['hall'] < r['finish'])
+
     def test_profiles(self):
+        from station_changes import CHANGES
         import tempfile
         from pathlib import Path
         import station_pages
@@ -14,9 +26,14 @@ class AtlasTests(unittest.TestCase):
             station_pages.build(folder, Path(tmp), sites, routes)
             profiles = Path(tmp) / "stations"
             directory = (profiles / "index.html").read_text()
+            self.assertTrue(CHANGES.keys() <= sites.keys())
             for key in sites:
                 self.assertIn(f'href="{key}.html"', directory)
                 page = (profiles / (key + ".html")).read_text()
+                if key in CHANGES:
+                    self.assertEqual(page.count('data-site='), len(CHANGES[key]))
+                if key == 'blundellsands-crosby':
+                    self.assertEqual(page.count('data-site="3"'), 2)
                 self.assertIn(f'station={key}"', page)
                 self.assertIn('class="line"', page)
                 self.assertIn('class="enlarge"', page)
