@@ -679,115 +679,22 @@ body:has(#home) {
   min-width: 0;
   background: #faf9f3;
 }
-.panel h1 {
-  font: normal 35px/1.06 Georgia;
-  letter-spacing: -0.04em;
-  margin: 10px 0 18px;
+#routePanel h2 {
+  margin: 0 0 12px;
 }
-#section,
-.tabs,
-.compare {
+#routePanel select {
+  width: 100%;
+  min-width: 0;
+  padding: 9px;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  width: 100%;
-  padding: 11px;
-  border: 1px solid #c9d6d1;
-  background: white;
-  font-weight: 600;
-}
-.tabs {
-  display: flex;
-  background: #e3ece8;
-  margin: 12px 0;
-  padding: 4px;
-  border: none;
-}
-.tabs button {
-  flex: 1;
-  padding: 8px 2px;
-  font-weight: 600;
-  font-size: 14px;
-  border-radius: 8px;
-  white-space: nowrap;
-}
-.tabs button[aria-pressed="true"] {
-  background: var(--ink);
-  color: white;
-}
-#reader {
-  min-height: 0;
-  overflow: auto;
-  padding: 0 4px 30px 0;
-  scrollbar-width: thin;
-}
-#reader > p {
-  margin: 2px 0 12px;
-  color: #3a615c;
+  margin-top: 9px;
   font-size: 14px;
 }
-.compare {
-  background: #fff0de;
-  color: #843719;
-  border-color: #f3d1af;
-}
-.stops {
-  margin: 15px 0;
-}
-.stops button {
-  width: 100%;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 5px;
-  padding: 12px 3px 12px 24px;
-  text-align: left;
-  font-size: 14px;
-}
-.stops button:before {
-  content: "";
-  position: absolute;
-  left: 7px;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  background: #007365;
-}
-.stops button:first-child:before {
-  top: 50%;
-}
-.stops button:last-child:before {
-  bottom: 50%;
-}
-.stops button:after {
-  content: "";
-  position: absolute;
-  left: 2px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: white;
-  border: 2px solid #00685c;
-}
-.stops button.via:after {
-  left: 5px;
-  transform: rotate(45deg);
-  background: #00685c;
-  border-radius: 0;
-  width: 4px;
-  height: 4px;
-}
-.stops .via,
-.stops .via b {
-  font-weight: 400;
-  color: #55736a;
-  font-size: 13px;
-}
-.stops b {
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-.stops button:hover {
-  background: #e3eee6;
+#routePanel #routes {
+  margin: 6px 0;
 }
 .plot {
   position: relative;
@@ -833,58 +740,15 @@ body:has(#home) {
 #legend strong {
   color: #ba4c16;
 }
-.notes h2 {
-  font: normal 28px Georgia;
-  margin: 14px 0;
-}
-.notes h3 {
-  font-size: 16px;
-  margin: 24px 0 0;
-}
-.notes p {
-  font: 18px/1.46 Georgia;
-  margin: 9px 0;
-}
-.notes button,
-.notes a {
-  color: #00685c;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  padding: 0;
-}
-.notes a {
-  font-size: 13px;
-}
-#reader .tabs {
-  margin-top: 0;
-}
-@media (max-width: 760px) {
+@media (max-width: 760px) and (orientation: portrait) {
   .journey {
-    grid-template-columns: 1fr;
-    grid-template-rows: 47% 53%;
+    grid-template-columns: 100%;
   }
-  .plot {
+  .journey .plot {
     grid-row: 1;
   }
   .panel {
-    padding: 10px 14px 0;
-  }
-  .panel .eyebrow,
-  .panel h1 {
-    display: none;
-  }
-  #switch {
-    max-width: 40%;
-    font-size: 12px;
-  }
-  #section {
-    padding: 8px;
-  }
-  .tabs {
-    margin: 7px 0;
-  }
-  .tabs button {
-    padding: 6px 1px;
+    padding: 12px 14px;
   }
   #legend {
     font-size: 11px;
@@ -894,8 +758,7 @@ body:has(#home) {
     font-size: 11px;
   }
 }
-.intro h2,
-.notes h2 {
+.intro h2 {
   text-transform: none;
 }
 #legend {
@@ -1016,19 +879,29 @@ body:has(#home) {
 #routeMap .leaflet-control-attribution {
   font-size: 10px;
 }
-@media (max-width: 760px) {
+@media (max-width: 760px) and (orientation: portrait) {
   .journey.expanded {
-    grid-template-rows: 49% 51%;
+    grid-template-rows: minmax(0, 1fr) auto;
   }
-  .expanded .panel {
-    padding-top: 9px;
+  #routePanel #routes {
+    display: flex;
+    gap: 12px;
+    margin: 3px 0;
   }
-  #section {
-    width: calc(100% - 68px);
+  #routePanel #routes label {
+    flex: 1;
+    gap: 6px;
+    font-size: 13px;
+    min-height: 39px;
   }
-  .expanded #hidePanel {
-    top: 13px;
+  #routePanel .swatch {
+    width: 14px;
   }
+  #routePanel select {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 760px) {
   #routeDock button,
   #routeDock a {
     font-size: 13px;
@@ -1056,5 +929,31 @@ body:has(#home) {
     width: 240px;
     left: 10px;
     transform: none;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .journey.expanded {
+    grid-template-columns: min(285px, 48vw) 1fr;
+  }
+  #routePanel {
+    padding: 8px 12px;
+  }
+  #routePanel h2 {
+    margin: 0 0 5px;
+  }
+  #routePanel #routes label {
+    min-height: 32px;
+    padding: 3px 0;
+  }
+  #routePanel select {
+    padding: 6px;
+    margin-top: 4px;
+  }
+  #routePanel #routes {
+    margin: 0;
+  }
+  .expanded #routeDock,
+  .expanded #player {
+    display: none;
   }
 }

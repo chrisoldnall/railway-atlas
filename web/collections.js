@@ -147,10 +147,14 @@ async function corridor(r) {
   document.title = r.name + " · Railway Atlas";
   document.body.innerHTML = `<header><a class="brand" href="./">← Railway Atlas</a><select id="switch" aria-label="Collection">${regions.map((item) => `<option value="${item.id}" ${item.id === r.id ? "selected" : ""}>${item.name}</option>`).join("")}</select><a href="stations.html?region=anglo-scottish" id="directory">Stations</a><button id="info">Sources</button></header>
  <div class="journey"><div class="panel" id="routePanel"><button id="hidePanel">Done ×</button>
- <div class="eyebrow">Intercity corridor · December 2026</div><h1>${r.name}</h1>
+ <h2>Routes</h2>
+ <div class="group" aria-label="Route period" role="group">
+ <button data-mode="both">Compare</button><button data-mode="wigan">Historic</button><button data-mode="bolton">Today</button></div>
+ <div id="routes">
+ <label><span class="swatch" style="--c:#00685c"></span>Via Bolton<input id="bolton" type="checkbox"></label>
+ <label><span class="swatch old" style="--c:#ba4c16"></span>Via Wigan · 2014<input id="wigan" type="checkbox"></label></div>
  <select id="section" aria-label="Journey section">${r.sections.map(([n], i) => `<option value="${i}">${n}</option>`).join("")}</select>
- <div class="tabs"><button id="today">08:12 service</button><button id="past">Route history</button></div>
- <div id="reader"></div></div>
+ <select id="jump" aria-label="Find a station or landmark"></select></div>
  <div class="plot"><div id="routeMap" aria-label="Interactive railway map"></div><button id="reset">Fit section</button><div id="legend"></div>
  <div id="player" hidden>
  <div><b>2014 · Via Wigan</b><output id="kilometres"></output></div>
@@ -175,7 +179,9 @@ async function corridor(r) {
   let playingRoute = false;
   let past = q.get("view") === "history",
     part = past
-      ? 5
+      ? q.get("section") === "0"
+        ? 0
+        : 5
       : r.sections[q.get("section")]
         ? Number(q.get("section"))
         : 0,
@@ -186,7 +192,7 @@ async function corridor(r) {
     maxZoom: 17,
     zoomControl: false,
   });
-  map.fitBounds(main, {animate:false});
+  map.fitBounds(main, { animate: false });
   L.control.zoom({ position: "topright" }).addTo(map);
   map.attributionControl
     .setPrefix(false)
@@ -214,7 +220,10 @@ async function corridor(r) {
     map.fitBounds(extent, {
       animate: false,
       paddingTopLeft: [38, map.getSize().x < 600 ? 45 : 74],
-      paddingBottomRight: [46, playingRoute ? 238 : 128],
+      paddingBottomRight: [
+        46,
+        el("routeDock").offsetWidth === 0 ? 58 : playingRoute ? 238 : 128,
+      ],
       maxZoom: 14,
     });
   }
@@ -255,7 +264,7 @@ async function corridor(r) {
   }
   function dots() {
     markers.clearLayers();
-    if (past || playingRoute)
+    if ((past || playingRoute) && (part === 5 || map.getZoom() >= 9))
       for (const [id, name, y, x, , , via, years] of lancashire.slice(0, 6)) {
         if (playingRoute ? via !== "wigan" : mode !== "both" && mode !== via)
           continue;
@@ -288,7 +297,7 @@ async function corridor(r) {
         call = !!p.time;
       if (
         !map.getBounds().contains(p.ll) ||
-        (!past && part === 0 && !call && map.getZoom() < 8.5)
+        (part === 0 && !call && map.getZoom() < 8.5 && i !== 18)
       )
         continue;
       const colour = playingRoute || i >= 18 ? amber : teal;
@@ -465,8 +474,11 @@ async function corridor(r) {
     el("oldRoute").setAttribute("aria-pressed", playingRoute);
     layers.clearLayers();
     el("section").value = part;
-    el("today").setAttribute("aria-pressed", !past);
-    el("past").setAttribute("aria-pressed", past);
+    const view = playingRoute ? "wigan" : past ? mode : "bolton";
+    for (const button of el("routePanel").querySelectorAll("[data-mode]"))
+      button.setAttribute("aria-pressed", button.dataset.mode === view);
+    el("bolton").checked = view !== "wigan";
+    el("wigan").checked = view !== "bolton";
     const [, a, b] = r.sections[part],
       active = main.slice(places[a].index, places[b].index + 1);
     extent = past && mode !== "bolton" ? active.concat(old) : active;
@@ -478,38 +490,18 @@ async function corridor(r) {
       extent = historic;
       line(historic, amber);
       token.addTo(map);
-      el("reader").innerHTML =
-        '<p>Edinburgh to Manchester Airport via Wigan North Western and Eccles. Points along the route include places passed without stopping.</p><button id="compare" class="compare">Compare both alignments →</button><div class="stops">' +
-        [0, 1, 4, 5, 6, 8, 9, 10, 18, 19, 20, 15, 16, 17]
-          .map(
-            (i) =>
-              '<button class="via" data-point="' +
-              i +
-              '">' +
-              places[i].name +
-              "</button>",
-          )
-          .join("") +
-        "</div>";
-      el("compare").onclick = showHistory;
     } else if (past) {
       if (mode === "wigan")
-        selected = selected.filter((i) => i === 10 || i >= 15);
+        selected = selected.filter((i) => i <= 10 || i >= 15);
       if (mode !== "bolton") selected.push(18, 19, 20);
       if (mode !== "wigan") line(active, teal);
       if (mode !== "bolton") {
-        const join = main.reduce(
-          (j, x, k) =>
-            x.distanceTo(old.at(-1)) < main[j].distanceTo(old.at(-1)) ? k : j,
-          0,
-        );
-        line([...old, ...main.slice(join, places[b].index + 1)], amber, true);
+        const path =
+          part === 0 && mode === "wigan"
+            ? historic
+            : [...old, ...main.slice(join, places[b].index + 1)];
+        line(path, amber, true);
       }
-      el("reader").innerHTML =
-        '<a class="compare" style="display:block;text-decoration:none" href="' +
-        root +
-        'preston.html">Read the full history →<br><small>8 OS maps · 6 closed stations · 4 photographs</small></a>' +
-        historyText(mode);
     } else {
       if (part)
         L.polyline(main, {
@@ -518,27 +510,26 @@ async function corridor(r) {
           interactive: false,
         }).addTo(layers);
       line(active, teal);
-      el("reader").innerHTML =
-        `<p>Weekdays · 08:12–11:44 · 3 h 32 min</p><button class="compare" id="compare">Compare Bolton &amp; Wigan →</button><div class="stops">${selected.map((i) => `<button data-point="${i}" class="${places[i].time ? "call" : "via"}"><span>${places[i].name}</span><b>${i === 5 ? "09:31–32" : i === 10 ? "10:44–47" : places[i].time || "Pass"}</b></button>`).join("")}</div>`;
-      el("compare").onclick = showHistory;
     }
+    const jump = el("jump");
+    jump.replaceChildren(new Option("Find a station or landmark…", ""));
+    for (const i of selected
+      .slice()
+      .sort((a, b) => places[a].name.localeCompare(places[b].name)))
+      jump.add(
+        new Option(
+          places[i].name +
+            (places[i].time && !past && !playingRoute
+              ? " · " + places[i].time
+              : ""),
+          String(i),
+        ),
+      );
     el("legend").innerHTML = past
       ? (mode !== "wigan" ? "<b>━ Bolton</b> " : "") +
         (mode !== "bolton" ? "<strong>┄ Wigan</strong>" : "") +
         " <span style='color:#59396e'>× Closed</span>"
       : "○ Scheduled stop　◆ Passing point";
-    el("reader")
-      .querySelectorAll("[data-point]")
-      .forEach((btn) => (btn.onclick = () => focus(+btn.dataset.point)));
-    el("reader")
-      .querySelectorAll("[data-mode]")
-      .forEach(
-        (btn) =>
-          (btn.onclick = () => {
-            mode = btn.dataset.mode;
-            render();
-          }),
-      );
     history.replaceState(
       null,
       "",
@@ -547,34 +538,45 @@ async function corridor(r) {
         (playingRoute
           ? "&view=2014"
           : past
-            ? "&view=history&via=" + mode
+            ? "&view=history&via=" + mode + (part === 0 ? "&section=0" : "")
             : "&section=" + part),
     );
-    el("reader").scrollTop = 0;
+
     fit();
     background();
     dots();
   }
-  function showHistory() {
+  function chooseRoute(next) {
     playingRoute = false;
-    sheet(true);
-    past = true;
-    part = 5;
-    mode = "both";
+    mode = next;
+    past = mode !== "bolton";
+    if (past && part !== 5) part = 5;
     render();
   }
+  for (const button of el("routePanel").querySelectorAll("[data-mode]"))
+    button.onclick = () => chooseRoute(button.dataset.mode);
+  for (const id of ["bolton", "wigan"])
+    el(id).onchange = () => {
+      const other = id === "bolton" ? "wigan" : "bolton";
+      chooseRoute(
+        el(id).checked && el(other).checked
+          ? "both"
+          : el(id).checked
+            ? id
+            : other,
+      );
+    };
+  el("jump").onchange = (e) => {
+    if (e.target.value !== "") focus(Number(e.target.value));
+  };
   el("section").onchange = (e) => {
     part = Number(e.target.value);
+    if (playingRoute) {
+      mode = "wigan";
+      past = true;
+    }
     playingRoute = false;
-    sheet(false);
-    past = false;
-    render();
-  };
-  el("past").onclick = showHistory;
-  el("today").onclick = () => {
-    playingRoute = false;
-    sheet(false);
-    past = false;
+    if (part !== 0 && part !== 5) past = false;
     render();
   };
   el("reset").onclick = () => {
@@ -607,36 +609,4 @@ async function corridor(r) {
     } else fit();
   }).observe(el("routeMap"));
   sea(map).catch(console.warn);
-}
-function historyText(mode) {
-  return `<div class="tabs">${["both", "wigan", "bolton"].map((m, j) => `<button data-mode="${m}" aria-pressed="${m === mode}">${["Compare", "2014", "2019"][j]}</button>`).join("")}</div>
-<article class="notes"><h2>${{ both: "Two ways into Manchester", wigan: "2014 · The electric route", bolton: "2019 · Back through Bolton" }[mode]}</h2>
-<p>Follow the line south from Preston. At Euxton, the Bolton route bends east towards Chorley. The other line continues south to Wigan. Both brought Scottish passengers to Manchester Airport at different times.</p>
-${
-  mode === "both"
-    ? `<h3>1841–43 · Building the link</h3>
-<p>The Bolton &amp; Preston Railway opened from Bolton to Rawlinson Bridge in February 1841. By December, trains could reach <button data-point="12">Chorley</button>. The missing piece was the connection to the North Union Railway. It opened at <button data-point="11">Euxton Junction</button> on 22 June 1843, giving trains a route north to Preston. The companies merged the following January.</p>
-<a href="https://www.hslc.org.uk/wp-content/uploads/2017/06/105-10-Greville.pdf#page=10">Greville · Railways of Lancashire ↗</a>`
-    : ""
-}
-${
-  mode !== "bolton"
-    ? `<h3>2014 · Following the wires</h3>
-<p>The first route ready for electric trains from Scotland took the longer way round. From <button data-point="18">Wigan North Western</button>, follow the West Coast Main Line towards Golborne. At the <button data-point="19">Lowton curve</button>, trains swung east onto the Liverpool and Manchester line, crossing Chat Moss to <button data-point="20">Eccles</button>.</p>
-<p>This explains why a passenger travelling between the same two cities could see a completely different stretch of Lancashire from the window. The change was in the timetable. Trains still ran through Chorley.</p>
-<a href="https://www.orr.gov.uk/media/18704/download#page=1">Passenger Focus · Track access application ↗</a><br>
-<a href="https://www.wigan.gov.uk/Docs/PDF/Council/Strategies-Plans-and-Policies/Transport-Strategy-and-Action-Plan-2013.pdf#page=25">Wigan’s 2013 route map ↗</a> · <a href="https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway">2014 services ↗</a>`
-    : ""
-}
-${
-  mode !== "wigan"
-    ? `<h3>2015 · Making room underground</h3>
-<p>South of Bolton the overhead wires needed room above the trains. Engineers enlarged <button data-point="14">Farnworth Tunnel</button> to carry two electrified tracks. Passenger trains returned on 14 December 2015, more than three years before the first electric services on the corridor.</p>
-<a href="https://www.networkrailmediacentre.co.uk/news/greater-manchester-rail-passengers-a-step-closer-to-greener-faster-more-reliable-services-as-enlarged-farnworth-tunnel-reopens">Network Rail · Reopening Farnworth ↗</a>
-<h3>2019 · Two different firsts</h3>
-<p>On 11 February, electric passenger trains began running between Manchester and Preston via <button data-point="13">Bolton</button>. The Scottish services followed with the May timetable. Northern’s trains from Barrow and Windermere to the airport moved the other way, taking the route through Wigan.</p>
-<a href="https://democracy.greatermanchester-ca.gov.uk/documents/s1754/08%20GMTC%2020190913%20Annual%20Rail%20Report.pdf#page=4">Greater Manchester Annual Rail Report §§2.5–6 ↗</a>`
-    : ""
-}
-</article>`;
 }
