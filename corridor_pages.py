@@ -6,7 +6,7 @@ import re
 from zipfile import ZipFile
 
 import gallery
-from station_pages import page
+from station_pages import profile_page
 
 REFERENCES = {
     'edinburgh-waverley': ('Network Rail · Waverley history', 'https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-edinburgh-waverly-station/'),
@@ -63,23 +63,19 @@ def build(c, target):
             continue
         n = notes[key]
         name = escape(p['name'])
-        status = ('Former station · ' + p['period'] if p['kind'] == 'former'
-                  else 'Scheduled call · ' + p['time'] if p.get('time') else 'Open station · Along the route')
         section = f'<a href="../preston.html#{p["archive"]}">View in the Preston chapter</a>' if p.get('archive') else ''
         more = ''
         if key in REFERENCES:
             label, url = REFERENCES[key]
             more = f'<li><a href="{url}">{label}</a></li>'
         paragraphs = ''.join(f'<p>{escape(text)}</p>' for text in n['history'])
-        body = f'''<article class="corridor"><small>Edinburgh → Manchester Airport</small>
-        <h1>{name}</h1><small>{status}</small>
-        <p><a class="map" href="../../../?region=anglo-scottish&amp;station={key}">Locate on the atlas ↗</a></p>
-        <h2>{escape(n['heading'])}</h2>{paragraphs}
-        {gallery.render(target, key, pictures(n))}
-        <h2>Then and now</h2><p>{escape(n['guide'])}</p>{maps(site, target)}
-        {section}<h2>Sources and further reading</h2><ul>
-        <li><a href="https://en.wikipedia.org/wiki/{n['source']}">{name} · station chronology and bibliography (Wikipedia)</a></li>
+        url = 'https://en.wikipedia.org/wiki/' + n['source']
+        survey = f"""<div id="survey"><h2>Then and now</h2>
+        <p>{escape(n['guide'])}</p>{maps(site, target)}{section}</div>"""
+        sources = f"""<h2 id="sources">Sources and further reading</h2><ul>
+        <li><a href="{url}">{name} · station chronology and bibliography (Wikipedia)</a></li>
         {more}<li><a href="../preston.html">Preston to Manchester · route history and timetables</a></li>
-        </ul><small>Each photograph links to its original record through the photographer’s credit.</small>
-        </article>'''
-        (pages / f'{key}.html').write_text(page(p['name'], body, 'anglo-scottish'))
+        </ul><small>Each photograph links to its original record through the photographer’s credit.</small>"""
+        html = profile_page(c, key, url, f'<h2>{escape(n["heading"])}</h2>{paragraphs}',
+                            gallery.render(target, key, pictures(n)), sources, survey=survey)
+        (pages / f'{key}.html').write_text(html, encoding='utf8')

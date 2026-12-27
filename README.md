@@ -37,6 +37,16 @@ GROUP BY p.id ORDER BY photographs DESC, p.name LIMIT 10;
 
 See [database.py](database.py) for the tables and [catalogue.py](catalogue.py) for validation. Images and survey tiles stay with their original publisher so existing links remain stable.
 
+## Station timelines
+
+The shared profile template uses [events.json](data/events.json). Add at least two milestones for each illustrated station, in reading order. Keep approximate dates as text and use the station name recorded for the period where known. Explain the change in the note and provide the evidence in the station bibliography. A change of name can keep the same location.
+
+```json
+{"date":"December 2008","name":"Manchester Airport","note":"A third platform opened.","layout":"3"}
+```
+
+Use an explicit latlon pair for each event away from the catalogue site. Use null where the earlier position cannot be placed confidently. The optional layout selects a passenger service diagram from [station_changes.py](station_changes.py). These symbols illustrate train movements. Use exact platform counts only where supported by records. The map always provides modern geographical context.
+
 ## Add a collection
 
 Create a folder such as `regions/exchange-study/`. Use lowercase letters, digits and single hyphens in IDs. Give it a `region.json` containing the display metadata.

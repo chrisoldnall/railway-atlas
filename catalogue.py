@@ -99,6 +99,21 @@ class Catalogue:
         self.events = read(data / 'events.json') if (data / 'events.json').exists() else {}
         if self.events.keys() - self.places.keys():
             raise ValueError('Unknown station in events')
+        for key in self.profiles:
+            events = self.events.get(key, [])
+            if len(events) < 2:
+                raise ValueError(f'{key}: provide at least two milestones')
+            for event in events:
+                if not all(isinstance(event.get(k), str) and event[k].strip()
+                           for k in ('date', 'name', 'note')):
+                    raise ValueError(f'{key}: incomplete timeline entry')
+                point = event.get('latlon')
+                if point is not None and not (
+                    isinstance(point, list) and len(point) == 2 and
+                    all(isinstance(n, (int, float)) for n in point) and
+                    -85.05113 <= point[0] <= 85.05113 and -180 <= point[1] <= 180
+                ):
+                    raise ValueError(f'{key}: invalid historical location')
         self.timetables = {p.stem: read(p) for p in (data / 'timetables').glob('*.json')}
         self.collections = {}
         for path in sorted((root / 'regions').glob('*/region.json')):

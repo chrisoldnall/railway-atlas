@@ -37,7 +37,7 @@ CREATE TABLE photos (
 );
 CREATE TABLE events (
     place TEXT REFERENCES places, position INTEGER, date_label TEXT, name TEXT,
-    note TEXT, location TEXT, PRIMARY KEY (place, position)
+    note TEXT, layout TEXT, location TEXT, PRIMARY KEY (place, position)
 );
 CREATE TABLE timetables (
     collection TEXT REFERENCES collections, id TEXT, observations TEXT,
@@ -80,6 +80,6 @@ def export(db, path):
                              [(key, i, *photo) for i, photo in enumerate(pictures(p))])
         for key, events in db.events.items():
             for i, event in enumerate(events):
-                conn.execute('INSERT INTO events VALUES (?,?,?,?,?,?)',
-                             (key, i, event['date'], event['name'], event.get('note'),
+                conn.execute('INSERT INTO events VALUES (?,?,?,?,?,?,?)',
+                             (key, i, event['date'], event['name'], event.get('note'), event.get('layout'),
                               json.dumps(event['latlon']) if 'latlon' in event else None))

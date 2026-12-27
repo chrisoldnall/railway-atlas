@@ -18,7 +18,7 @@ class AtlasTests(unittest.TestCase):
                 self.assertTrue(r['start'] < r['hall'] < r['finish'])
 
     def test_profiles(self):
-        CHANGES = DB.events
+        CHANGES = DB.collections["liverpool"].events
         import tempfile
         from pathlib import Path
         import station_pages
@@ -184,7 +184,7 @@ class MigrationTests(unittest.TestCase):
             with closing(sqlite3.connect(root / 'atlas.sqlite')) as conn:
                 self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
                 for table, count in [('places', 105), ('profiles', 99), ('routes', 8),
-                                     ('events', 45), ('photos', 184)]:
+                                     ('events', sum(len(v) for v in DB.events.values())), ('photos', 184)]:
                     self.assertEqual(conn.execute(f'SELECT count(*) FROM {table}').fetchone()[0], count)
             for name, c in DB.collections.items():
                 dest = root / name
@@ -195,6 +195,13 @@ class MigrationTests(unittest.TestCase):
                     if p['collection'] != name:
                         continue
                     page = (dest / 'stations' / f'{key}.html').read_text()
+                    events = c.events[key]
+                    self.assertGreaterEqual(len(events), 2)
+                    self.assertEqual(page.count('data-site='), len(events))
+                    self.assertIn('id="timeline"', page)
+                    self.assertIn('id="sources"', page)
+                    self.assertIn('class="diagram"', page)
+                    self.assertIn('id="photos"', page)
                     for photo in p['photos']:
                         self.assertTrue((dest / photo['path']).is_file())
                         self.assertIn(photo['path'], page)
@@ -203,6 +210,18 @@ class MigrationTests(unittest.TestCase):
                         self.assertTrue((dest / 'modern' / f'{key}.svg').is_file())
             runs = json.loads((root / 'liverpool/electric.json').read_text())['runs']
             self.assertEqual(len(runs), 230)
+
+    def test_timeline_evidence(self):
+        from station_changes import diagram
+        self.assertEqual(DB.events.keys(), DB.profiles.keys())
+        self.assertEqual(len(DB.events['blundellsands-crosby']), 4)
+        self.assertIsNone(DB.events['birkdale'][0]['latlon'])
+        self.assertEqual([event['layout'] for event in DB.events['manchester-airport']],
+                         ['2', '3', '3', '4'])
+        for events in DB.events.values():
+            for event in events:
+                if 'layout' in event:
+                    self.assertIn('<svg', diagram(event['layout']))
 
     def test_reuse_profile_from_another_map(self):
         from pathlib import Path

@@ -25,10 +25,10 @@ def page(title, body, region='liverpool'):
         assets = """<link rel="stylesheet" href="../../../vendor/leaflet.css">
         <script defer src="../../../vendor/leaflet.js"></script>
         <script defer src="../../../atlas.js?v=9"></script>
-        <script defer src="../../../changes.js"></script>"""
+        <script defer src="../../../changes.js?v=3"></script>"""
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=16">
+{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=19">
 <header><a href="../../../?region={region}">← Railway Atlas</a><a href="{history}">History</a><a href="../../../stations.html?region={region}">Stations</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
@@ -44,6 +44,33 @@ for(const link of document.querySelectorAll('.enlarge')) link.onclick=event=>{{
  viewer.showModal();
 }};
 </script></html>'''
+
+
+def profile_page(c, key, url, narrative, gallery, sources, *, extra='', footer='', survey=''):
+    """One station shell, regardless of the collection that owns its assets."""
+    site = c.sites[key]
+    p = site['properties']
+    region = c.meta['id']
+    info = [STATUS[p['status']]]
+    if p.get('kind') == 'former':
+        info = ['Former station', p['period']]
+    if p.get('crs'):
+        info.append(p['crs'])
+    if p.get('time'):
+        info.append('Scheduled call ' + p['time'])
+    if 'year' in c.profiles[key]:
+        info.append('Key year ' + c.profiles[key]['year'])
+    compare = '<a href="#survey">Maps</a>' if survey else ''
+    body = f"""<article class="profile corridor">
+      <a class="crumb" href="../../../stations.html?region={region}">← {escape(c.meta['name'])}</a>
+      <h1>{escape(p['name'])}</h1><small>{escape(' · '.join(info))}</small>
+      <nav class="jump"><a class="map" href="../../../?region={region}&amp;station={key}">Locate on the atlas ↗</a>
+      <a href="#timeline">Timeline</a><a href="#history">History</a>
+      <a href="#photos">Photos</a>{compare}<a href="#sources">Sources</a></nav>
+      {timeline(key, site, url, c.events, region)}
+      <div id="history">{narrative}</div><div id="photos">{gallery}</div>
+      {survey}{extra}{sources}<footer>{footer}<a href="#">Back to top ↑</a></footer></article>"""
+    return page(p['name'], body, region)
 
 
 def build(c, target):
@@ -94,15 +121,14 @@ def build(c, target):
         lead, narrative, bibliography = history(key, sites, pictures, essay, source)
         picture = render(c.folder, key, pictures)
         note = f'<p>{escape(p["note"])}</p>' if p['note'] else ''
-        body = f'''<a href="../../../stations.html?region=liverpool">← Liverpool stations</a><article><small>{STATUS[status]} · Key year {year}</small>
-        <h1>{name(key)}</h1><p>{escape(story)} {lead}</p>
-        <a class="map" href="../../../?region=liverpool&amp;station={key}">Locate on the atlas ↗</a>
-        {timeline(key, sites[key], source(key,p['name']), c.events)}
-        {narrative}{picture}{note}<h2>Follow the railway</h2>
+        extra = f"""<h2>Follow the railway</h2>
         <div>Adjacent sites in the atlas · selected stops across different years</div>
-        {''.join(lines)}{bibliography}<footer><a href="../{slug}.html">{title} →</a>
-        <a href="#">Back to top ↑</a></footer></article>'''
-        (out / (key+'.html')).write_text(page(p['name'], body), encoding='utf8')
+        {''.join(lines)}"""
+        html = profile_page(c, key, source(key, p['name']),
+                            f'<p>{escape(story)} {lead}</p>' + narrative + note,
+                            picture, bibliography, extra=extra,
+                            footer=f'<a href="../{slug}.html">{title} →</a>')
+        (out / (key+'.html')).write_text(html, encoding='utf8')
     directory = f'''<script>
     const target=new URL("../../../stations.html",location.href);
     target.search=location.search;

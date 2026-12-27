@@ -1,32 +1,226 @@
 {
-  "blundellsands-crosby": [
+  "adlington-lancashire": [
     {
-      "date": "24 July 1848",
-      "name": "Crosby",
-      "note": "North of Warren House Lane, now Mersey Road.",
-      "latlon": [
-        53.4855,
-        -3.03803
-      ]
+      "date": "1841",
+      "name": "Adlington",
+      "note": "The railway reached the district while trains still turned back at Rawlinson Bridge.",
+      "layout": "through"
     },
     {
-      "date": "1 June 1852",
-      "name": "Crosby",
-      "note": "About 250 yards north, just south of Blundellsands Road.",
-      "latlon": [
-        53.48722,
-        -3.03991
-      ]
+      "date": "December 1841",
+      "name": "Adlington",
+      "note": "The extension to Chorley put Adlington on a through route.",
+      "layout": "through"
     },
     {
-      "date": "1865",
-      "name": "Blundellsands for Crosby",
-      "note": "Across the road to the present site."
+      "date": "1960",
+      "name": "Adlington",
+      "note": "White Bear lost passenger services, leaving this station on the Bolton route.",
+      "layout": "through"
+    }
+  ],
+  "agecroft-bridge": [
+    {
+      "date": "May 1838",
+      "name": "Agecroft Bridge",
+      "note": "Regular trains began calling.",
+      "layout": "through"
     },
     {
-      "date": "November 1865",
-      "name": "Blundellsands & Crosby",
-      "note": "The name changed again on the same site."
+      "date": "Later in 1838",
+      "name": "Agecroft",
+      "note": "The name shortened and regular calls ceased.",
+      "layout": "closed"
+    },
+    {
+      "date": "October 1857",
+      "name": "Agecroft Bridge",
+      "note": "The railway restored both the Bridge name and regular services.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1861",
+      "name": "Agecroft Bridge",
+      "note": "The station closed permanently.",
+      "layout": "closed"
+    }
+  ],
+  "aigburth": [
+    {
+      "date": "1864",
+      "name": "Mersey Road",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1880",
+      "name": "Mersey Road & Aigburth",
+      "note": "The recorded name changed from Mersey Road.",
+      "layout": "through"
+    },
+    {
+      "date": "1972",
+      "name": "Mersey Road & Aigburth",
+      "note": "Passenger trains stopped calling.",
+      "layout": "closed"
+    },
+    {
+      "date": "January 1978",
+      "name": "Aigburth",
+      "note": "Electric services resumed under the shorter name Aigburth.",
+      "layout": "through"
+    },
+    {
+      "date": "Today",
+      "name": "Aigburth",
+      "note": "The station building stands above the tracks in the cutting.",
+      "layout": "through"
+    }
+  ],
+  "ainsdale": [
+    {
+      "date": "July 1848",
+      "name": "Ainsdale",
+      "note": "Ainsdale was an original stop on the coast line.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Ainsdale",
+      "note": "Electric services began. The separate inland station at Seaside was already open.",
+      "layout": "through"
+    },
+    {
+      "date": "1952",
+      "name": "Ainsdale",
+      "note": "The inland line closed. The coastal platforms remained in use.",
+      "layout": "through"
+    }
+  ],
+  "ainsdale-beach": [
+    {
+      "date": "1901",
+      "name": "Seaside",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1912",
+      "name": "Ainsdale Beach",
+      "note": "The recorded name changed from Seaside.",
+      "layout": "through"
+    },
+    {
+      "date": "1917",
+      "name": "Ainsdale Beach",
+      "note": "Passenger services were suspended.",
+      "layout": "closed"
+    },
+    {
+      "date": "April 1919",
+      "name": "Ainsdale Beach",
+      "note": "The station reopened.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1952",
+      "name": "Ainsdale Beach",
+      "note": "The route to Lord Street closed.",
+      "layout": "closed"
+    }
+  ],
+  "aintree": [
+    {
+      "date": "April 1849",
+      "name": "Aintree",
+      "note": "The station opened on the Ormskirk route.",
+      "layout": "through"
+    },
+    {
+      "date": "1906",
+      "name": "Aintree",
+      "note": "Electric trains reached Aintree from Liverpool.",
+      "layout": "through"
+    },
+    {
+      "date": "1911",
+      "name": "Aintree",
+      "note": "The railway recorded the electrical plant that supplied trains on this section.",
+      "layout": "mixed"
+    }
+  ],
+  "aintree-central": [
+    {
+      "date": "1880",
+      "name": "Aintree Racecourse",
+      "note": "Race trains served the new stop near the course.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1950",
+      "name": "Aintree Central",
+      "note": "The recorded name changed from Aintree Racecourse.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1952",
+      "name": "Aintree Central",
+      "note": "After the Southport service ended, regular trains from Liverpool turned back here.",
+      "layout": "terminus"
+    },
+    {
+      "date": "November 1960",
+      "name": "Aintree Central",
+      "note": "Regular passenger services ended. Race traffic continued.",
+      "layout": "race"
+    },
+    {
+      "date": "March 1963",
+      "name": "Aintree Central",
+      "note": "The final race traffic ended.",
+      "layout": "closed"
+    }
+  ],
+  "ardwick": [
+    {
+      "date": "November 1842",
+      "name": "Ardwick",
+      "note": "The station opened on the eastern approach to Manchester.",
+      "layout": "through"
+    },
+    {
+      "date": "2006",
+      "name": "Ardwick",
+      "note": "Closure proposals were shelved. The platforms on the Guide Bridge line survived.",
+      "layout": "through"
+    }
+  ],
+  "aughton-park": [
+    {
+      "date": "1907",
+      "name": "Aughton Park",
+      "note": "Platforms opened on the existing railway between Town Green and Ormskirk.",
+      "layout": "through"
+    },
+    {
+      "date": "April 1913",
+      "name": "Aughton Park",
+      "note": "Electric services began on the extension from Town Green.",
+      "layout": "through"
+    }
+  ],
+  "bank-hall": [
+    {
+      "date": "1850",
+      "name": "Bank Hall",
+      "note": "The Southport railway extended south through Bank Hall towards Sandhills.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Bank Hall",
+      "note": "Electric services began on the coastal line. Bank Hall became a distribution point for traction power.",
+      "layout": "through"
     }
   ],
   "birkdale": [
@@ -34,7 +228,8 @@
       "date": "July 1848",
       "name": "Gilbert’s Crossing",
       "note": "The first stopping place is too uncertain to plot.",
-      "latlon": null
+      "latlon": null,
+      "layout": "through"
     },
     {
       "date": "By December 1848",
@@ -43,22 +238,1705 @@
       "latlon": [
         53.6255,
         -3.02192
-      ]
+      ],
+      "layout": "through"
     },
     {
       "date": "1851–52",
       "name": "Birkdale",
-      "note": "The station moved nearer to Southport."
+      "note": "The station moved nearer to Southport.",
+      "layout": "through"
     },
     {
       "date": "1854",
       "name": "Birkdale Park",
-      "note": "The name advertised the growing district."
+      "note": "The name advertised the growing district.",
+      "layout": "through"
     },
     {
       "date": "1865",
       "name": "Birkdale",
-      "note": "The shorter name returned."
+      "note": "The shorter name returned.",
+      "layout": "through"
+    }
+  ],
+  "blackrod": [
+    {
+      "date": "February 1841",
+      "name": "Horwich Road",
+      "note": "The stop gave road access to Horwich.",
+      "layout": "through"
+    },
+    {
+      "date": "1888",
+      "name": "Blackrod",
+      "note": "After several intermediate names the station became Blackrod.",
+      "layout": "through"
+    },
+    {
+      "date": "1965",
+      "name": "Blackrod",
+      "note": "Passenger services on the Horwich branch ended.",
+      "layout": "through"
+    },
+    {
+      "date": "After 1988",
+      "name": "Blackrod",
+      "note": "The former works connection was lifted.",
+      "layout": "through"
+    }
+  ],
+  "blundellsands-crosby": [
+    {
+      "date": "24 July 1848",
+      "name": "Crosby",
+      "note": "North of Warren House Lane, now Mersey Road.",
+      "latlon": [
+        53.4855,
+        -3.03803
+      ],
+      "layout": "through"
+    },
+    {
+      "date": "1 June 1852",
+      "name": "Crosby",
+      "note": "About 250 yards north, just south of Blundellsands Road.",
+      "latlon": [
+        53.48722,
+        -3.03991
+      ],
+      "layout": "through"
+    },
+    {
+      "date": "1865",
+      "name": "Blundellsands for Crosby",
+      "note": "The platforms moved across Blundellsands Road to the present site.",
+      "layout": "through"
+    },
+    {
+      "date": "November 1865",
+      "name": "Blundellsands & Crosby",
+      "note": "The name changed again. The platforms stayed at the third site.",
+      "layout": "through"
+    }
+  ],
+  "bolton": [
+    {
+      "date": "1838",
+      "name": "Bolton Trinity Street",
+      "note": "Trains arrived from Salford at the Trinity Street site.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1843",
+      "name": "Bolton Trinity Street",
+      "note": "The northern connection to Preston was complete.",
+      "layout": "through"
+    },
+    {
+      "date": "1954",
+      "name": "Bolton Trinity Street",
+      "note": "Great Moor Street lost its regular passenger service.",
+      "layout": "through"
+    },
+    {
+      "date": "2019",
+      "name": "Bolton",
+      "note": "Electric trains began using the route through Bolton to Preston.",
+      "layout": "through"
+    }
+  ],
+  "bootle-new-strand": [
+    {
+      "date": "1850",
+      "name": "Marsh Lane",
+      "note": "The first station lay north of the road. Its exact position is omitted.",
+      "latlon": null,
+      "layout": "through"
+    },
+    {
+      "date": "1886",
+      "name": "Marsh Lane & Strand Road",
+      "note": "Replacement platforms south of the road.",
+      "layout": "through"
+    },
+    {
+      "date": "6 March 1967",
+      "name": "Bootle New Strand",
+      "note": "Named for the shopping centre.",
+      "layout": "through"
+    }
+  ],
+  "bootle-oriel-road": [
+    {
+      "date": "1876",
+      "name": "Bootle",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "2 June 1924",
+      "name": "Bootle Oriel Road",
+      "note": "The recorded name changed from Bootle.",
+      "layout": "through"
+    }
+  ],
+  "brunswick": [
+    {
+      "date": "June 1864",
+      "name": "Brunswick",
+      "note": "Passenger trains terminated at Sefton Street.",
+      "latlon": null,
+      "layout": "terminus"
+    },
+    {
+      "date": "March 1874",
+      "name": "Brunswick",
+      "note": "The dockside terminus lost its passenger trains to Central.",
+      "latlon": null,
+      "layout": "closed"
+    },
+    {
+      "date": "March 1998",
+      "name": "Brunswick",
+      "note": "A through station opened on the line between St Michaels and Central.",
+      "layout": "through"
+    }
+  ],
+  "buckshaw-parkway": [
+    {
+      "date": "1964",
+      "name": "ROF Chorley Halt",
+      "note": "The workers’ halt serving the ordnance factory closed.",
+      "latlon": null,
+      "layout": "closed"
+    },
+    {
+      "date": "October 2011",
+      "name": "Buckshaw Parkway",
+      "note": "New platforms near the former halt served the redeveloped village.",
+      "layout": "through"
+    }
+  ],
+  "burnage": [
+    {
+      "date": "1910",
+      "name": "Burnage",
+      "note": "A suburban stop opened a year after the line.",
+      "layout": "through"
+    },
+    {
+      "date": "1958",
+      "name": "Burnage",
+      "note": "The station was reconstructed ahead of electrification.",
+      "layout": "through"
+    },
+    {
+      "date": "1959",
+      "name": "Burnage",
+      "note": "Electric services began.",
+      "layout": "through"
+    },
+    {
+      "date": "2007",
+      "name": "Burnage",
+      "note": "The platforms were rebuilt.",
+      "layout": "through"
+    }
+  ],
+  "carlisle": [
+    {
+      "date": "September 1847",
+      "name": "Carlisle Citadel",
+      "note": "Two companies shared the new station behind William Tite’s frontage.",
+      "layout": "through"
+    },
+    {
+      "date": "1875",
+      "name": "Carlisle Citadel",
+      "note": "The joint station expanded to handle more routes.",
+      "layout": "junction"
+    },
+    {
+      "date": "January 1969",
+      "name": "Carlisle",
+      "note": "Closure of the route via Hawick removed one of the ways to Edinburgh.",
+      "layout": "junction"
+    }
+  ],
+  "carnforth": [
+    {
+      "date": "1846",
+      "name": "Carnforth and Yealand",
+      "note": "The original station had one platform.",
+      "layout": "through"
+    },
+    {
+      "date": "1857",
+      "name": "Carnforth",
+      "note": "The line towards Furness created a junction.",
+      "layout": "junction"
+    },
+    {
+      "date": "1880",
+      "name": "Carnforth",
+      "note": "A joint station replaced the earlier arrangements.",
+      "layout": "junction"
+    },
+    {
+      "date": "May 1970",
+      "name": "Carnforth",
+      "note": "The main-line platforms closed. Branch services still called on the other side.",
+      "layout": "branch"
+    }
+  ],
+  "childwall": [
+    {
+      "date": "December 1879",
+      "name": "Childwall",
+      "note": "Passenger trains began calling.",
+      "layout": "through"
+    },
+    {
+      "date": "1882",
+      "name": "Childwall",
+      "note": "Goods facilities opened.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1931",
+      "name": "Childwall",
+      "note": "Passenger calls ended, leaving goods traffic.",
+      "layout": "closed"
+    },
+    {
+      "date": "August 1943",
+      "name": "Childwall",
+      "note": "Goods facilities closed.",
+      "layout": "closed"
+    }
+  ],
+  "chorley": [
+    {
+      "date": "December 1841",
+      "name": "Chorley",
+      "note": "Trains from Bolton terminated here.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1843",
+      "name": "Chorley",
+      "note": "The connection at Euxton enabled journeys through to Preston.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1960",
+      "name": "Chorley",
+      "note": "Passenger services between Blackburn and Wigan ended.",
+      "layout": "junction"
+    },
+    {
+      "date": "1980s",
+      "name": "Chorley",
+      "note": "The station was rebuilt around the Bolton to Preston railway.",
+      "layout": "through"
+    }
+  ],
+  "clifton": [
+    {
+      "date": "June 1847",
+      "name": "Clifton Junction",
+      "note": "Four platforms served two railway alignments.",
+      "layout": "junction"
+    },
+    {
+      "date": "May 1974",
+      "name": "Clifton",
+      "note": "The station dropped Junction from its name.",
+      "layout": "junction"
+    },
+    {
+      "date": "Today",
+      "name": "Clifton",
+      "note": "The Bolton pair survives beside the former Bury alignment.",
+      "layout": "through"
+    }
+  ],
+  "coppull": [
+    {
+      "date": "October 1838",
+      "name": "Coppull",
+      "note": "The first platforms opened in the village.",
+      "latlon": null,
+      "layout": "through"
+    },
+    {
+      "date": "September 1895",
+      "name": "Coppull",
+      "note": "The platforms moved about seventy yards.",
+      "layout": "through"
+    },
+    {
+      "date": "October 1969",
+      "name": "Coppull",
+      "note": "Local trains stopped calling. The main line remained open.",
+      "layout": "closed"
+    }
+  ],
+  "cressington": [
+    {
+      "date": "1864",
+      "name": "Cressington site",
+      "note": "The railway opened in the cutting. Sources disagree on when trains first stopped here."
+    },
+    {
+      "date": "1873",
+      "name": "Cressington",
+      "note": "The stop appears in the April timetable.",
+      "layout": "through"
+    },
+    {
+      "date": "1972",
+      "name": "Cressington",
+      "note": "Passenger services ceased.",
+      "layout": "closed"
+    },
+    {
+      "date": "1977",
+      "name": "Cressington",
+      "note": "Work included a footbridge and longer platforms.",
+      "layout": "closed"
+    },
+    {
+      "date": "1978",
+      "name": "Cressington",
+      "note": "Electric trains began calling.",
+      "layout": "through"
+    }
+  ],
+  "curriehill": [
+    {
+      "date": "February 1848",
+      "name": "Currie",
+      "note": "The Caledonian opened a station outside the village.",
+      "layout": "through"
+    },
+    {
+      "date": "March 1951",
+      "name": "Currie",
+      "note": "The main-line station closed.",
+      "layout": "closed"
+    },
+    {
+      "date": "October 1987",
+      "name": "Curriehill",
+      "note": "British Rail reopened the same site under a new name.",
+      "layout": "through"
+    }
+  ],
+  "deansgate": [
+    {
+      "date": "July 1849",
+      "name": "Knot Mill and Deansgate",
+      "note": "The new elevated station opened on the South Junction line.",
+      "layout": "through"
+    },
+    {
+      "date": "Before 1971",
+      "name": "Knott Mill and Deansgate",
+      "note": "The spelling changed to Knott Mill.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1971",
+      "name": "Deansgate",
+      "note": "British Rail shortened the name.",
+      "layout": "through"
+    },
+    {
+      "date": "1988",
+      "name": "Deansgate",
+      "note": "The Windsor Link brought Bolton trains onto the viaduct.",
+      "layout": "through"
+    }
+  ],
+  "east-didsbury": [
+    {
+      "date": "1909",
+      "name": "East Didsbury and Parrs Wood",
+      "note": "The station opened on the Styal line.",
+      "layout": "through"
+    },
+    {
+      "date": "1959",
+      "name": "East Didsbury and Parrs Wood",
+      "note": "Electric services began.",
+      "layout": "through"
+    },
+    {
+      "date": "1974",
+      "name": "East Didsbury",
+      "note": "The reference to Parrs Wood disappeared.",
+      "layout": "through"
+    },
+    {
+      "date": "2013",
+      "name": "East Didsbury",
+      "note": "Metrolink opened a separate terminus nearby.",
+      "layout": "through"
+    }
+  ],
+  "eccles": [
+    {
+      "date": "1830",
+      "name": "Eccles",
+      "note": "The Liverpool and Manchester Railway opened a stop here.",
+      "layout": "through"
+    },
+    {
+      "date": "1971",
+      "name": "Eccles",
+      "note": "The old buildings were demolished as the station contracted.",
+      "layout": "through"
+    },
+    {
+      "date": "2013",
+      "name": "Eccles",
+      "note": "A new ticket office opened.",
+      "layout": "through"
+    }
+  ],
+  "edinburgh-waverley": [
+    {
+      "date": "1846",
+      "name": "North Bridge",
+      "note": "The North British Railway opened its terminus at North Bridge.",
+      "latlon": null,
+      "layout": "terminus"
+    },
+    {
+      "date": "1847",
+      "name": "North Bridge · General · Canal Street",
+      "note": "General and Canal Street opened nearby. Three stations now shared the valley.",
+      "latlon": null,
+      "layout": "three"
+    },
+    {
+      "date": "1866–68",
+      "name": "Edinburgh Waverley",
+      "note": "The North British combined the stations into one complex.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1892–96",
+      "name": "Edinburgh Waverley",
+      "note": "Rebuilding opened up the tracks beneath North Bridge. Additional tunnels at the Mound, Haymarket and Calton Hill increased capacity.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1991",
+      "name": "Edinburgh Waverley",
+      "note": "Electric trains from London reached Waverley over the East Coast route.",
+      "layout": "mixed"
+    }
+  ],
+  "euxton-balshaw-lane": [
+    {
+      "date": "2 September 1895",
+      "name": "Balshaw Lane and Euxton",
+      "note": "The new station replaced the earlier Euxton stop. Site 1 marks the buildings on the six-inch survey.",
+      "latlon": [
+        53.660293,
+        -2.671738
+      ],
+      "layout": "through"
+    },
+    {
+      "date": "October 1969",
+      "name": "Balshaw Lane and Euxton",
+      "note": "The original station closed.",
+      "latlon": [
+        53.660293,
+        -2.671738
+      ],
+      "layout": "closed"
+    },
+    {
+      "date": "December 1997",
+      "name": "Euxton Balshaw Lane",
+      "note": "The platforms reopened under the reversed name. Site 2 marks the modern station reference point.",
+      "layout": "through"
+    }
+  ],
+  "farnworth": [
+    {
+      "date": "May 1838",
+      "name": "Tunnel",
+      "note": "The station took its name from the tunnel.",
+      "layout": "through"
+    },
+    {
+      "date": "1841",
+      "name": "Tunnel",
+      "note": "The first stop closed.",
+      "layout": "closed"
+    },
+    {
+      "date": "September 1845",
+      "name": "Halshaw Moor",
+      "note": "Passenger services resumed.",
+      "layout": "through"
+    },
+    {
+      "date": "1852",
+      "name": "Halshaw Moor and Farnworth",
+      "note": "Farnworth appeared on the signs.",
+      "layout": "through"
+    },
+    {
+      "date": "1870",
+      "name": "Farnworth and Halshaw Moor",
+      "note": "The two names changed order.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1974",
+      "name": "Farnworth",
+      "note": "The name shortened to Farnworth.",
+      "layout": "through"
+    },
+    {
+      "date": "2015–16",
+      "name": "Farnworth",
+      "note": "The enlarged bore took both tracks, changing the approach to the platforms.",
+      "layout": "through"
+    }
+  ],
+  "fazakerley": [
+    {
+      "date": "November 1848",
+      "name": "Simonswood",
+      "note": "The railway opened a stop on the line towards Bury.",
+      "layout": "through"
+    },
+    {
+      "date": "Before 1860",
+      "name": "Aintree",
+      "note": "The stop briefly shared a name with another station.",
+      "layout": "through"
+    },
+    {
+      "date": "1860",
+      "name": "Fazakerley",
+      "note": "The railway adopted Fazakerley to distinguish the two stops.",
+      "layout": "through"
+    },
+    {
+      "date": "1977",
+      "name": "Fazakerley",
+      "note": "Electric trains began running through to Kirkby.",
+      "layout": "through"
+    }
+  ],
+  "formby": [
+    {
+      "date": "1848",
+      "name": "Formby & Altcar",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1866",
+      "name": "Formby",
+      "note": "The recorded name changed from Formby & Altcar.",
+      "layout": "through"
+    },
+    {
+      "date": "1913",
+      "name": "Formby",
+      "note": "Station rebuilt.",
+      "layout": "through"
+    }
+  ],
+  "freshfield": [
+    {
+      "date": "By April 1854",
+      "name": "Freshfield",
+      "note": "The timetable records a stop between Formby and Ainsdale.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Freshfield",
+      "note": "Electrification brought electric trains to the coast route.",
+      "layout": "through"
+    }
+  ],
+  "garston": [
+    {
+      "date": "April 1874",
+      "name": "Garston",
+      "note": "The station opened on the route through to Hunts Cross.",
+      "layout": "through"
+    },
+    {
+      "date": "1972",
+      "name": "Garston",
+      "note": "The platforms lost passenger services.",
+      "layout": "closed"
+    },
+    {
+      "date": "January 1978",
+      "name": "Garston",
+      "note": "Garston became the southern terminus of the electric service.",
+      "layout": "terminus"
+    },
+    {
+      "date": "May 1983",
+      "name": "Garston",
+      "note": "The extension to Hunts Cross restored through running.",
+      "layout": "through"
+    },
+    {
+      "date": "2006",
+      "name": "Garston",
+      "note": "Garston closed as Liverpool South Parkway took over.",
+      "layout": "closed"
+    }
+  ],
+  "gateacre": [
+    {
+      "date": "December 1879",
+      "name": "Gateacre (for Woolton)",
+      "note": "The station opened on the extension line.",
+      "layout": "through"
+    },
+    {
+      "date": "By 1914",
+      "name": "Gateacre",
+      "note": "Junctions and sidings had expanded around the stop.",
+      "layout": "through"
+    },
+    {
+      "date": "1960",
+      "name": "Gateacre",
+      "note": "After the Aintree service ended, passenger trains from Liverpool turned back here.",
+      "layout": "terminus"
+    },
+    {
+      "date": "April 1972",
+      "name": "Gateacre",
+      "note": "The final passenger service to Central ran.",
+      "layout": "closed"
+    },
+    {
+      "date": "August 1973",
+      "name": "Gateacre",
+      "note": "Fire damaged the signal box. The line was subsequently reduced to one track.",
+      "layout": "closed"
+    }
+  ],
+  "gatley": [
+    {
+      "date": "1909",
+      "name": "Gatley for Cheadle",
+      "note": "The station advertised onward journeys by road to Cheadle.",
+      "layout": "through"
+    },
+    {
+      "date": "By 1960",
+      "name": "Gatley for Cheadle",
+      "note": "Electric trains ran every half hour.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1974",
+      "name": "Gatley",
+      "note": "The station dropped the Cheadle suffix.",
+      "layout": "through"
+    },
+    {
+      "date": "1993",
+      "name": "Gatley",
+      "note": "The new airport branch added a destination south of Gatley.",
+      "layout": "through"
+    }
+  ],
+  "golborne-south": [
+    {
+      "date": "By October 1839",
+      "name": "Golborne Gate",
+      "note": "North Union trains called here.",
+      "layout": "through"
+    },
+    {
+      "date": "By 1847",
+      "name": "Golborne",
+      "note": "The name shortened.",
+      "layout": "through"
+    },
+    {
+      "date": "1890s",
+      "name": "Golborne",
+      "note": "Widening left platforms on the slow tracks of a four-track railway.",
+      "layout": "through"
+    },
+    {
+      "date": "February 1949",
+      "name": "Golborne South",
+      "note": "South distinguished the station from Golborne North.",
+      "layout": "through"
+    },
+    {
+      "date": "1961",
+      "name": "Golborne South",
+      "note": "Passenger services ended. Sources differ on the precise day.",
+      "layout": "closed"
+    },
+    {
+      "date": "May 1967",
+      "name": "Golborne South",
+      "note": "Goods traffic ceased.",
+      "layout": "closed"
+    }
+  ],
+  "hall-road": [
+    {
+      "date": "1874",
+      "name": "Hall Road",
+      "note": "A new stop opened on the existing coastal railway.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Hall Road",
+      "note": "Electrification made Hall Road a turning point for local services.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1911",
+      "name": "Hall Road",
+      "note": "The working diagram distinguishes short workings from trains continuing to Southport.",
+      "layout": "mixed"
+    }
+  ],
+  "haymarket": [
+    {
+      "date": "February 1842",
+      "name": "Haymarket",
+      "note": "Glasgow trains terminated here at the western edge of Edinburgh.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1847",
+      "name": "Haymarket",
+      "note": "The extension through the gardens made Haymarket a through station.",
+      "layout": "through"
+    },
+    {
+      "date": "December 2013",
+      "name": "Haymarket",
+      "note": "A new concourse opened over the tracks.",
+      "layout": "through"
+    }
+  ],
+  "headbolt-lane": [
+    {
+      "date": "March 2022",
+      "name": "Headbolt Lane",
+      "note": "Work began on the existing railway east of Kirkby.",
+      "layout": "passing"
+    },
+    {
+      "date": "5 October 2023",
+      "name": "Headbolt Lane",
+      "note": "Two Merseyrail tracks end at buffers. Wigan trains use a separate third platform.",
+      "layout": "end-on"
+    }
+  ],
+  "heald-green": [
+    {
+      "date": "1909",
+      "name": "Heald Green",
+      "note": "Trains continued south towards Styal and Wilmslow.",
+      "layout": "through"
+    },
+    {
+      "date": "1993",
+      "name": "Heald Green",
+      "note": "The airport branch diverged south of the station.",
+      "layout": "junction"
+    },
+    {
+      "date": "Today",
+      "name": "Heald Green",
+      "note": "A south-facing connection completes the triangular junction.",
+      "layout": "junction"
+    }
+  ],
+  "hightown": [
+    {
+      "date": "1848",
+      "name": "Hightown",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1850s",
+      "name": "Hightown & Ince",
+      "note": "The recorded name changed from Hightown.",
+      "layout": "through"
+    },
+    {
+      "date": "By 1861",
+      "name": "Hightown",
+      "note": "The recorded name changed from Hightown & Ince.",
+      "layout": "through"
+    }
+  ],
+  "hillside": [
+    {
+      "date": "May 1926",
+      "name": "Hillside",
+      "note": "The railway added a stop between Ainsdale and Birkdale.",
+      "layout": "through"
+    },
+    {
+      "date": "1977",
+      "name": "Hillside",
+      "note": "Liverpool trains began using the underground Link in place of Exchange.",
+      "layout": "through"
+    }
+  ],
+  "horwich-parkway": [
+    {
+      "date": "July 1999",
+      "name": "Horwich Parkway",
+      "note": "New platforms served the stadium and Middlebrook development.",
+      "layout": "through"
+    },
+    {
+      "date": "2007",
+      "name": "Horwich Parkway",
+      "note": "A ticket office opened.",
+      "layout": "through"
+    },
+    {
+      "date": "2021",
+      "name": "Horwich Parkway",
+      "note": "Transport for Greater Manchester took over management.",
+      "layout": "through"
+    }
+  ],
+  "hunts-cross": [
+    {
+      "date": "May 1874",
+      "name": "Hunts Cross",
+      "note": "The station opened with four platforms.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1983",
+      "name": "Hunts Cross",
+      "note": "Electric trains from Garston began turning back here.",
+      "layout": "mixed"
+    },
+    {
+      "date": "Today",
+      "name": "Hunts Cross",
+      "note": "Three platforms serve terminating and through trains.",
+      "layout": "mixed"
+    }
+  ],
+  "kearsley": [
+    {
+      "date": "1838",
+      "name": "Ringley",
+      "note": "The original stop opened as Ringley.",
+      "layout": "through"
+    },
+    {
+      "date": "Later in 1838",
+      "name": "Stoneclough",
+      "note": "The name changed within the year.",
+      "layout": "through"
+    },
+    {
+      "date": "1894",
+      "name": "Kearsley and Stoneclough",
+      "note": "Both communities appeared on the signs.",
+      "layout": "through"
+    },
+    {
+      "date": "1903",
+      "name": "Kearsley",
+      "note": "The railway shortened the name.",
+      "layout": "through"
+    },
+    {
+      "date": "2015",
+      "name": "Kearsley",
+      "note": "Electrification works affected the footbridge.",
+      "layout": "through"
+    }
+  ],
+  "kingsknowe": [
+    {
+      "date": "1848",
+      "name": "King’s Knowe or Slateford",
+      "note": "The original stop served two places.",
+      "layout": "through"
+    },
+    {
+      "date": "1853",
+      "name": "King’s Knowe",
+      "note": "Slateford got its own station and the shared name disappeared.",
+      "layout": "through"
+    },
+    {
+      "date": "1917–19",
+      "name": "Kingsknowe",
+      "note": "The station closed temporarily during the war.",
+      "layout": "closed"
+    },
+    {
+      "date": "July 1964",
+      "name": "Kingsknowe",
+      "note": "A second closure left the platforms without passenger trains.",
+      "layout": "closed"
+    },
+    {
+      "date": "February 1971",
+      "name": "Kingsknowe",
+      "note": "Passenger trains returned.",
+      "layout": "through"
+    }
+  ],
+  "kirkby": [
+    {
+      "date": "1848",
+      "name": "Kirkby",
+      "note": "The railway opened a stop in a rural district.",
+      "layout": "through"
+    },
+    {
+      "date": "1977",
+      "name": "Kirkby",
+      "note": "Rebuilding created a transfer point between electric trains and services towards Wigan.",
+      "layout": "end-on"
+    },
+    {
+      "date": "October 2023",
+      "name": "Kirkby",
+      "note": "The interchange moved to Headbolt Lane. Electric trains now continue through Kirkby.",
+      "layout": "through"
+    }
+  ],
+  "kirkdale": [
+    {
+      "date": "1848",
+      "name": "Bootle Lane",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1876",
+      "name": "Kirkdale",
+      "note": "The recorded name changed from Bootle Lane.",
+      "layout": "junction"
+    },
+    {
+      "date": "1977",
+      "name": "Kirkdale",
+      "note": "Electrification towards Kirkby brought both branches into the new city service.",
+      "layout": "junction"
+    }
+  ],
+  "kirknewton": [
+    {
+      "date": "February 1848",
+      "name": "Kirknewton",
+      "note": "The Caledonian opened the station.",
+      "layout": "through"
+    },
+    {
+      "date": "April 1848",
+      "name": "Midcalder and Kirknewton",
+      "note": "The sign named both settlements.",
+      "layout": "through"
+    },
+    {
+      "date": "Around 1855",
+      "name": "Midcalder",
+      "note": "The shorter name took over.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1982",
+      "name": "Kirknewton",
+      "note": "Kirknewton returned to the signs at the level crossing.",
+      "layout": "through"
+    }
+  ],
+  "knotty-ash": [
+    {
+      "date": "1879",
+      "name": "Old Swan & Knotty Ash",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1888",
+      "name": "Knotty Ash & Stanley",
+      "note": "The recorded name changed from Old Swan & Knotty Ash.",
+      "layout": "through"
+    },
+    {
+      "date": "1960",
+      "name": "Knotty Ash & Stanley",
+      "note": "Passenger trains ceased to call.",
+      "layout": "closed"
+    }
+  ],
+  "lancaster": [
+    {
+      "date": "1846",
+      "name": "Lancaster Castle",
+      "note": "A through station opened on the western side of the town.",
+      "layout": "through"
+    },
+    {
+      "date": "1900–06",
+      "name": "Lancaster Castle",
+      "note": "The London and North Western enlarged the station and remodelled the frontage.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1969",
+      "name": "Lancaster",
+      "note": "The station dropped Castle from its name.",
+      "layout": "through"
+    }
+  ],
+  "leyland": [
+    {
+      "date": "October 1838",
+      "name": "Golden Hill",
+      "note": "The North Union opened a two-platform stop.",
+      "layout": "through"
+    },
+    {
+      "date": "Later in 1838",
+      "name": "Leyland",
+      "note": "The name changed to Leyland.",
+      "layout": "through"
+    },
+    {
+      "date": "1983",
+      "name": "Leyland",
+      "note": "A photograph records a Manchester train on the up slow line of the four-track railway.",
+      "layout": "through"
+    },
+    {
+      "date": "2014",
+      "name": "Leyland",
+      "note": "A new ticket office opened.",
+      "layout": "through"
+    }
+  ],
+  "liverpool-central": [
+    {
+      "date": "January 1892",
+      "name": "Liverpool Central Low Level",
+      "note": "Trains from the Wirral terminated below the surface station.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1972",
+      "name": "Liverpool Central Low Level",
+      "note": "The upper terminus closed. The lower railway remained.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1977",
+      "name": "Liverpool Central",
+      "note": "Northern Line trains reached the rebuilt station. The Wirral service used a deeper loop.",
+      "layout": "levels"
+    },
+    {
+      "date": "1978",
+      "name": "Liverpool Central",
+      "note": "Through trains reached Garston. The Northern Line uses two platform faces above the deeper Wirral Loop.",
+      "layout": "levels"
+    }
+  ],
+  "liverpool-central-high-level": [
+    {
+      "date": "2 March 1874",
+      "name": "Liverpool Central",
+      "note": "The Cheshire Lines Committee opened its surface terminus on Ranelagh Street.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1892",
+      "name": "Liverpool Central High Level",
+      "note": "A separate Mersey Railway terminus opened underneath the train shed.",
+      "layout": "terminus"
+    },
+    {
+      "date": "15 April 1972",
+      "name": "Liverpool Central High Level",
+      "note": "The final Gateacre service left the upper station. Passenger use of the surface platforms ended.",
+      "layout": "closed"
+    }
+  ],
+  "liverpool-exchange": [
+    {
+      "date": "May 1850",
+      "name": "Exchange / Tithebarn Street",
+      "note": "The two companies shared a terminus but used different names.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1859",
+      "name": "Liverpool Exchange",
+      "note": "Exchange became the common name.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1888",
+      "name": "Liverpool Exchange",
+      "note": "A larger terminus replaced the original building.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1977",
+      "name": "Liverpool Exchange",
+      "note": "The terminus closed. Trains entered the underground Link via Moorfields.",
+      "layout": "closed"
+    }
+  ],
+  "liverpool-south-parkway": [
+    {
+      "date": "2005",
+      "name": "Allerton",
+      "note": "Allerton closed to allow construction of the new interchange.",
+      "latlon": null,
+      "layout": "closed"
+    },
+    {
+      "date": "June 2006",
+      "name": "Liverpool South Parkway",
+      "note": "A walkway linked the main-line and Northern Line platforms on different alignments.",
+      "layout": "crossing"
+    }
+  ],
+  "lockerbie": [
+    {
+      "date": "September 1847",
+      "name": "Lockerbie",
+      "note": "The first trains ran between Carlisle and Beattock.",
+      "layout": "through"
+    },
+    {
+      "date": "1863",
+      "name": "Lockerbie",
+      "note": "The line via Lochmaben made this a junction for Dumfries.",
+      "layout": "junction"
+    },
+    {
+      "date": "1952",
+      "name": "Lockerbie",
+      "note": "Branch passenger services ended.",
+      "layout": "through"
+    },
+    {
+      "date": "1966",
+      "name": "Lockerbie",
+      "note": "Goods traffic on the branch finished.",
+      "layout": "through"
+    }
+  ],
+  "lostock": [
+    {
+      "date": "Around 1852",
+      "name": "Lostock Junction",
+      "note": "Platforms served the Preston and Wigan arms of the junction.",
+      "layout": "junction"
+    },
+    {
+      "date": "November 1966",
+      "name": "Lostock Junction",
+      "note": "The station closed. Both routes remained in use.",
+      "layout": "closed"
+    },
+    {
+      "date": "May 1988",
+      "name": "Lostock Parkway",
+      "note": "Replacement platforms served the Preston arm alone.",
+      "layout": "branch"
+    },
+    {
+      "date": "Today",
+      "name": "Lostock",
+      "note": "The shorter name appears on the signs.",
+      "layout": "branch"
+    }
+  ],
+  "lostock-lane": [
+    {
+      "date": "November 1846",
+      "name": "Lostock Lane",
+      "note": "The station opened west of the road bridge.",
+      "layout": "through"
+    },
+    {
+      "date": "June 1879",
+      "name": "Lostock Lane",
+      "note": "The stop closed. Trains continued through the site.",
+      "layout": "closed"
+    },
+    {
+      "date": "2010",
+      "name": "Lostock Lane",
+      "note": "The bridge still marked the former station site.",
+      "layout": "closed"
+    }
+  ],
+  "lydiate": [
+    {
+      "date": "1884",
+      "name": "Lydiate",
+      "note": "Trains began calling on the inland route to Southport.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1917",
+      "name": "Lydiate",
+      "note": "Wartime closure interrupted services.",
+      "layout": "closed"
+    },
+    {
+      "date": "April 1919",
+      "name": "Lydiate",
+      "note": "Trains returned to the platforms.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1952",
+      "name": "Lydiate",
+      "note": "The passenger route closed permanently.",
+      "layout": "closed"
+    }
+  ],
+  "maghull": [
+    {
+      "date": "April 1849",
+      "name": "Maghull",
+      "note": "Trains began calling on the Liverpool to Ormskirk route.",
+      "layout": "through"
+    },
+    {
+      "date": "2018",
+      "name": "Maghull",
+      "note": "Maghull North opened between this station and Town Green.",
+      "layout": "through"
+    }
+  ],
+  "maghull-north": [
+    {
+      "date": "2017",
+      "name": "Maghull North",
+      "note": "Construction was under way beside the existing railway.",
+      "layout": "passing"
+    },
+    {
+      "date": "18 June 2018",
+      "name": "Maghull North",
+      "note": "Passenger services began at the new platforms between Maghull and Town Green.",
+      "layout": "through"
+    }
+  ],
+  "manchester-airport": [
+    {
+      "date": "May 1993",
+      "name": "Manchester Airport",
+      "note": "The airport branch opened with two terminal platforms.",
+      "layout": "2"
+    },
+    {
+      "date": "December 2008",
+      "name": "Manchester Airport",
+      "note": "A third platform opened.",
+      "layout": "3"
+    },
+    {
+      "date": "2014",
+      "name": "Manchester Airport",
+      "note": "Metrolink reached the airport interchange.",
+      "layout": "3"
+    },
+    {
+      "date": "2015",
+      "name": "Manchester Airport",
+      "note": "A fourth heavy-rail platform opened.",
+      "layout": "4"
+    }
+  ],
+  "manchester-oxford-road": [
+    {
+      "date": "1849",
+      "name": "Manchester Oxford Road",
+      "note": "The South Junction line opened on a viaduct above the street.",
+      "layout": "through"
+    },
+    {
+      "date": "1960",
+      "name": "Manchester Oxford Road",
+      "note": "A replacement station opened with three timber shells over its entrance.",
+      "layout": "through"
+    }
+  ],
+  "manchester-piccadilly": [
+    {
+      "date": "1842",
+      "name": "Store Street",
+      "note": "The new Manchester terminus opened.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1847",
+      "name": "Manchester London Road",
+      "note": "The station adopted the name of the road outside.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1849",
+      "name": "Manchester London Road",
+      "note": "The South Junction added through tracks alongside the terminus.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1959",
+      "name": "Manchester London Road",
+      "note": "Work was under way on the through side of the station.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1960",
+      "name": "Manchester Piccadilly",
+      "note": "British Rail introduced the Piccadilly name.",
+      "layout": "mixed"
+    },
+    {
+      "date": "Today",
+      "name": "Manchester Piccadilly",
+      "note": "Platforms 13 and 14 carry trains across Manchester alongside the terminal platforms.",
+      "layout": "mixed"
+    }
+  ],
+  "mauldeth-road": [
+    {
+      "date": "1909",
+      "name": "Mauldeth Road for Withington",
+      "note": "The Styal line opened with passenger facilities and coal sidings.",
+      "layout": "through"
+    },
+    {
+      "date": "1959",
+      "name": "Mauldeth Road for Withington",
+      "note": "Electric services began.",
+      "layout": "through"
+    },
+    {
+      "date": "1974",
+      "name": "Mauldeth Road",
+      "note": "The reference to Withington disappeared.",
+      "layout": "through"
+    },
+    {
+      "date": "2007",
+      "name": "Mauldeth Road",
+      "note": "The station was refurbished.",
+      "layout": "through"
+    },
+    {
+      "date": "2023",
+      "name": "Mauldeth Road",
+      "note": "The platforms were extended for longer trains.",
+      "layout": "through"
+    }
+  ],
+  "moorfields": [
+    {
+      "date": "1977",
+      "name": "Moorfields",
+      "note": "Northern Line trains began using the new Link platforms.",
+      "layout": "through"
+    },
+    {
+      "date": "30 October 1977",
+      "name": "Moorfields",
+      "note": "The deeper Wirral Line platform opened on the one-way Loop. A passage connects the levels.",
+      "layout": "levels"
+    }
+  ],
+  "moses-gate": [
+    {
+      "date": "1838",
+      "name": "Moses Gate",
+      "note": "The Salford to Bolton railway opened a stop here.",
+      "layout": "through"
+    },
+    {
+      "date": "Early 1990s",
+      "name": "Moses Gate",
+      "note": "Arson led to the loss of the station buildings.",
+      "layout": "through"
+    },
+    {
+      "date": "By 2022",
+      "name": "Moses Gate",
+      "note": "The later photograph shows the overhead equipment for electric services.",
+      "layout": "through"
+    }
+  ],
+  "mossbridge": [
+    {
+      "date": "1886",
+      "name": "Barton & Halsall",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1894",
+      "name": "Mossbridge",
+      "note": "The recorded name changed from Barton & Halsall.",
+      "layout": "through"
+    },
+    {
+      "date": "1917",
+      "name": "Mossbridge",
+      "note": "Passenger trains stopped calling. The stop never reopened.",
+      "layout": "closed"
+    },
+    {
+      "date": "1928",
+      "name": "Mossbridge",
+      "note": "Goods traffic ended.",
+      "layout": "closed"
+    }
+  ],
+  "old-roan": [
+    {
+      "date": "February 1936",
+      "name": "Old Roan",
+      "note": "A new stop opened between Aintree and Maghull.",
+      "layout": "through"
+    },
+    {
+      "date": "1952",
+      "name": "Old Roan",
+      "note": "Closure of the parallel inland railway left the Ormskirk route serving the area.",
+      "layout": "through"
+    }
+  ],
+  "ormskirk": [
+    {
+      "date": "April 1849",
+      "name": "Ormskirk",
+      "note": "The railway reached Ormskirk from Liverpool.",
+      "layout": "through"
+    },
+    {
+      "date": "1893",
+      "name": "Ormskirk",
+      "note": "A new engine shed north of the station included a fifty-foot turntable.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1913",
+      "name": "Ormskirk",
+      "note": "Electric trains from Liverpool reached the station.",
+      "layout": "through"
+    },
+    {
+      "date": "Today",
+      "name": "Ormskirk",
+      "note": "Liverpool and Preston trains terminate on separate tracks along the same platform.",
+      "layout": "end-on"
+    }
+  ],
+  "orrell-park": [
+    {
+      "date": "November 1906",
+      "name": "Orrell Park Halt",
+      "note": "A new stop opened as electric services reached Aintree.",
+      "layout": "through"
+    },
+    {
+      "date": "British Rail era",
+      "name": "Orrell Park",
+      "note": "The railway dropped Halt from the station name.",
+      "layout": "through"
+    }
+  ],
+  "oxenholme-lake-district": [
+    {
+      "date": "July 1847",
+      "name": "Kendal Junction",
+      "note": "Passengers changed here for the branch to Kendal and Windermere.",
+      "layout": "junction"
+    },
+    {
+      "date": "Around 1860",
+      "name": "Oxenholme",
+      "note": "The station adopted its local name.",
+      "layout": "junction"
+    },
+    {
+      "date": "1988",
+      "name": "Oxenholme Lake District",
+      "note": "British Rail added the Lake District destination.",
+      "layout": "junction"
+    }
+  ],
+  "patricroft": [
+    {
+      "date": "1830",
+      "name": "Patricroft",
+      "note": "The Liverpool and Manchester Railway opened a station by Green Lane.",
+      "layout": "through"
+    },
+    {
+      "date": "1884",
+      "name": "Patricroft",
+      "note": "A locomotive shed opened beside the line.",
+      "layout": "through"
+    },
+    {
+      "date": "1968",
+      "name": "Patricroft",
+      "note": "The shed closed at the end of steam working.",
+      "layout": "through"
+    },
+    {
+      "date": "1980s",
+      "name": "Patricroft",
+      "note": "The station buildings disappeared.",
+      "layout": "through"
+    }
+  ],
+  "pendleton-bridge": [
+    {
+      "date": "September 1843",
+      "name": "Pendleton Bridge",
+      "note": "The canal ran directly behind the southbound platform.",
+      "layout": "through"
+    },
+    {
+      "date": "Before closure",
+      "name": "Pendleton",
+      "note": "The shorter name also appears in the records.",
+      "layout": "through"
+    },
+    {
+      "date": "December 1966",
+      "name": "Pendleton",
+      "note": "The station closed. The separate Broad Street station remained open.",
+      "layout": "closed"
+    }
+  ],
+  "penrith-north-lakes": [
+    {
+      "date": "December 1846",
+      "name": "Penrith",
+      "note": "The Lancaster and Carlisle Railway opened its station beside the castle.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Penrith for Ullswater Lake",
+      "note": "The name advertised road connections to the lake.",
+      "layout": "junction"
+    },
+    {
+      "date": "March 1972",
+      "name": "Penrith for Ullswater Lake",
+      "note": "The branch to Keswick closed.",
+      "layout": "through"
+    },
+    {
+      "date": "1974",
+      "name": "Penrith",
+      "note": "The lake reference disappeared.",
+      "layout": "through"
+    },
+    {
+      "date": "2003",
+      "name": "Penrith North Lakes",
+      "note": "The name broadened to cover the North Lakes.",
+      "layout": "through"
+    }
+  ],
+  "preston": [
+    {
+      "date": "1838",
+      "name": "Preston",
+      "note": "The North Union reached Preston from Wigan.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1850",
+      "name": "Preston",
+      "note": "The East Lancashire Railway gained its own side of the station.",
+      "layout": "junction"
+    },
+    {
+      "date": "July 1880",
+      "name": "Preston",
+      "note": "The rebuilt station had seven through platforms and four bays.",
+      "layout": "bays"
+    },
+    {
+      "date": "1903–13",
+      "name": "Preston",
+      "note": "Further work enlarged the station in two stages.",
+      "layout": "mixed"
+    },
+    {
+      "date": "1970s",
+      "name": "Preston",
+      "note": "The separate East Lancashire platforms were demolished.",
+      "layout": "junction"
+    }
+  ],
+  "rice-lane": [
+    {
+      "date": "1848",
+      "name": "Preston Road",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1984",
+      "name": "Rice Lane",
+      "note": "The recorded name changed from Preston Road.",
+      "layout": "through"
+    }
+  ],
+  "salford-crescent": [
+    {
+      "date": "May 1987",
+      "name": "Salford Crescent",
+      "note": "An island platform opened where the routes converge.",
+      "layout": "through"
+    },
+    {
+      "date": "1988",
+      "name": "Salford Crescent",
+      "note": "The Windsor Link gave trains from Bolton a route towards Deansgate and Piccadilly.",
+      "layout": "junction"
     }
   ],
   "sandhills": [
@@ -69,12 +1947,86 @@
       "latlon": [
         53.43093,
         -2.9916
-      ]
+      ],
+      "layout": "through"
     },
     {
       "date": "By July 1881",
       "name": "Sandhills",
-      "note": "The platforms were now south of the lane."
+      "note": "The platforms were now south of the lane.",
+      "layout": "through"
+    }
+  ],
+  "seaforth-litherland": [
+    {
+      "date": "1850",
+      "name": "Seaforth",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1886",
+      "name": "Seaforth",
+      "note": "Rebuilt on an embankment.",
+      "layout": "through"
+    },
+    {
+      "date": "July 1905",
+      "name": "Seaforth & Litherland",
+      "note": "The recorded name changed from Seaforth.",
+      "layout": "through"
+    }
+  ],
+  "sefton-maghull": [
+    {
+      "date": "1884",
+      "name": "Sefton",
+      "note": "The earliest name in this chronology.",
+      "layout": "through"
+    },
+    {
+      "date": "1886",
+      "name": "Sefton & Maghull",
+      "note": "The recorded name changed from Sefton.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1917",
+      "name": "Sefton & Maghull",
+      "note": "Wartime economies closed the station.",
+      "layout": "closed"
+    },
+    {
+      "date": "April 1919",
+      "name": "Sefton & Maghull",
+      "note": "Passenger trains returned.",
+      "layout": "through"
+    },
+    {
+      "date": "January 1952",
+      "name": "Sefton & Maghull",
+      "note": "Both public goods and passenger services ended.",
+      "layout": "closed"
+    }
+  ],
+  "slateford": [
+    {
+      "date": "January 1853",
+      "name": "Slateford",
+      "note": "The Edinburgh approach led to Lothian Road.",
+      "layout": "through"
+    },
+    {
+      "date": "1870",
+      "name": "Slateford",
+      "note": "Trains served the new Princes Street terminus.",
+      "layout": "through"
+    },
+    {
+      "date": "September 1965",
+      "name": "Slateford",
+      "note": "Passenger services to Princes Street ended. The surviving approach runs via Haymarket.",
+      "layout": "through"
     }
   ],
   "southport": [
@@ -85,173 +2037,277 @@
       "latlon": [
         53.6418,
         -3.0031
-      ]
+      ],
+      "layout": "terminus"
     },
     {
       "date": "5 August 1851",
       "name": "Southport Chapel Street",
-      "note": "The line extended further into town."
+      "note": "The line extended further into town.",
+      "layout": "terminus"
     },
     {
       "date": "1969",
       "name": "Southport",
-      "note": "The street name disappeared from the timetable."
+      "note": "The street name disappeared from the timetable.",
+      "layout": "terminus"
     }
   ],
-  "bootle-new-strand": [
+  "southport-lord-street": [
     {
-      "date": "1850",
-      "name": "Marsh Lane",
-      "note": "The first station lay north of the road. Its exact position is omitted.",
-      "latlon": null
+      "date": "September 1884",
+      "name": "Southport Lord Street",
+      "note": "The inland line opened its Southport terminus.",
+      "layout": "terminus"
     },
     {
-      "date": "1886",
-      "name": "Marsh Lane & Strand Road",
-      "note": "Replacement platforms south of the road."
+      "date": "1919",
+      "name": "Southport Lord Street",
+      "note": "Passenger trains returned after the wartime closure.",
+      "layout": "terminus"
     },
     {
-      "date": "6 March 1967",
-      "name": "Bootle New Strand",
-      "note": "Named for the shopping centre."
-    }
-  ],
-  "bootle-oriel-road": [
-    {
-      "date": "1876",
-      "name": "Bootle"
-    },
-    {
-      "date": "2 June 1924",
-      "name": "Bootle Oriel Road"
-    }
-  ],
-  "seaforth-litherland": [
-    {
-      "date": "1850",
-      "name": "Seaforth"
-    },
-    {
-      "date": "1886",
-      "name": "Seaforth",
-      "note": "Rebuilt on an embankment."
-    },
-    {
-      "date": "July 1905",
-      "name": "Seaforth & Litherland"
-    }
-  ],
-  "hightown": [
-    {
-      "date": "1848",
-      "name": "Hightown"
-    },
-    {
-      "date": "1850s",
-      "name": "Hightown & Ince"
-    },
-    {
-      "date": "By 1861",
-      "name": "Hightown"
-    }
-  ],
-  "formby": [
-    {
-      "date": "1848",
-      "name": "Formby & Altcar"
-    },
-    {
-      "date": "1866",
-      "name": "Formby"
-    },
-    {
-      "date": "1913",
-      "name": "Formby",
-      "note": "Station rebuilt."
-    }
-  ],
-  "kirkdale": [
-    {
-      "date": "1848",
-      "name": "Bootle Lane"
-    },
-    {
-      "date": "1876",
-      "name": "Kirkdale"
-    }
-  ],
-  "rice-lane": [
-    {
-      "date": "1848",
-      "name": "Preston Road"
-    },
-    {
-      "date": "May 1984",
-      "name": "Rice Lane"
-    }
-  ],
-  "aigburth": [
-    {
-      "date": "1864",
-      "name": "Mersey Road"
-    },
-    {
-      "date": "1880",
-      "name": "Mersey Road & Aigburth"
+      "date": "January 1952",
+      "name": "Southport Lord Street",
+      "note": "Rail services ended. Ribble subsequently converted the site for buses.",
+      "layout": "closed"
     },
     {
       "date": "Today",
-      "name": "Aigburth"
+      "name": "Southport Lord Street",
+      "note": "The clock tower still identifies the terminus.",
+      "layout": "closed"
     }
   ],
-  "knotty-ash": [
+  "st-michaels": [
+    {
+      "date": "1864",
+      "name": "St Michaels",
+      "note": "The platforms in the cutting served trains for Brunswick.",
+      "layout": "through"
+    },
+    {
+      "date": "1874",
+      "name": "St Michaels",
+      "note": "Northbound trains continued through the tunnels to Central.",
+      "layout": "through"
+    },
+    {
+      "date": "1972",
+      "name": "St Michaels",
+      "note": "Passenger services ceased.",
+      "layout": "closed"
+    },
+    {
+      "date": "1978",
+      "name": "St Michaels",
+      "note": "Electric trains returned via the underground Link.",
+      "layout": "through"
+    }
+  ],
+  "standish": [
+    {
+      "date": "October 1838",
+      "name": "Standish Lane",
+      "note": "The station opened on the North Union Railway.",
+      "layout": "through"
+    },
+    {
+      "date": "By 1844",
+      "name": "Standish",
+      "note": "The shorter name appeared in timetables.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1949",
+      "name": "Standish",
+      "note": "The station closed to passengers.",
+      "layout": "closed"
+    },
+    {
+      "date": "2008",
+      "name": "Standish",
+      "note": "The former entrance was photographed beside Rectory Lane.",
+      "layout": "closed"
+    }
+  ],
+  "town-green": [
+    {
+      "date": "April 1849",
+      "name": "Town Green",
+      "note": "The original station opened.",
+      "layout": "through"
+    },
+    {
+      "date": "1889",
+      "name": "Town Green and Aughton",
+      "note": "The railway added Aughton to the name.",
+      "layout": "through"
+    },
+    {
+      "date": "1913",
+      "name": "Town Green and Aughton",
+      "note": "Electric trains continued to Ormskirk instead of turning here.",
+      "layout": "through"
+    },
+    {
+      "date": "1949",
+      "name": "Town Green and Aughton",
+      "note": "A new signal box replaced the original.",
+      "layout": "through"
+    },
+    {
+      "date": "1994",
+      "name": "Town Green",
+      "note": "Resignalling removed the local box. The atlas uses the present-day station name here.",
+      "layout": "through"
+    }
+  ],
+  "walton": [
+    {
+      "date": "April 1849",
+      "name": "Walton Junction",
+      "note": "The station opened on the Ormskirk railway.",
+      "layout": "through"
+    },
+    {
+      "date": "November 2018",
+      "name": "Walton",
+      "note": "Engineers altered the platform edges for the new generation of trains.",
+      "layout": "through"
+    },
+    {
+      "date": "Today",
+      "name": "Walton",
+      "note": "The shorter name distinguishes this stop from nearby Rice Lane.",
+      "layout": "through"
+    }
+  ],
+  "warbreck": [
+    {
+      "date": "August 1929",
+      "name": "Warbreck",
+      "note": "A passenger stop opened without a goods station.",
+      "layout": "through"
+    },
+    {
+      "date": "November 1960",
+      "name": "Warbreck",
+      "note": "Passenger services ended. Tracks remained in use afterwards.",
+      "layout": "closed"
+    },
+    {
+      "date": "Around 1980",
+      "name": "Warbreck",
+      "note": "The last rails were removed.",
+      "layout": "closed"
+    }
+  ],
+  "waterloo": [
+    {
+      "date": "July 1848",
+      "name": "Waterloo",
+      "note": "The first trains from Southport terminated here.",
+      "layout": "terminus"
+    },
+    {
+      "date": "1850",
+      "name": "Waterloo",
+      "note": "The extension to Liverpool made Waterloo a through station.",
+      "layout": "through"
+    },
+    {
+      "date": "1904",
+      "name": "Waterloo",
+      "note": "Electric trains began working the coast route.",
+      "layout": "through"
+    }
+  ],
+  "west-derby": [
     {
       "date": "1879",
-      "name": "Old Swan & Knotty Ash"
+      "name": "West Derby",
+      "note": "Passenger services began on the extension line.",
+      "layout": "through"
     },
     {
-      "date": "1888",
-      "name": "Knotty Ash & Stanley"
-    }
-  ],
-  "aintree-central": [
-    {
-      "date": "1880",
-      "name": "Aintree Racecourse"
+      "date": "1882",
+      "name": "West Derby",
+      "note": "Goods facilities opened alongside the passenger station.",
+      "layout": "through"
     },
     {
-      "date": "1950",
-      "name": "Aintree Central"
+      "date": "November 1960",
+      "name": "West Derby",
+      "note": "Passenger services ended.",
+      "layout": "closed"
+    },
+    {
+      "date": "June 1964",
+      "name": "West Derby",
+      "note": "The goods station closed.",
+      "layout": "closed"
     }
   ],
-  "sefton-maghull": [
+  "wester-hailes": [
+    {
+      "date": "1987 · Before opening",
+      "name": "Wester Hailes site",
+      "note": "The main line already ran through the housing district without a local stop.",
+      "layout": "passing"
+    },
+    {
+      "date": "11 May 1987",
+      "name": "Wester Hailes",
+      "note": "British Rail added suburban platforms for the Shotts service.",
+      "layout": "through"
+    }
+  ],
+  "wigan-north-western": [
+    {
+      "date": "1832",
+      "name": "Wigan",
+      "note": "The branch from Parkside ended near Chapel Lane, away from the present platforms.",
+      "latlon": null,
+      "layout": "terminus"
+    },
+    {
+      "date": "October 1838",
+      "name": "Wigan",
+      "note": "A new station on the present alignment carried trains through to Preston.",
+      "layout": "through"
+    },
+    {
+      "date": "June 1924",
+      "name": "Wigan North Western",
+      "note": "North Western distinguished the main-line station from Wallgate.",
+      "layout": "through"
+    }
+  ],
+  "woodvale": [
     {
       "date": "1884",
-      "name": "Sefton"
+      "name": "Woodvale",
+      "note": "The new extension reached Woodvale.",
+      "layout": "through"
     },
     {
-      "date": "1886",
-      "name": "Sefton & Maghull"
-    }
-  ],
-  "mossbridge": [
-    {
-      "date": "1886",
-      "name": "Barton & Halsall"
+      "date": "1917",
+      "name": "Woodvale",
+      "note": "Wartime closure interrupted the service.",
+      "layout": "closed"
     },
     {
-      "date": "1894",
-      "name": "Mossbridge"
-    }
-  ],
-  "ainsdale-beach": [
-    {
-      "date": "1901",
-      "name": "Seaside"
+      "date": "April 1919",
+      "name": "Woodvale",
+      "note": "The station reopened.",
+      "layout": "through"
     },
     {
-      "date": "1912",
-      "name": "Ainsdale Beach"
+      "date": "January 1952",
+      "name": "Woodvale",
+      "note": "Passenger services ended.",
+      "layout": "closed"
     }
   ]
 }

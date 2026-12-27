@@ -474,3 +474,89 @@ article sup a:hover {
   margin: 0;
   cursor: ew-resize;
 }
+
+/* Shared station pages */
+.profile {margin-top: 0;}
+.profile .crumb {font: 600 14px system-ui; text-decoration: none;}
+.profile h1 {margin: 24px 0 10px;}
+.jump {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  font: 600 14px system-ui;
+  padding: 22px 0;
+  border-bottom: 1px solid #cddad5;
+}
+.jump a:not(.map) {text-decoration: none;}
+.jump a:hover {text-decoration: underline;}
+.profile :is(#photos,#history,#sources,#survey) {scroll-margin-top: 20px;}
+#timeline {margin-bottom: 34px;}
+#timeline h2 {margin-top: 28px;}
+#timeline .eras {grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);align-items: start;}
+#timeline .focus {
+  background: white;
+  border: 1px solid #d5e1da;
+  border-radius: 16px;
+  min-width: 0;
+  overflow: hidden;
+}
+#sites {height: 255px; border-radius: 0;}
+#sites img {
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+}
+#sites .leaflet-control-zoom a {color: #103138;}
+.dates {position: relative; min-width: 0;}
+.ready .dates {max-height: 510px; overflow: auto; scrollbar-width: thin;}
+.ready .dates button {padding: 13px; border-color: #d5e1da;}
+.ready .dates button[aria-pressed=true] {
+  box-shadow: inset 4px 0 #007861;
+  border-color: #007861;
+}
+.dates button[aria-pressed=true]::before {background:#ac3909;}
+.dates button small {margin-bottom: 3px;}
+.ready .dates :is(.diagram,.event-note) {display:none;}
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px 0;
+  color: #576f71;
+  font: 600 13px system-ui;
+}
+.stepper button {
+  border-radius: 50%;
+  height: 38px;
+  width: 38px;
+  padding: 0;
+  font-size: 20px;
+}
+.stepper button:disabled {background: #edf2ef; color:#778784;cursor: default;}
+#era {margin: 10px 16px 5px; font: 650 15px/1.4 system-ui; color:#006352;}
+#detail {margin: 0 16px 16px; font: 17px/1.42 Georgia;}
+.diagram {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #eff5ef;
+  color: #15504c;
+  font: 650 13px/1.3 system-ui;
+  border-radius: 9px;
+  gap: 10px;
+}
+.diagram svg {width: 44%;flex-shrink:0;}
+.diagram small {font-size: 11px;margin-top:3px;font-weight:450;}
+#timeline:not(.ready) .eras {display:block;}
+#timeline:not(.ready) .focus {display:none;}
+#map-fallback {padding:16px;}
+@media(max-width:650px) {
+  #timeline .eras {grid-template-columns: minmax(0,1fr);}
+  .ready .dates {display:flex;gap:8px;padding-bottom:5px;}
+  .ready .dates button {flex: 0 0 75%;padding: 10px 14px;}
+  #sites {height: 206px;}
+  .jump {gap: 12px;}
+  .jump .map {flex-basis:100%;text-align:center;}
+}
