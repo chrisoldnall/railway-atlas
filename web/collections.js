@@ -221,6 +221,29 @@ async function corridor(r) {
   }
   function dots() {
     markers.clearLayers();
+    if (past)
+      for (const [id, name, y, x, , , via, years] of lancashire.slice(0, 6)) {
+        if (mode !== "both" && mode !== via) continue;
+        const pin = L.marker([y, x], {
+          title: name + " · closed",
+          icon: L.divIcon({
+            className: "former",
+            iconSize: [18, 18],
+            html: '<span style="display:block;background:#59396e;color:white;border-radius:50%;text-align:center;font:bold 15px/16px system-ui;border:1px solid white">×</span>',
+          }),
+        }).addTo(markers);
+        pin.bindPopup(
+          "<b>" +
+            name +
+            "</b><br>" +
+            years +
+            '<br><a href="' +
+            root +
+            "preston.html#" +
+            id +
+            '">View historical OS map →</a>',
+        );
+      }
     const taken = [];
     for (const i of [...selected].sort(
       (a, b) => Number(!!places[b].time) - Number(!!places[a].time),
@@ -308,7 +331,11 @@ async function corridor(r) {
         );
         line([...old, ...main.slice(join, places[b].index + 1)], amber, true);
       }
-      el("reader").innerHTML = historyText(mode);
+      el("reader").innerHTML =
+        '<a class="compare" style="display:block;text-decoration:none" href="' +
+        root +
+        'preston.html">Read the full history →<br><small>8 OS maps · 6 closed stations · 4 photographs</small></a>' +
+        historyText(mode);
     } else {
       if (part)
         L.polyline(main, {
@@ -323,7 +350,8 @@ async function corridor(r) {
     }
     el("legend").innerHTML = past
       ? (mode !== "wigan" ? "<b>━ Bolton</b> " : "") +
-        (mode !== "bolton" ? "<strong>┄ Wigan</strong>" : "")
+        (mode !== "bolton" ? "<strong>┄ Wigan</strong>" : "") +
+        " <span style='color:#59396e'>× Closed</span>"
       : "○ Scheduled stop　◆ Passing point";
     el("reader")
       .querySelectorAll("[data-point]")

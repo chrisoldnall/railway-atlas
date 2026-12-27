@@ -113,3 +113,13 @@ class CorridorTests(unittest.TestCase):
             self.assertEqual(indices, sorted(set(indices)))
         data = json.loads(gzip.decompress(base64.b64decode((folder/'land.b64').read_bytes())))
         self.assertTrue(data['ocean'] and data['motorway'])
+
+    def test_lancashire_archive(self):
+        import re
+        folder = ROOT / 'regions' / 'anglo-scottish' / 'story'
+        chapter = (folder / 'preston.html').read_text()
+        photos = set(re.findall(r'src="media/([^"]+.webp)"',chapter)) - {'Coppull.webp'}
+        self.assertEqual(len(photos),4)
+        for name in photos | {s+'.webp' for s in ('Coppull','Golborne','Standish','Lostock','Agecroft','Pendleton','Bolton','Wigan')}:
+            data = (folder/'media'/name).read_bytes()
+            self.assertEqual(data[8:12],b'WEBP')

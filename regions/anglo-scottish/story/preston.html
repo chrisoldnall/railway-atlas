@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Preston to Manchester · Railway Atlas</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f9f8f1;
+        color: #12353a;
+        font:
+          20px/1.57 Georgia,
+          serif;
+      }
+      header,
+      nav,
+      small,
+      figcaption,
+      .links,
+      label,
+      select,
+      footer {
+        font: 15px/1.55 system-ui;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        padding: 16px max(5%, calc(50% - 480px));
+        background: #103138;
+      }
+      header a {
+        color: white;
+        text-decoration: none;
+      }
+      header a:first-child {
+        font: bold 22px Georgia;
+      }
+      a {
+        color: #006453;
+        text-underline-offset: 3px;
+      }
+      main {
+        max-width: 980px;
+        margin: auto;
+        padding: 40px 22px;
+      }
+      h1,
+      h2 {
+        font-weight: 400;
+        letter-spacing: -0.04em;
+        line-height: 1.04;
+        margin: 14px 0 22px;
+      }
+      h1 {
+        font-size: clamp(48px, 7vw, 85px);
+      }
+      h2 {
+        font-size: clamp(32px, 5vw, 48px);
+      }
+      p,
+      h2,
+      .links,
+      small,
+      footer {
+        max-width: 690px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      small {
+        display: block;
+        color: #86502f;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        font-size: 13px;
+      }
+      small:first-child {
+        max-width: none;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 19px;
+        border-block: 1px solid #ccd8ce;
+        padding: 15px 0;
+        margin: 28px 0;
+      }
+      section {
+        margin: 52px 0;
+        scroll-margin-top: 12px;
+      }
+      figure {
+        margin: 0;
+      }
+      img {
+        display: block;
+        width: 100%;
+        border-radius: 10px;
+      }
+      figcaption {
+        color: #45615f;
+        margin: 9px 0;
+        font-size: 14px;
+      }
+      .pair,
+      #plates {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin: 26px 0;
+      }
+      .pair img {
+        aspect-ratio: 1.5;
+        object-fit: contain;
+        background: #153539;
+      }
+      #plates {
+        background: #e7eee8;
+        padding: 18px;
+        border-radius: 16px;
+        grid-template-columns: 1.25fr 1fr;
+      }
+      #plates h2 {
+        font-size: 34px;
+      }
+      #plates p {
+        font-size: 18px;
+        margin: 8px 0;
+      }
+      select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #acc6be;
+        border-radius: 9px;
+        background: white;
+        color: #103138;
+        margin-bottom: 12px;
+      }
+      #frame {
+        position: relative;
+      }
+      svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        padding: 8px 0;
+      }
+      input {
+        accent-color: #006757;
+      }
+      footer {
+        border-top: 1px solid #c7d1cc;
+        padding-top: 20px;
+      }
+      @media (max-width: 680px) {
+        body {
+          font-size: 18px;
+        }
+        main {
+          padding: 28px 16px;
+        }
+        #plates,
+        .pair {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        #plates {
+          padding: 12px;
+        }
+        header {
+          font-size: 13px;
+        }
+        header a:first-child {
+          font-size: 18px;
+        }
+        section {
+          margin: 38px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="../../">Railway Atlas</a
+      ><a href="../../?region=anglo-scottish&amp;view=history"
+        >Compare routes ↗</a
+      >
+    </header>
+    <main>
+      <small>Edinburgh to Manchester Airport · Lancashire</small>
+      <h1>Preston to Manchester<br />by two different railways</h1>
+      <p>
+        Take the 08:12 from Edinburgh and the decisive moment comes a few
+        minutes after Preston. At Euxton the train leaves the West Coast Main
+        Line for Chorley. Stay on the main line instead and you can still reach
+        Manchester Airport. For several years, that was precisely what the
+        electric trains from Scotland did.
+      </p>
+      <nav>
+        <a href="#origins">The first lines</a
+        ><a href="#maps">OS maps &amp; closed stations</a
+        ><a href="#steam">Steam photographs</a
+        ><a href="#airport">Reaching the airport</a
+        ><a href="#switch">Why trains switched</a>
+      </nav>
+      <section id="origins">
+        <small>1830–1838 · Wigan</small>
+        <h2>Manchester was a turn to the east</h2>
+        <p>
+          Start at Parkside, halfway along the Liverpool and Manchester Railway.
+          When that railway opened in 1830 it ran across Lancashire from west to
+          east. Two years later the Wigan Branch Railway struck north from
+          Parkside. Its junction made the existing railway useful to a town well
+          away from either end.
+        </p>
+        <p>
+          The missing stretch lay between Wigan and Preston. In 1834 the Wigan
+          company joined forces with the promoters of the Preston and Wigan
+          Railway to form the North Union Railway. The extension opened in
+          October 1838. Preston now had a rail connection to both Liverpool and
+          Manchester, using the same line south through Wigan for most of the
+          journey.
+        </p>
+        <p>
+          Writing in 1883, Preston historian Anthony Hewitson singled out that
+          connection at Parkside. It explains an apparent puzzle on the map. The
+          western route runs almost due south for miles before turning quite
+          sharply towards Manchester. The two arms of that journey were built
+          for different purposes.
+        </p>
+        <div class="links">
+          <a
+            href="https://prestonhistory.com/wp-content/uploads/2021/01/hewitson-history-of-preston.pdf#page=237"
+            >Hewitson, History of Preston (1883)</a
+          >
+          ·
+          <a
+            href="https://www.hslc.org.uk/wp-content/uploads/2017/06/105-10-Greville.pdf#page=9"
+            >Greville, Railways of Lancashire</a
+          >
+          ·
+          <a
+            href="https://www.disused-stations.org.uk/g/golborne_south/index.shtml"
+            >The Wigan branch</a
+          >
+        </div>
+      </section>
+      <section>
+        <small>1838–1844 · Bolton</small>
+        <h2>A shilling to reach Preston</h2>
+        <p>
+          In May 1838, five months before Preston gained its connection through
+          Wigan, the Manchester, Bolton and Bury Railway opened between Salford
+          and Bolton. A different company, the Bolton &amp; Preston Railway, set
+          out to close the gap to the north.
+        </p>
+        <p>
+          It built in stages. Trains reached Rawlinson Bridge in February 1841
+          and Chorley that December. On 22 June 1843 the rails reached Euxton
+          Junction. A passenger from Manchester could now travel through Bolton
+          and Chorley, cutting across the inside of the bend made by the Wigan
+          route.
+        </p>
+        <p>
+          There was a catch. From Euxton the new company's trains needed the
+          North Union's tracks for the final five and a half miles into Preston.
+          The North Union stood to lose passengers on its longer route. It
+          charged its rival a shilling per passenger for the short shared
+          stretch. The shorter journey had given the newcomer a commercial
+          advantage, but its competitor controlled access to the destination.
+        </p>
+        <p>
+          The contest lasted barely six months after the junction opened. On 1
+          January 1844 the companies amalgamated. Both lines survived. In 1889
+          the section from Euxton towards Bolton passed to the Lancashire and
+          Yorkshire Railway, while the line towards Parkside went to the London
+          and North Western.
+        </p>
+        <div class="links">
+          <a
+            href="https://www.hslc.org.uk/wp-content/uploads/2017/06/105-10-Greville.pdf#page=10"
+            >Company chronology and openings</a
+          >
+          ·
+          <a href="https://www.euxton-pc.gov.uk/history/"
+            >Euxton Parish Council</a
+          >
+          ·
+          <a href="https://en.wikipedia.org/wiki/Bolton_and_Preston_Railway"
+            >The toll dispute</a
+          >
+        </div>
+      </section>
+      <section id="maps">
+        <small>Map room · Eight sites</small>
+        <h2>Where the trains used to stop</h2>
+        <div id="plates">
+          <div>
+            <select id="site" aria-label="Choose a station"></select>
+            <div id="frame">
+              <a href="media/Coppull.webp" id="enlarge"
+                ><img
+                  id="sheet"
+                  width="512"
+                  height="512"
+                  style="height: auto"
+                  src="media/Coppull.webp"
+                  alt="Coppull OS map" /></a
+              ><svg id="ink" viewBox="0 0 512 512" aria-hidden="true"></svg>
+            </div>
+            <label
+              ><input type="checkbox" id="toggle" checked /> Show route and
+              approximate station site</label
+            >
+          </div>
+          <div>
+            <small id="era"></small>
+            <h2 id="place"></h2>
+            <p id="detail"></p>
+            <div class="links">
+              <a id="record">Station record</a> ·
+              <a id="full">Explore surrounding OS sheets ↗</a>
+              <a
+                id="extra"
+                href="https://www.disused-stations.org.uk/g/golborne_south/index.shtml"
+                >Compare Golborne closure dates</a
+              >
+            </div>
+            <figcaption>
+              Ordnance Survey, six inches to the mile, second edition. Cropped,
+              greyscale extracts from a mosaic of sheets surveyed at different
+              dates. Reproduced with the permission of the
+              <a href="https://maps.nls.uk/">National Library of Scotland</a>.
+              <a href="https://maps.nls.uk/copyright.html">Reuse terms</a>.
+            </figcaption>
+          </div>
+        </div>
+        <p>
+          The purple dot marks an approximate site. The coloured line follows
+          modern railway geometry. Switch it off to inspect the original
+          engraving. Dates in the selector describe passenger service. At
+          Lostock Lane and Agecroft Bridge, the survey records a landscape from
+          which the passenger stop had already disappeared.
+        </p>
+        <p>
+          Try <a href="#Coppull">Coppull</a> and
+          <a href="#Golborne">Golborne South</a> together. Both villages had a
+          main line running through them, yet an express could pass without
+          coming near a platform at Golborne. When the railway was widened
+          there, the platforms served only the slow tracks. The last passenger
+          calls ended in 1961. Coppull retained its service until 1969.
+        </p>
+      </section>
+      <section id="steam">
+        <small>1962–1965 · Ben Brooksbank’s photographs</small>
+        <h2>Four trains on two busy lines</h2>
+        <p>
+          On 16 April 1962 Brooksbank stood south of Wigan looking back towards
+          Preston. The train coming towards him was the 14:30 from Morecambe to
+          Crewe. The junction alongside it helps explain why a train
+          photographed at Wigan needs more evidence than its direction of travel
+          to establish its destination.
+        </p>
+        <div class="pair">
+          <figure>
+            <a href="media/Wigan_Springs.webp"
+              ><img
+                loading="lazy"
+                src="media/Wigan_Springs.webp"
+                alt="Steam express approaching the signal gantry at Springs Branch"
+            /></a>
+            <figcaption>
+              <b>Wigan · 16 April 1962.</b> A Jubilee hauls the Morecambe
+              express past Springs Branch Junction.
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Wigan_Springs_Branch_Junction_geograph-2730629-by-Ben-Brooksbank.jpg"
+                >Original and train notes</a
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="media/Bolton_Trinit.webp"
+              ><img
+                loading="lazy"
+                src="media/Bolton_Trinit.webp"
+                alt="Steam locomotive and empty wagons at a snowy Bolton Trinity Street"
+            /></a>
+            <figcaption>
+              <b>Bolton · 28 December 1962.</b> No. 90226 brings empty wagons
+              beneath the footbridge from Trinity Street.
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Bolton_Trinity_Street_2_railway_station_geograph-2143685.jpg"
+                >Original and train notes</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+        <p>
+          Three years later, on 3 May 1965, Brooksbank photographed both routes
+          on the same day. At Wigan his lens followed a freight train under the
+          Pemberton Loop. At Bolton he caught a local passenger train beneath
+          the station offices. Look above the locomotive for the clock tower.
+        </p>
+        <div class="pair">
+          <figure>
+            <a href="media/Wigan_Up_frei.webp"
+              ><img
+                loading="lazy"
+                src="media/Wigan_Up_frei.webp"
+                alt="Freight train emerging from beneath a bridge south of Wigan"
+            /></a>
+            <figcaption>
+              <b>Wigan · 3 May 1965.</b> The freight approaches the junction
+              where lines diverged for St Helens and Tyldesley.
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Wigan_Up_freight_approaching_Springs_Branch_Junction_geograph-2769012-by-Ben-Brooksbank.jpg"
+                >Original and train notes</a
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="media/local.webp"
+              ><img
+                loading="lazy"
+                src="media/local.webp"
+                alt="No. 75047 at Bolton beneath the station offices and clock tower"
+            /></a>
+            <figcaption>
+              <b>Bolton · 3 May 1965.</b> Brooksbank thought No. 75047 was
+              probably bound for Manchester Victoria.
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Bolton_Trinity_Street_railway_station_2118121_46569013.jpg"
+                >Original and train notes</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+        <div class="links">
+          All four photographs © Ben Brooksbank via Geograph and Wikimedia
+          Commons. Resized and converted to WebP under
+          <a href="https://creativecommons.org/licenses/by-sa/2.0/"
+            >CC BY-SA 2.0</a
+          >. Select a photograph to enlarge it.
+        </div>
+      </section>
+      <section id="airport">
+        <small>1988–1993 · Manchester</small>
+        <h2>Getting to the other side of the city</h2>
+        <p>
+          Victoria was a natural destination for the Bolton train in the
+          photograph. Today’s airport passenger needs to be on the other side of
+          central Manchester, at Piccadilly. A short piece of new track in
+          Salford changed what was possible.
+        </p>
+        <p>
+          British Rail opened the Windsor Link in May 1988. From Salford
+          Crescent, trains arriving from Bolton could turn towards Deansgate and
+          run through Oxford Road to Piccadilly. The alternative approach across
+          Chat Moss already gave trains from the West Coast Main Line access to
+          the Piccadilly side of the city.
+        </p>
+        <p>
+          Manchester Airport station opened on 16 May 1993. Only now did the
+          destination at the foot of our map exist. The map uses today’s
+          approaches to Manchester, so tracing either line all the way to the
+          airport would give a misleading picture of a Victorian journey.
+        </p>
+        <div class="links">
+          <a
+            href="https://www.railwaymagazine.co.uk/25943/from-the-archive-manchester-the-divided-city/"
+            >The Railway Magazine on the planned link</a
+          >
+          ·
+          <a href="https://en.wikipedia.org/wiki/Windsor_Link_Line%2C_Salford"
+            >Windsor Link opening</a
+          >
+          ·
+          <a
+            href="https://www.cheshirearchives.org.uk/pdf/Railway-Station-Index.pdf#page=21"
+            >Cheshire Archives station index</a
+          >
+        </div>
+      </section>
+      <section id="switch">
+        <small>2013–2014 · The electric fleet</small>
+        <h2>Why take the longer way round?</h2>
+        <p>
+          A diesel train could take the shorter route via Bolton regardless of
+          where the overhead wires ended. First TransPennine Express was about
+          to replace three-car diesel units on its Scottish services with
+          four-car Class 350/4 electric trains. That made a continuous power
+          supply essential. The main line from Scotland was wired through
+          Preston and Wigan, but the line through Chorley and Bolton still had
+          gaps.
+        </p>
+        <p>
+          The first solution lay on the older approach. Electrifying the
+          connection across Chat Moss gave the new trains a continuous route.
+          South of Wigan North Western they left the main line at Golborne
+          Junction, took the Lowton curve and ran east via Eccles. The passenger
+          gained the capacity of the new electric fleet at the cost of a longer
+          geographical route. Bolton lost those direct Scottish calls.
+        </p>
+        <p>
+          The
+          <a href="../../?region=anglo-scottish&amp;view=history&amp;via=wigan"
+            >2014 map</a
+          >
+          follows that electric working. It represents a service pattern, not
+          every train in the timetable. The government’s modelling notes also
+          record additional journeys to the airport via Bolton.
+        </p>
+        <div class="links">
+          <a href="https://www.orr.gov.uk/media/18704/download#page=1"
+            >Track access proposal</a
+          >
+          ·
+          <a href="https://www.railscot.co.uk/news/11/560/"
+            >Contemporary fleet report</a
+          >
+          ·
+          <a
+            href="https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/498234/assumptions_report_PFM_2016.pdf#page=41"
+            >2014 timetable assumptions §5.9.2</a
+          >
+        </div>
+      </section>
+      <section>
+        <small>2015–2019 · Engineering the return</small>
+        <h2>Making room for the wires</h2>
+        <p>
+          On the Bolton line, getting the wires above a train meant finding
+          space beneath roads and through solid ground. Network Rail identified
+          bridges at Harpers Lane in Chorley, Railway Road in Adlington and
+          Lostock Lane in Bolton for rebuilding. At Farnworth engineers enlarged
+          a tunnel to take two electrified tracks. Passenger trains resumed
+          through it on 14 December 2015.
+        </p>
+        <p>
+          Three dates show how slowly that engineering work translated into a
+          new journey. On the night of 13 December 2018 an electric test train
+          checked the equipment through Salford, Bolton and Chorley. The first
+          electric passenger trains on the route followed on 11 February 2019.
+          Only with the May timetable did TransPennine Express bring the
+          Scottish services back through Bolton.
+        </p>
+        <p>
+          With both approaches wired, the shorter route was once again available
+          to the electric fleet. The change also redistributed trains across the
+          two lines. Northern’s airport services from Barrow and Windermere
+          moved over to Wigan. The orange line on the comparison map remained a
+          working railway.
+        </p>
+        <p>
+          On the December 2026 weekday timetable, the 08:12 from Edinburgh is
+          booked out of Preston at 10:47. Its next advertised call is Bolton at
+          11:06. Those two entries, just nineteen minutes apart, tell you which
+          side of a Victorian rivalry this particular train follows.
+        </p>
+        <div class="links">
+          Network Rail on
+          <a
+            href="https://www.networkrailmediacentre.co.uk/news/temporary-road-closures-as-400m-electrification-project-enters-chorley-and-bolton"
+            >bridges</a
+          >,
+          <a
+            href="https://www.networkrailmediacentre.co.uk/news/greater-manchester-rail-passengers-a-step-closer-to-greener-faster-more-reliable-services-as-enlarged-farnworth-tunnel-reopens"
+            >Farnworth</a
+          >
+          and
+          <a
+            href="https://www.networkrailmediacentre.co.uk/news/first-electric-test-train-passes-through-bolton-as-upgrade-nears-completion"
+            >testing</a
+          >
+          ·
+          <a
+            href="https://democracy.greatermanchester-ca.gov.uk/documents/s1754/08%20GMTC%2020190913%20Annual%20Rail%20Report.pdf#page=4"
+            >Greater Manchester Annual Rail Report §§2.5–6</a
+          >
+          ·
+          <a
+            href="https://www.tpexpress.co.uk/-/media/PDFs/Dec-26-TT/Drafts/DEC-26-Anglo-Scot.pdf"
+            >December 2026 timetable</a
+          >
+        </div>
+      </section>
+      <footer>
+        <a href="../../?region=anglo-scottish&amp;view=history"
+          >Compare both routes →</a
+        >
+        · Modern alignment ©
+        <a href="https://www.openstreetmap.org/copyright"
+          >OpenStreetMap contributors</a
+        >
+        via OpenFreeMap.
+      </footer>
+    </main>
+    <script src="../../lancashire.js"></script>
+    <script src="preston.js"></script>
+  </body>
+</html>
