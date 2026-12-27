@@ -93,7 +93,7 @@ def build(folder):
 <title>{title} · Railway Atlas</title><link rel="stylesheet" href="../../vendor/leaflet.css"><link rel="stylesheet" href="../../guide.css?v=5">
 <header><a href="../../?region=liverpool">← Railway Atlas</a><a href="../../stations.html?region=liverpool">Stations</a><a href="explorer.html">Explorer ↗</a></header>
 <main><nav aria-label="Chapters">{nav}</nav>
-<article data-chapter="{i}"><aside>Liverpool &amp; Merseyside &nbsp; / &nbsp; Chapter 0{i+1}</aside>
+<article data-chapter="{i}"><p><a href="companies.html">Companies</a> · <a href="trains.html">Trains</a></p><aside>Liverpool &amp; Merseyside &nbsp; / &nbsp; Chapter 0{i+1}</aside>
 <h1>{title}</h1><p class="intro">{intro}</p>
 <section><div id="map" aria-label="Interactive route map"></div><div id="points"></div>
 <p id="caption">{caption} Routes are reconstructed on a modern map.</p></section>

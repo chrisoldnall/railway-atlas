@@ -124,7 +124,23 @@ async function home() {
     a.href = "?region=" + r.id;
     const rail = r.type === "corridor";
     a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
-    el("shelf").append(a);
+    const card = document.createElement("div");
+    card.style.cssText = "display:flex;flex-direction:column;gap:12px";
+    a.style.flex = "auto";
+    card.append(a);
+    if (["liverpool", "anglo-scottish"].includes(r.id)) {
+      const links = document.createElement("div");
+      links.style.cssText = "display:flex;gap:24px;padding:0 20px;font:600 16px system-ui";
+      for (const section of ["Companies", "Trains"]) {
+        const link = document.createElement("a");
+        link.href = "regions/" + r.id + "/" + section.toLowerCase() + ".html";
+        link.textContent = section + " →";
+        link.style.color = "#006954";
+        links.append(link);
+      }
+      card.append(links);
+    }
+    el("shelf").append(card);
     preview(a.firstChild, r).catch(console.warn);
   }
 }

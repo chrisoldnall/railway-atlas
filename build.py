@@ -10,6 +10,7 @@ from zipfile import ZipFile
 from catalogue import Catalogue, ROOT, read
 import directory
 import database
+import railway_guides
 
 
 def mersey(c, target):
@@ -51,6 +52,7 @@ def publish_collection(c, target):
         shutil.copytree(c.folder / 'story', target, dirs_exist_ok=True)
     if c.renderer in RENDERERS:
         RENDERERS[c.renderer](c, target)
+    railway_guides.build(target.name, target)
 
 
 def build(root=ROOT):
