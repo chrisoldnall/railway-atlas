@@ -78,6 +78,9 @@ def build(root=ROOT):
             (target / 'land.bin').write_bytes(base64.b64decode((folder / 'land.b64').read_bytes()))
         if meta.get('story'):
             shutil.copytree(folder / 'story', target, dirs_exist_ok=True)
+            if meta['id'] == 'anglo-scottish':
+                import corridor_pages
+                corridor_pages.build(folder, target, sites)
             if meta['id'] == 'liverpool':
                 with ZipFile(folder / 'survey-tiles.zip') as archive:
                     for _, _, name in read(target / 'assets/tiles.json'):

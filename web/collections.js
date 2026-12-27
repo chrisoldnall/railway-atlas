@@ -252,9 +252,7 @@ async function corridor(r) {
                   : "Passing point")) +
           (p.kind === "landmark"
             ? ""
-            : '<br><a href="stations.html?region=anglo-scottish&q=' +
-              encodeURIComponent(p.name) +
-              '">Station directory →</a>') +
+            : '<br><a href="' + root + 'stations/' + p.id + '.html">Station history →</a>') +
           ([13, 18].includes(i)
             ? '<br><a href="' +
               root +
@@ -269,7 +267,7 @@ async function corridor(r) {
     markers.clearLayers();
     if ((past || playingRoute) && (part === 5 || map.getZoom() >= 9))
       for (const {
-        archive: id,
+        id: stationId,
         name,
         ll,
         via,
@@ -294,9 +292,9 @@ async function corridor(r) {
             years +
             '<br><a href="' +
             root +
-            "preston.html#" +
-            id +
-            '">View historical OS map →</a>',
+            "stations/" +
+            stationId + ".html" +
+            '">Station history and OS map →</a>',
         );
       }
     const taken = [];
@@ -607,10 +605,10 @@ async function corridor(r) {
   };
   if (past && ["wigan", "bolton"].includes(q.get("via"))) mode = q.get("via");
   const initial = places.findIndex((p) => p.id === q.get("station"));
-  if (places[initial]?.via === "wigan") {
+  if (places[initial]?.via === "wigan" || places[initial]?.kind === "former") {
     past = true;
     part = 5;
-    mode = "wigan";
+    mode = places[initial].via;
   }
   if (q.get("view") === "2014") replay();
   else render();

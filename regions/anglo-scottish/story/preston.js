@@ -1,3 +1,13 @@
+const profiles = {
+  "Bolton": "bolton",
+  "Wigan": "wigan-north-western",
+  "Coppull": "coppull",
+  "Standish": "standish",
+  "Golborne": "golborne-south",
+  "Lostock": "lostock-lane",
+  "Agecroft": "agecroft-bridge",
+  "Pendleton": "pendleton-bridge"
+};
 const byId = (id) => document.getElementById(id);
 const choose = byId("site"),
   picture = byId("sheet"),
@@ -17,8 +27,7 @@ function show() {
   byId("era").textContent =
     "Via " + (via === "wigan" ? "Wigan" : "Bolton") + " · " + dates;
   byId("detail").textContent = note;
-  byId("record").href =
-    "https://en.wikipedia.org/wiki/" + wiki + "_railway_station";
+  byId("record").href = "stations/" + profiles[id] + ".html";
   byId("extra").hidden = id !== "Golborne";
   byId("full").href =
     "https://maps.nls.uk/geo/explore/#zoom=16.0&lat=" +

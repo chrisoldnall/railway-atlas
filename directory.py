@@ -28,15 +28,11 @@ def build(out, datasets, root):
             folder = f'regions/{region}/'
             link = f'./?region={region}&station={key}'
             image = folder + pictures[-1][1] if pictures else ''
-            if region == 'liverpool':
+            if region in ('liverpool', 'anglo-scottish'):
                 link = folder + f'stations/{key}.html'
-            if p.get('archive'):
-                image = folder + 'media/' + p['archive'] + '.webp'
-                if p['kind'] == 'former':
-                    link = folder + 'preston.html#' + p['archive']
             records.append(dict(name=p['name'], state=p['status'], region=region,
                                 routes=lines, link=link, time=p.get('time',''),
                                 crs=p.get('crs',''), period=p.get('period',''),
-                                os=bool(p.get('archive')), image=image,
+                                os=region == 'anglo-scottish' or bool(p.get('archive')), image=image,
                                 years=[pic[0] for pic in pictures]))
     (out/'directory.json').write_text(json.dumps(dict(records=records, collections=collections)))

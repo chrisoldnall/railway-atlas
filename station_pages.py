@@ -18,7 +18,8 @@ def source(key, name):
     return 'https://en.wikipedia.org/wiki/' + quote(title) + '_railway_station' + suffix
 
 
-def page(title, body):
+def page(title, body, region='liverpool'):
+    history = '../' if region == 'liverpool' else '../preston.html'
     assets = ''
     if 'id="timeline"' in body:
         assets = """<link rel="stylesheet" href="../../../vendor/leaflet.css">
@@ -27,8 +28,8 @@ def page(title, body):
         <script defer src="../../../changes.js"></script>"""
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=9">
-<header><a href="../../../?region=liverpool">← Railway Atlas</a><a href="../">History</a><a href="../../../stations.html?region=liverpool">Stations</a></header>
+{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=16">
+<header><a href="../../../?region={region}">← Railway Atlas</a><a href="{history}">History</a><a href="../../../stations.html?region={region}">Stations</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
 <script>

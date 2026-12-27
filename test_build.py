@@ -140,7 +140,9 @@ class CorridorTests(unittest.TestCase):
             self.assertEqual(set(corridor['Preston']['routes']), {'bolton','wigan'})
             self.assertEqual(corridor['Eccles']['routes'], ['wigan'])
             self.assertEqual(corridor['Chorley']['routes'], ['bolton'])
-            self.assertTrue(corridor['Haymarket']['link'].startswith('./?region='))
+            for record in corridor.values():
+                self.assertTrue(record['link'].startswith('regions/anglo-scottish/stations/'))
+                self.assertTrue(record['image'] and record['os'])
             self.assertEqual(len(rows), 99)
             self.assertEqual(len(corridor), 47)
             self.assertEqual(sum(r['state']!='open' for r in corridor.values()), 6)

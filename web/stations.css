@@ -428,3 +428,49 @@ article sup a:hover {
     height: 250px;
   }
 }
+
+.corridor .survey {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 14px;
+  margin: 1rem 0;
+}
+.survey img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.survey .historic {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+.survey::after {
+  content: "";
+  position: absolute;
+  left: var(--split);
+  height: 100%;
+  width: 2px;
+  background: #103138;
+}
+.survey span {
+  position: absolute;
+  z-index: 1;
+  border: 3px solid #bc321c;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px white;
+  transform: translate(-50%, -50%);
+}
+.corridor .ends {
+  display: flex;
+  justify-content: space-between;
+}
+.corridor input {
+  width: 100%;
+  accent-color: #006352;
+  padding: 0;
+  height: 34px;
+  margin: 0;
+  cursor: ew-resize;
+}

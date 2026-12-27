@@ -38,7 +38,7 @@ def render(folder, key, pictures):
     title = 'Through the years' if pair else 'Along the former line' if key in CONTEXT else 'From the archive'
     frames = []
     for i,(year, path, caption, author, licence, url) in enumerate(pictures):
-        if not (folder / 'story' / path).is_file():
+        if not (folder / 'story' / path).is_file() and not (folder / path).is_file():
             raise FileNotFoundError(path)
         label = (['Earlier view · ', 'Later view · '][i] if pair else '') + str(year)
         frames.append(f'''<figure><small>{label}</small>

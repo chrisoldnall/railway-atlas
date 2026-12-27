@@ -1,6 +1,6 @@
 async function directory() {
   const { records, collections } = await (
-    await fetch("directory.json?v=14")
+    await fetch("directory.json?v=16")
   ).json();
   const form = document.querySelector("form"),
     [search, route, status, photos] = form.elements;
