@@ -20,6 +20,10 @@ class AtlasTests(unittest.TestCase):
                 self.assertIn(f'station={key}"', page)
                 self.assertIn('class="line"', page)
                 self.assertIn('class="enlarge"', page)
+                self.assertIn('class="ledger"', page)
+                self.assertIn('id="ref-2"', page)
+                self.assertEqual('class="schedule"' in page,
+                                 sites[key]['properties']['status'] == 'open')
                 self.assertIn('https://commons.wikimedia.org/wiki/File:', page)
 
     def test_projection(self):

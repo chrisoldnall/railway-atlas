@@ -201,3 +201,22 @@ dialog button{display:block;margin-left:auto;border-color:white}
 dialog::backdrop{background:#08181bee}
 @media(min-width:850px){.collection{margin-inline:clamp(-100px,calc(376px - 50vw),0px)}}
 @media(min-width:1400px){.collection{margin-inline:-100px}}
+article sup{font:600 12px system-ui;line-height:1}
+article sup a{text-decoration:none;padding:2px}
+article sup a:hover{text-decoration:underline}
+.ledger{background:#103138;color:#faf8f0;border-radius:16px;padding:24px;margin:30px 0 16px}
+.ledger small,.ledger a{color:#a2ead9}
+.ledger small{text-transform:uppercase;letter-spacing:.13em}
+.ledger h3{font:28px/1.2 Georgia;margin:12px 0}
+.ledger p{margin:10px 0 0;font-size:19px}
+.schedule{padding:15px 18px;border:1px solid #bdd5cc;background:#eaf3ee;border-radius:12px}
+.schedule summary{cursor:pointer;font-weight:600}
+.schedule ol{padding:0;list-style:none}
+.schedule li{padding:7px 12px}
+.schedule time{display:inline-block;width:70px;font-variant-numeric:tabular-nums}
+.schedule .here{background:#fff;font-weight:bold;border-radius:7px}
+.schedule .skip{margin-left:70px;color:#49625c;font-size:13px}
+.schedule div{font-size:14px}
+.sources{padding-left:26px}
+.sources li{padding:8px 5px;scroll-margin-top:20px}
+.sources li:target{background:#ffe4b8}

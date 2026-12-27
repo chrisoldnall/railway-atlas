@@ -4,6 +4,7 @@ from urllib.parse import quote
 from guide import chapters
 import json
 from gallery import render
+from chronicle import read_chapters, history
 
 STATUS = {'open':'Open', 'remains':'Closed · remains recorded',
           'demolished':'Closed · demolished', 'unknown':'Closed · remains unconfirmed'}
@@ -19,7 +20,7 @@ def source(key, name):
 def page(title, body):
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=7">
+<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=8">
 <header><a href="../../../?region=liverpool">← Railway Atlas</a><a href="../">History</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
@@ -58,6 +59,7 @@ def build(folder, target, sites, routes):
     archive = json.loads((folder / "photos.json").read_text(encoding="utf8"))
     if archive.keys() != sites.keys():
         raise ValueError("Station and photo IDs differ")
+    essays = read_chapters(folder, sites)
     cards = []
     for key in sorted(sites, key=name):
         p = sites[key]['properties']
@@ -88,15 +90,16 @@ def build(folder, target, sites, routes):
                    else 1 if status != 'open' and key not in ('southport-lord-street','liverpool-central-high-level')
                    else 0)
         slug, _, _, title = chapters[chapter][:4]
+        lead, narrative, bibliography = history(key, sites, pictures, essays[key], source)
         picture = render(folder, key, pictures)
         note = f'<p>{escape(p["note"])}</p>' if p['note'] else ''
         body = f'''<a href="./">← All stations</a><article><small>{STATUS[status]} · Key year {year}</small>
-        <h1>{name(key)}</h1><p>{escape(story)}</p>{note}
+        <h1>{name(key)}</h1><p>{escape(story)} {lead}</p>
         <a class="map" href="../../../?region=liverpool&amp;station={key}">Locate on the atlas ↗</a>
-        {picture}<h2>Follow the railway</h2>
+        {narrative}{picture}{note}<h2>Follow the railway</h2>
         <div>Adjacent sites in the atlas · selected stops across different years</div>
-        {''.join(lines)}<footer><a href="../{slug}.html">{title} →</a>
-        <a href="{source(key,p['name'])}">Station history ↗</a></footer></article>'''
+        {''.join(lines)}{bibliography}<footer><a href="../{slug}.html">{title} →</a>
+        <a href="#">Back to top ↑</a></footer></article>'''
         (out / (key+'.html')).write_text(page(p['name'], body), encoding='utf8')
     options = ''.join(f'<option value="{k}">{escape(r["properties"]["name"])}</option>' for k,r in routes.items())
     directory = f'''<small>Liverpool &amp; Merseyside</small><h1>Station stories</h1>
