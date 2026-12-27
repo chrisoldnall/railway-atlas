@@ -1,0 +1,30 @@
+{
+  "year": "1901",
+  "summary": "The name Seaside advertised the reason for the stop. Passengers arriving here used the Cheshire Lines route via the eastern suburbs of Liverpool. The rival coastal line had already served Ainsdale for more than half a century.",
+  "heading": "A station for the seaside trade",
+  "history": [
+    "The Southport and Cheshire Lines Extension Railway had run past this site since 1884. The new stop in 1901 brought holiday traffic a separate destination on the inland line. There was no public goods yard. Passenger trains were the whole business here, in contrast with the mixed traffic at Woodvale. [beach north]",
+    "The station closed at the beginning of 1917 and reopened on 1 April 1919. After the January 1952 withdrawal there was no freight business to retain it. Compare the roadside buildings in the two photographs. They offer fixed reference points where the former corridor is now occupied by road traffic. [beach photo]"
+  ],
+  "label": "Two Southports · 1911",
+  "guide": "Dick, Kerr’s electric timetable shows trains to Southport and onwards to Crossens. Those belonged to the rival coastal line and served a different Ainsdale. A passenger looking for this beach stop needed the Cheshire Lines timetable instead. [dk beach]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2020,
+      "path": "photos/ainsdale-beach-2020.webp",
+      "caption": "The road at the site of Ainsdale Beach station",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ainsdale_Beach_railway_station_%28site%29%2C_Lancashire_%28geograph_6605142%29.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/ainsdale-beach-2024.webp",
+      "caption": "The same former railway corridor beside the roadside buildings",
+      "author": "Oliver Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Coastal_Road_and_the_site_of_Ainsdale_Beach_station_-_geograph.org.uk_-_7908657.jpg"
+    }
+  ]
+}

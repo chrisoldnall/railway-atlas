@@ -1,0 +1,28 @@
+{
+  "source": "Leyland_railway_station",
+  "heading": "A short life as Golden Hill",
+  "history": [
+    "Passengers on the North Union Railway on 31 October 1838 would have found Golden Hill in the list of stops between Wigan and Preston. Before the year ended the company had changed the name to Leyland, identifying the town served by the station.",
+    "The two-platform railway grew into a four-track main line. With separate fast and slow roads, a local train for Manchester could use the slow line while a London express overtook it. The station gained a new ticket office in 2014."
+  ],
+  "guide": "The photographer recorded the formation of the 11.15 from Blackpool North in 1983. Three diesel cars, M51783, M59683 and M51792, were working to Manchester Victoria.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1983",
+      "path": "photos/leyland-27.17.webp",
+      "caption": "The 11.15 Blackpool North to Manchester Victoria passes on the up slow line on 4 December.",
+      "author": "Ingy The Wingy from Bury, Lancashire, England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Leyland_railway_station_in_1983.jpg"
+    },
+    {
+      "year": "2021",
+      "path": "photos/leyland-27.15.webp",
+      "caption": "Leyland after the new booking office opened.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Leyland_Railway_Station_-_geograph.org.uk_-_6991892.jpg"
+    }
+  ]
+}

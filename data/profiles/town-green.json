@@ -1,0 +1,30 @@
+{
+  "year": "1849",
+  "summary": "A small station on the way to Ormskirk once marked the end of the electric service. Town Green could even accommodate a royal train overnight.",
+  "heading": "The electric terminus before Ormskirk",
+  "history": [
+    "Opened in April 1849, the station acquired the longer name Town Green and Aughton in 1889. For a time it marked a railway boundary as well as a local one. Electric stopping trains from Liverpool turned back here while steam trains carried on towards Ormskirk and Preston. [station dk orm]",
+    "The boundary moved north in spring 1913. The railway’s signalling equipment continued to change long afterwards. British Railways replaced the old signal box in 1949 and the 1994 resignalling removed the local box altogether. The station also had a small loop with a particular overnight use. [station orm]"
+  ],
+  "label": "Royal trains",
+  "guide": "The station history records royal trains staying overnight during visits to Knowsley Hall or the Grand National. A quiet siding away from the crowds could serve a visiting train just as usefully as the racecourse platforms themselves. [station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2006,
+      "path": "photos/town-green-2006.webp",
+      "caption": "Looking along the line at Town Green",
+      "author": "Peter Hodge",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Town_Green_Station_-_geograph.org.uk_-_114179.jpg"
+    },
+    {
+      "year": 2017,
+      "path": "photos/town-green-2017.webp",
+      "caption": "Town Green at Middlewood Road",
+      "author": "Gary Rogers",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Town_Green_railway_station,_Middlewood_Road,_Aughton_-_geograph.org.uk_-_5372451.jpg"
+    }
+  ]
+}

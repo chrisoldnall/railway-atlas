@@ -1,0 +1,28 @@
+{
+  "source": "Patricroft_railway_station",
+  "heading": "The engine shed beside Green Lane",
+  "history": [
+    "Patricroft opened in 1830 on the Liverpool and Manchester Railway. The station at Green Lane served a district where canals, engineering works and the new railway came together. The Bridgewater Canal is a useful reference point on the survey.",
+    "The London and North Western Railway opened a locomotive shed here in 1884. It lasted until 1968, the final year of regular standard-gauge steam on British Rail. Station buildings also disappeared during the 1980s."
+  ],
+  "guide": "Look for the spread of sidings beside the running lines. A photograph confined to today’s platforms gives little indication of the space once required to service locomotives.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1988",
+      "path": "photos/patricroft-38.0.webp",
+      "caption": "Patricroft",
+      "author": "Peter Whatley",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Patricroft_railway_station_in_1988.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/patricroft-38.3.webp",
+      "caption": "Patricroft",
+      "author": "DS Pugh",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Arrival_into_platform_2_at_Patricroft_-_geograph.org.uk_-_8400812.jpg"
+    }
+  ]
+}

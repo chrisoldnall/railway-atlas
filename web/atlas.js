@@ -128,11 +128,11 @@ async function start() {
   document.querySelector("h1").textContent = region.name;
   document.title = region.name + " · Railway Atlas";
   el("description").textContent = region.description || "";
+  el("directory").hidden = false;
+  el("directory").href = "stations.html?region=" + region.id;
   if (region.story) {
     if (region.id === "liverpool") {
-      el("directory").hidden = false;
       document.querySelectorAll(".replay-link").forEach(a=>a.hidden=false);
-      el("directory").href = "stations.html?region="+region.id;
     }
     for (const id of ["story", "mobileStory"]) {
       el(id).hidden = false;
@@ -291,9 +291,9 @@ async function start() {
       "&q=" +
       encodeURIComponent(p.name);
     popup.append(document.createElement("br"), link);
-    if (region.id === "liverpool") {
+    if (region.id === "liverpool" || p.profileCollection) {
       const profile = text("a", "Read station history →");
-      profile.href = base + "stations/" + p.id + ".html";
+      profile.href = "regions/" + (p.profileCollection || region.id) + "/stations/" + p.id + ".html";
       profile.className = "profile";
       popup.append(profile);
     }

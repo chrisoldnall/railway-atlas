@@ -1,0 +1,28 @@
+{
+  "source": "Lancaster_railway_station",
+  "heading": "The station beside the castle",
+  "history": [
+    "The Lancaster and Carlisle Railway opened Castle station in 1846. Its position on the west side of town put northbound trains on a direct approach to the Lune crossing. Lancaster already had an earlier terminus at Penny Street, later known as Greaves.",
+    "The London and North Western Railway remodelled Castle between 1900 and 1906. The Elizabethan detailing gave a substantial civic frontage to a much enlarged through station. Castle distinguished it from Green Ayre on the route along the river until the suffix disappeared in May 1969."
+  ],
+  "guide": "Use the castle hill and the curve of the railway to align the survey with the later photographs.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1993",
+      "path": "photos/lancaster-9.110.webp",
+      "caption": "Lancaster",
+      "author": "The Carlisle Kid",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Trains_at_Lancaster_station_-_1993_(3)_-_geograph.org.uk_-_4130484.jpg"
+    },
+    {
+      "year": "2025",
+      "path": "photos/lancaster-9.81.webp",
+      "caption": "Lancaster",
+      "author": "The wub",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lancaster_station_1_2025-06-16.jpg"
+    }
+  ]
+}

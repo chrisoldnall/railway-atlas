@@ -1,0 +1,30 @@
+{
+  "year": "2023",
+  "summary": "The station opened on 5 October. Two Merseyrail tracks finish at buffers while trains for Wigan use a separate third platform. A battery-equipped train can make the journey from Kirkby without a live third rail along the extension.",
+  "heading": "How the railway crossed the gap in the third rail",
+  "history": [
+    "Construction began in March 2022 on the existing railway east of Kirkby. The designers needed somewhere for two different services to turn back. They provided two terminating platforms on the Liverpool side and a third beyond them for trains towards Wigan. The arrangement can be read from the buffer stops in the photographs. [station head]",
+    "Battery-equipped Class 777 units take power on the electrified section and store enough energy to travel beyond Kirkby. This allowed the station to open without extending the live conductor rail along the new Merseyrail section. A passenger travelling east still changes trains, but now does so at Headbolt Lane. [head]"
+  ],
+  "label": "Opening day · 5 October 2023",
+  "guide": "The photograph of 777142 records a specific unit at the new station on opening day. The March 2024 view shows another battery-equipped unit, 777140, beside the pair of buffer stops. [photo head]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2023,
+      "path": "photos/headbolt-lane-2023.webp",
+      "caption": "Unit 777142 on opening day at Headbolt Lane",
+      "author": "Samslipknot",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777142_Headbolt_Lane_Station_05.10.2023.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "archive/photo4.webp",
+      "caption": "Class 777 unit 777140 at Headbolt Lane",
+      "author": "Foulger Rail Photos",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777140_at_Headbolt_Lane_190324_%2853598633955%29.jpg"
+    }
+  ]
+}

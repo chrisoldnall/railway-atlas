@@ -80,18 +80,6 @@ def schedule(key, sites):
     return ''
 
 
-def read_chapters(folder, sites):
-    essays = {}
-    for row in (folder/'chronicles.txt').read_text(encoding='utf8').splitlines():
-        key, title, a, b, label, item = row.split('|')
-        if key in essays or not all('[' in s for s in (a,b,item)):
-            raise ValueError(key)
-        essays[key] = title,a,b,label,item
-    if essays.keys() != sites.keys():
-        raise ValueError(essays.keys() ^ sites.keys())
-    return essays
-
-
 def history(key, sites, photos, essay, source):
     title, a, b, label, item = essay
     refs = dict(REFS)

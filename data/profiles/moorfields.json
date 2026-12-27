@@ -1,0 +1,30 @@
+{
+  "year": "1977",
+  "summary": "The two railways arrived in stages. Northern Line trains came first, then Wirral trains began using the deeper platform in October. A pedestrian passage lets passengers change between the cross-city Link and the one-way Loop.",
+  "heading": "A station built in two stages",
+  "history": [
+    "British Rail had to keep passengers moving while it replaced Exchange. Northern trains descended towards a pair of underground platforms instead of climbing into the old terminus. In the first months of operation a passenger could use Moorfields without being able to catch a Wirral train there. [exchange link]",
+    "The deep platform opened on 30 October 1977. Wirral trains run round a one-way circuit, so one platform serves the Loop here. A pedestrian passage connects the levels. Decades later Network Rail refurbished the three platforms in stages, finishing with platform 2 in July 2016. [station moor]"
+  ],
+  "label": "First departure · 3 May 1977",
+  "guide": "At 06:07 a train left Moorfields for Southport. The recorded first departure came just four days after the farewell special at Exchange. Peter Whatley’s photograph shows the other half of the new station later that year. [exchange photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1977,
+      "path": "archive/photo3.webp",
+      "caption": "A Rock Ferry train enters the new deep platform at Moorfields",
+      "author": "Peter Whatley",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moorfields_railway_station_in_1977.jpg"
+    },
+    {
+      "year": 2013,
+      "path": "photos/moorfields-2013.webp",
+      "caption": "An underground platform at Moorfields",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moorfields_railway_station,_Liverpool_(geograph_3786941).jpg"
+    }
+  ]
+}

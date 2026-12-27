@@ -1,0 +1,28 @@
+{
+  "source": "Moses_Gate_railway_station",
+  "heading": "A suburban stop on an early railway",
+  "history": [
+    "Moses Gate was one of the stops on the railway between Salford and Bolton in 1838. Its position close to Bolton made it useful for short local journeys even as extensions to the north brought much longer-distance trains through the platforms.",
+    "The 1989 photograph dates from the last years of the old station buildings. Arson in the early 1990s led to their loss. During the 2015 engineering works at neighbouring Farnworth, replacement buses took over local journeys for a time."
+  ],
+  "guide": "Compare the structures beside the tracks in the photographs. The later view shows the overhead equipment required for electric services through the valley.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/moses-gate-34.0.webp",
+      "caption": "Moses Gate",
+      "author": "Peter Whatley",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moses_Gate_railway_station_in_1989.jpg"
+    },
+    {
+      "year": "2022",
+      "path": "photos/moses-gate-34.5.webp",
+      "caption": "Moses Gate",
+      "author": "MatthewHoobin",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moses_Gate_railway_station_in_Farnworth,_Bolton,_Greater_Manchester,_England,_UK,_on_30_September_2022_(03).jpg"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "year": "1978",
+  "summary": "Cressington stands on the old Garston to Brunswick railway. In 1978 trains returned after a six-year gap. Compare the routes towards Hunts Cross and you’ll see why the next stop has since changed from Garston to South Parkway.",
+  "heading": "When did the first train stop here?",
+  "history": [
+    "The railway through the cutting opened in 1864. Accounts disagree about the first station. The station chronology gives 1864, while the 8D Association places the addition of the stop around April 1872 and its first timetable appearance in April 1873. Those are three different kinds of evidence. A date for the line alone cannot settle the question. [station clc]",
+    "Street-level buildings and a brick waiting room below made use of the difference in height. A photograph from 1977 shows work to extend the platforms and install a footbridge. The changes prepared the old Cheshire Lines route for electric trains from Central Low Level, which began serving Garston in January 1978. [clc cress south]"
+  ],
+  "label": "Driver’s recollection · winter 1971",
+  "guide": "After taking over at Garston, Rod Dixon applied the brake near Cressington Junction. Frost sent the wheels sliding. He recalled releasing and reapplying the brakes four times before stopping at the far end of the platform. His passengers had to walk along to meet him. [dixon]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2010,
+      "path": "photos/cressington-2010.webp",
+      "caption": "The platforms below street level at Cressington",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cressington_railway_station_-_geograph.org.uk_-_2090888.jpg"
+    },
+    {
+      "year": 2017,
+      "path": "photos/cressington-2017.webp",
+      "caption": "The station building above the cutting",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cressington_Station_2017-1.jpg"
+    }
+  ]
+}

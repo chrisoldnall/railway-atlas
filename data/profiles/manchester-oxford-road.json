@@ -1,0 +1,28 @@
+{
+  "source": "Manchester_Oxford_Road_railway_station",
+  "heading": "Three shells above Oxford Road",
+  "history": [
+    "The Manchester, South Junction and Altrincham Railway opened Oxford Road in 1849. The station occupied a narrow strip of viaduct above the road. Rebuilding it meant finding a way to shelter passengers without putting excessive weight on the existing structure.",
+    "The replacement opened in 1960. Three laminated timber shells cover the entrance, their curved profiles visible from the street below. The design earned the station a place on the national list of buildings of special interest."
+  ],
+  "guide": "Follow the platforms west in the 1992 view. The viaduct funnels trains from several routes through a short section of railway on the way to Piccadilly.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1992",
+      "path": "photos/manchester-oxford-road-15.18.webp",
+      "caption": "Looking west along platform 4.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Oxford_Road,_westward_along_Platform_4,_1992_-_geograph.org.uk_-_5354099.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/manchester-oxford-road-15.12.webp",
+      "caption": "Oxford Road in the electric era.",
+      "author": "Mtaylor848",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Oxford_Road_railway_station_(23rd_June_2026)_001.jpg"
+    }
+  ]
+}

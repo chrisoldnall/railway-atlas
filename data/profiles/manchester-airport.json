@@ -1,0 +1,28 @@
+{
+  "source": "Manchester_Airport_railway_station",
+  "heading": "A terminus built for travellers",
+  "history": [
+    "Manchester Airport gained its rail connection in May 1993. The new branch left the Styal line at Heald Green and ended within walking distance of the terminals. Trains arriving from Manchester could turn back here between journeys across the north of England.",
+    "The original two platforms became three in December 2008. Metrolink reached the airport in 2014 and a fourth heavy-rail platform followed in 2015. The photographs bracket that expansion of the interchange."
+  ],
+  "guide": "The survey predates the airport itself. Look for fragments of the old road network around the terminal complex, then trace the short approach where the branch ends beneath the modern buildings.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2007",
+      "path": "photos/manchester-airport-17.70.webp",
+      "caption": "The airport transport interchange before the third platform.",
+      "author": "Thomas Nugent",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Station_-_geograph.org.uk_-_393906.jpg"
+    },
+    {
+      "year": "2015",
+      "path": "photos/manchester-airport-17.23.webp",
+      "caption": "Manchester Airport in the year of the fourth platform.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Airport_railway_station_-_geograph.org.uk_-_4622023.jpg"
+    }
+  ]
+}

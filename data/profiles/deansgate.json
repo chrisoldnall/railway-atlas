@@ -1,0 +1,28 @@
+{
+  "source": "Deansgate_railway_station",
+  "heading": "Knot Mill on the viaduct",
+  "history": [
+    "The Manchester, South Junction and Altrincham Railway opened Knot Mill and Deansgate on 20 July 1849. Building above street level let trains cross the crowded southern edge of Manchester, passing warehouses and canal basins on their way towards London Road.",
+    "The spelling changed to Knott Mill before British Rail shortened the name to Deansgate on 3 May 1971. The Windsor Link brought another flow of trains onto the viaduct in 1988, this time from the Bolton direction."
+  ],
+  "guide": "Find the canal below the railway. The line bends east towards Oxford Road while the former Altrincham route now carries trams through Deansgate–Castlefield.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1992",
+      "path": "photos/deansgate-40.66.webp",
+      "caption": "Deansgate",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Deansgate_station_geograph-3778372-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/deansgate-40.17.webp",
+      "caption": "Deansgate",
+      "author": "DS Pugh",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Deansgate_platform_1_-_geograph.org.uk_-_8400814.jpg"
+    }
+  ]
+}

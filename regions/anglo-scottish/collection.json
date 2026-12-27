@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "renderer": "corridor",
+  "routes": [
+    "bolton",
+    "wigan"
+  ],
+  "places": [
+    {
+      "id": "edinburgh-waverley",
+      "time": "08:12",
+      "index": 0,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "haymarket",
+      "time": "08:16",
+      "index": 9,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "carstairs-junction",
+      "time": "",
+      "index": 159,
+      "kind": "landmark",
+      "via": "bolton"
+    },
+    {
+      "id": "beattock-summit",
+      "time": "",
+      "index": 350,
+      "kind": "landmark",
+      "via": "bolton"
+    },
+    {
+      "id": "lockerbie",
+      "time": "09:10",
+      "index": 513,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "carlisle",
+      "time": "09:31",
+      "index": 685,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "penrith-north-lakes",
+      "time": "09:47",
+      "index": 816,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "shap-summit",
+      "time": "",
+      "index": 956,
+      "kind": "landmark",
+      "via": "bolton"
+    },
+    {
+      "id": "oxenholme-lake-district",
+      "time": "10:11",
+      "index": 1135,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "lancaster",
+      "time": "10:26",
+      "index": 1257,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "preston",
+      "time": "10:44",
+      "index": 1371,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "euxton-junction",
+      "time": "",
+      "index": 1392,
+      "kind": "landmark",
+      "via": "bolton"
+    },
+    {
+      "id": "chorley",
+      "time": "",
+      "index": 1420,
+      "kind": "station",
+      "via": "bolton"
+    },
+    {
+      "id": "bolton",
+      "time": "11:06",
+      "index": 1509,
+      "kind": "call",
+      "via": "bolton",
+      "archive": "Bolton"
+    },
+    {
+      "id": "farnworth-tunnel",
+      "time": "",
+      "index": 1528,
+      "kind": "landmark",
+      "via": "bolton"
+    },
+    {
+      "id": "manchester-oxford-road",
+      "time": "11:22",
+      "index": 1594,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "manchester-piccadilly",
+      "time": "11:26",
+      "index": 1598,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "manchester-airport",
+      "time": "11:44",
+      "index": 1665,
+      "kind": "call",
+      "shared": true
+    },
+    {
+      "id": "wigan-north-western",
+      "time": "",
+      "index": 44,
+      "kind": "station",
+      "via": "wigan",
+      "archive": "Wigan"
+    },
+    {
+      "id": "lowton-curve",
+      "time": "",
+      "index": 82,
+      "kind": "landmark",
+      "via": "wigan"
+    },
+    {
+      "id": "eccles",
+      "time": "",
+      "index": 112,
+      "kind": "station",
+      "via": "wigan"
+    },
+    {
+      "id": "slateford",
+      "time": "",
+      "index": 29.415,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "kingsknowe",
+      "time": "",
+      "index": 33.437,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "wester-hailes",
+      "time": "",
+      "index": 35.37,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "curriehill",
+      "time": "",
+      "index": 47.638,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "kirknewton",
+      "time": "",
+      "index": 74.576,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "carnforth",
+      "time": "",
+      "index": 1222.402,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "leyland",
+      "time": "",
+      "index": 1385.973,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "euxton-balshaw-lane",
+      "time": "",
+      "index": 20.752,
+      "kind": "station",
+      "via": "wigan",
+      "intermediate": true
+    },
+    {
+      "id": "buckshaw-parkway",
+      "time": "",
+      "index": 1399.42,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "adlington-lancashire",
+      "time": "",
+      "index": 1452.057,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "blackrod",
+      "time": "",
+      "index": 1460.867,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "horwich-parkway",
+      "time": "",
+      "index": 1467.412,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "lostock",
+      "time": "",
+      "index": 1480.195,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "moses-gate",
+      "time": "",
+      "index": 1523.818,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "farnworth",
+      "time": "",
+      "index": 1527.184,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "kearsley",
+      "time": "",
+      "index": 1530.918,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "clifton",
+      "time": "",
+      "index": 1544.339,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "patricroft",
+      "time": "",
+      "index": 106.057,
+      "kind": "station",
+      "via": "wigan",
+      "intermediate": true
+    },
+    {
+      "id": "salford-crescent",
+      "time": "",
+      "index": 1571.397,
+      "kind": "station",
+      "via": "bolton",
+      "intermediate": true
+    },
+    {
+      "id": "deansgate",
+      "time": "",
+      "index": 1592.805,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "ardwick",
+      "time": "",
+      "index": 1607,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "mauldeth-road",
+      "time": "",
+      "index": 1634.507,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "burnage",
+      "time": "",
+      "index": 1635.884,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "east-didsbury",
+      "time": "",
+      "index": 1637.887,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "gatley",
+      "time": "",
+      "index": 1638.942,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "heald-green",
+      "time": "",
+      "index": 1643.253,
+      "kind": "station",
+      "shared": true,
+      "intermediate": true
+    },
+    {
+      "id": "coppull",
+      "time": "",
+      "kind": "former",
+      "via": "wigan",
+      "archive": "Coppull"
+    },
+    {
+      "id": "standish",
+      "time": "",
+      "kind": "former",
+      "via": "wigan",
+      "archive": "Standish"
+    },
+    {
+      "id": "golborne-south",
+      "time": "",
+      "kind": "former",
+      "via": "wigan",
+      "archive": "Golborne"
+    },
+    {
+      "id": "lostock-lane",
+      "time": "",
+      "kind": "former",
+      "via": "bolton",
+      "archive": "Lostock"
+    },
+    {
+      "id": "agecroft-bridge",
+      "time": "",
+      "kind": "former",
+      "via": "bolton",
+      "archive": "Agecroft"
+    },
+    {
+      "id": "pendleton-bridge",
+      "time": "",
+      "kind": "former",
+      "via": "bolton",
+      "archive": "Pendleton"
+    }
+  ],
+  "attribution": "Additional stations © davwheat, Trainline EU and contributors including OpenStreetMap, ODbL 1.0. https://github.com/davwheat/uk-railway-stations",
+  "labels": {
+    "bolton": "Via Bolton",
+    "wigan": "Via Wigan"
+  }
+}

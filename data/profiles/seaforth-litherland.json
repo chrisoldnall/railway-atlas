@@ -1,0 +1,30 @@
+{
+  "year": "1886",
+  "summary": "The railway was rebuilt here on an embankment in 1886, taking trains above the road. The station later doubled as a terminus for trains connecting with the Liverpool Overhead Railway.",
+  "heading": "Where two electric systems met",
+  "history": [
+    "The original Seaforth station opened on 1 October 1850. In 1886 the Lancashire and Yorkshire Railway carried the tracks over the road on an embankment. Rebuilding changed how people reached the platforms. The next major alteration changed which railway could reach them. [station]",
+    "A connecting line brought the Liverpool Overhead Railway into the station in July 1905. Seaforth could now be a terminus for trains from the docks while remaining a through station for coastal passengers. The link also required an arrangement for supplying electricity to trains belonging to a different company. [station dk]"
+  ],
+  "label": "An electricity agreement · 1911",
+  "guide": "The equipment supplier recorded Overhead Railway trains drawing power from the Lancashire and Yorkshire system on the connecting section. Each dockside train made a short journey over another company’s electrical infrastructure. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2009,
+      "path": "photos/seaforth-litherland-2009.webp",
+      "caption": "A train alongside the platform at Seaforth & Litherland",
+      "author": "John Bradley",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Train_at_Seaforth_and_Litherland_Station_1.jpg"
+    },
+    {
+      "year": 2012,
+      "path": "photos/seaforth-litherland-2012.webp",
+      "caption": "The platform at Seaforth & Litherland",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform,_Seaforth_and_Litherland_Railway_Station_(geograph_2994513).jpg"
+    }
+  ]
+}

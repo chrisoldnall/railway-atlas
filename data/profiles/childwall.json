@@ -1,0 +1,22 @@
+{
+  "year": "1879",
+  "summary": "Passenger services ended here in 1931, long before the last trains to Gateacre. Goods traffic had begun in 1882. The two dates help explain why a railway can remain on a map after a station disappears from passenger timetables.",
+  "heading": "A station half a mile from its village",
+  "history": [
+    "The Cheshire Lines Committee built the station on an embankment about half a mile east of Childwall village. On 1 December 1879 a passenger could travel as far as Walton on the Hill. Work was still under way on tunnels down to Huskisson, where freight would eventually provide much of the traffic. [child north]",
+    "The station stopped taking passengers on 1 January 1931. Goods facilities continued until August 1943, and trains serving other stations could still pass the site. Today the path at Well Lane makes it possible to follow the embankment without seeing the village that gave the stop its name. [station child]"
+  ],
+  "label": "December 1895 timetable",
+  "guide": "The timetable reproduced by Disused Stations lists ten up and eight down departures on Mondays to Saturdays. The imbalance is a useful warning against simply doubling the departures in one direction to estimate the daily service. [child]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2012,
+      "path": "photos/childwall-2012.webp",
+      "caption": "The Loop Line at Well Lane, Childwall",
+      "author": "Rept0n1x",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Loop_Line_at_Well_Lane%2C_Childwall_%282%29.JPG"
+    }
+  ]
+}

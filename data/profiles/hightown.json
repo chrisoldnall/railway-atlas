@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "A timetable from the 1850s might call this stop Hightown & Ince. By 1861 it had returned to Hightown. The station was part of the first coastal line, when trains still ended at Waterloo.",
+  "heading": "Two platforms at Alt Road",
+  "history": [
+    "The Liverpool, Crosby and Southport Railway opened Hightown on 24 July 1848. Alt Road crossed the line on the level. A platform on each side of the tracks gave the station its shape, with brick and stone buildings and glazed awnings protecting passengers waiting in either direction. [station]",
+    "The Lancashire and Yorkshire Railway’s electric trains gave the village a place in two sorts of service. On the outer part of the line the distances between stops were greater than in Bootle. A train could run quickly out of Liverpool and still pick up passengers here for Southport. [dk coast]"
+  ],
+  "label": "Fast service · 1911",
+  "guide": "Hightown appears alongside Sandhills, Formby and Freshfield in the contractor’s description of possible fast calls. Its presence in that short list explains why simply counting the intermediate stations gives a poor estimate of the journey time. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/hightown-1987.webp",
+      "caption": "Hightown in the winter of 1987",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hightown_(1987).jpg"
+    },
+    {
+      "year": 2021,
+      "path": "photos/hightown-2021.webp",
+      "caption": "The Alt Road entrance at Hightown",
+      "author": "Hassocks5489",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hightown_Railway_Station,_Alt_Road,_Hightown_(September_2021)_(1).JPG"
+    }
+  ]
+}

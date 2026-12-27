@@ -1,0 +1,30 @@
+{
+  "year": "1936",
+  "summary": "The station took its name from a nearby public house. When it opened in February 1936, trains had been running between Aintree and Maghull for nearly 87 years.",
+  "heading": "Where two railways ran side by side",
+  "history": [
+    "Housing on former farmland persuaded the London, Midland and Scottish Railway to add a station to the electrified Ormskirk line. The railway chose the name of the neighbouring inn. The scheme dates from 1935 and the new stop opened on 17 February 1936. [station]",
+    "The Cheshire Lines route ran alongside this railway, with a connection further south. Only the Ormskirk line had platforms here. When the inland service to Southport disappeared in 1952, Old Roan retained its trains to Exchange. The distinction is especially clear when both alignments are switched on in the atlas. [station extension]"
+  ],
+  "label": "Following unit 508141 · 2022",
+  "guide": "The 1911 timetable shows trains to Town Green passing the future station site. The gallery tells a more recent story. On 5 December 2022 Southsea_Matt recorded unit 508141 at Old Roan on 2G45, the 12:49 from Ormskirk to Liverpool Central. Another photograph places the same unit on the return journey through Kirkdale. [dk photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2013,
+      "path": "photos/old-roan-2013.webp",
+      "caption": "Old Roan station",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_Roan_railway_station_(geograph_3786843).jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/old-roan-2022.webp",
+      "caption": "Unit 508141 at Old Roan",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:508141,_Old_Roan,_December_5th_2022.jpg"
+    }
+  ]
+}

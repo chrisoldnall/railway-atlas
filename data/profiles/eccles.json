@@ -1,0 +1,28 @@
+{
+  "source": "Eccles_railway_station",
+  "heading": "The road into Manchester from Liverpool",
+  "history": [
+    "Eccles gained a station in 1830 on the Liverpool and Manchester Railway. Trains approaching Manchester from the west later shared this corridor with services coming off the north–south main line. This explains the appearance of Eccles on a route map for Scotland.",
+    "Additional tracks once separated faster traffic from local trains. The slow lines went and the old station buildings were demolished in 1971. A new ticket office opened in 2013."
+  ],
+  "guide": "Compare the width of the railway land on the survey with the steps down to the platforms in the recent view. The 1988 photograph already shows a much reduced station.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1988",
+      "path": "photos/eccles-20.33.webp",
+      "caption": "Eccles",
+      "author": "Peter Whatley",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eccles_railway_station_in_1988.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/eccles-20.46.webp",
+      "caption": "Eccles",
+      "author": "DS Pugh",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platforms_from_the_steps_at_Eccles_railway_station_-_geograph.org.uk_-_8399590.jpg"
+    }
+  ]
+}

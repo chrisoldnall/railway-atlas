@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "The stop began as Simonswood and briefly became Aintree. The name Fazakerley was adopted in 1860 to avoid confusion with the station on the Ormskirk line. A third station carrying the Aintree name arrived in 1880.",
+  "heading": "A junction for the docks beyond the platforms",
+  "history": [
+    "Parliament authorised the Liverpool and Bury Railway in 1845. Mergers during construction meant the Lancashire and Yorkshire Railway opened it in November 1848. Simonswood was an original stop. The brief use of Aintree as its name overlapped with the development of the separate line to Ormskirk. [station]",
+    "Beyond the station, Fazakerley Junction once offered a route west along the North Mersey Branch towards the docks. That freight connection gave the railway a purpose quite separate from the passenger route through Kirkby. The latter became an electric suburban line in 1977. [station kirk]"
+  ],
+  "label": "Fleet change · January 2023",
+  "guide": "On 23 January the photographer boarded 777049 at 13:15 after its first return trip to Kirkby. They got off at Fazakerley to take the picture shown here. A notice issued that same week announced further timetable changes from 30 January to give the new trains a longer working day on the Kirkby branch. [photo rollout]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2015,
+      "path": "photos/fazakerley-2015.webp",
+      "caption": "Fazakerley station",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fazakerley_Railway_Station_-_geograph.org.uk_-_4709934.jpg"
+    },
+    {
+      "year": 2023,
+      "path": "photos/fazakerley-2023.webp",
+      "caption": "A Class 777 at Fazakerley",
+      "author": "silver-novice ~ ne res adversae impediant",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Class_777-0049_at_Fazakerley_station_20230123.jpg"
+    }
+  ]
+}

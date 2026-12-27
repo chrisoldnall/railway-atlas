@@ -1,0 +1,30 @@
+{
+  "year": "1849",
+  "summary": "The railway once carried through trains between Liverpool and Preston. Today the electric service ends here. Passengers heading further north change to a separate train along the same platform.",
+  "heading": "The through station where passengers now change",
+  "history": [
+    "The railway arrived from Liverpool in April 1849. The station once had two through tracks and a bay at each end, one for the Skelmersdale branch and one for Liverpool locals. Express trains between Liverpool and Scotland also called. The branch gave a passenger yet another way out of town, via Rainford Junction. [orm station]",
+    "A four-road engine shed opened north of the station in 1893 with a fifty-foot turntable. Full electric operation from Liverpool began in May 1913. The subsequent reduction to an end-on interchange left passengers able to walk between trains on the same platform where through traffic once ran. [orm station]"
+  ],
+  "label": "Goods facilities · 1904",
+  "guide": "The station’s recorded business included livestock, horse boxes and furniture vans. A five-ton crane served the yard. In the March 1973 photograph the former goods yard is still visible on the left while a six-car electric train waits to leave for Liverpool Exchange. [orm photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1973,
+      "path": "photos/ormskirk-1973.webp",
+      "caption": "Ormskirk station in the early electric era",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ormskirk_station_1973_-_geograph.org.uk_-_820567.jpg"
+    },
+    {
+      "year": 2019,
+      "path": "photos/ormskirk-2019.webp",
+      "caption": "A train at Ormskirk",
+      "author": "The Basingstoker",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:General_Railway_Pictures_2019_174.jpg"
+    }
+  ]
+}

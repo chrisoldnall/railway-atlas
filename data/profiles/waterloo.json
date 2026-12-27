@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "The first coastal trains from Southport finished here. Only in 1850 did the railway extend south to Liverpool. On today’s map the former end of the line looks like an ordinary intermediate stop.",
+  "heading": "The original end of the coastal line",
+  "history": [
+    "When the Liverpool, Crosby and Southport Railway opened on 24 July 1848, its southern booking office was here. An 1849 correspondent in the Liverpool Mercury praised the substantial platform shelter. The structure mattered because everyone continuing towards Liverpool had to leave the train at Waterloo. [station]",
+    "The 1850 extension turned the terminus into a through station. Half a century later the Lancashire and Yorkshire Railway introduced electric working. Waterloo’s position south of Hall Road meant that the shorter suburban locals served it as well as trains continuing up the coast. [coast dk]"
+  ],
+  "label": "A change in journey times · 1911",
+  "guide": "The published comparison gives 54 minutes for a steam stopping train between Liverpool and Southport and 37 minutes for its electric counterpart. Waterloo had gone from being the place where the original journey ended to a call on that through service. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2012,
+      "path": "photos/waterloo-2012.webp",
+      "caption": "The platform buildings at Waterloo",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_buildings,_Waterloo_Railway_Station,_Liverpool_(geograph_2994503).jpg"
+    },
+    {
+      "year": 2021,
+      "path": "photos/waterloo-2021.webp",
+      "caption": "Waterloo’s long street frontage",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Waterloo_railway_station_2.jpg"
+    }
+  ]
+}

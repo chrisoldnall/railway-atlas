@@ -1,6 +1,6 @@
 async function directory() {
   const { records, collections } = await (
-    await fetch("directory.json?v=16")
+    await fetch("directory.json?v=17")
   ).json();
   const form = document.querySelector("form"),
     [search, route, status, photos] = form.elements;
@@ -17,7 +17,9 @@ async function directory() {
     button.dataset.region = id;
     button.textContent = title;
     const count = document.createElement("b");
-    count.textContent = records.filter((r) => !id || r.region === id).length;
+    count.textContent = new Set(
+      records.filter((r) => !id || r.region === id).map((r) => r.id || r.link),
+    ).size;
     button.append(count);
     button.onclick = () => {
       region = id;
@@ -91,7 +93,7 @@ async function directory() {
           : "";
     back.href = c ? "./?region=" + region : "./";
     back.textContent = c ? "View map →" : "Collections";
-    let count = 0;
+    const seen = new Set();
     for (const r of records) {
       const f = photos.value;
       const visible =
@@ -107,9 +109,11 @@ async function directory() {
           f === String(r.years.length) ||
           (f === "archive" && r.years.length === 2 && r.years[0] < 1990) ||
           (f === "os" && r.os));
-      r.card.hidden = !visible;
-      if (visible) count++;
+      const key = r.id || r.link;
+      r.card.hidden = !visible || seen.has(key);
+      if (visible) seen.add(key);
     }
+    const count = seen.size;
     document.querySelector("output").textContent = count
       ? count + (count === 1 ? " station" : " stations")
       : "No matches. Try another name or clear the filters.";

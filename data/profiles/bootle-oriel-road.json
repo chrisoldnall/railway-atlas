@@ -1,0 +1,30 @@
+{
+  "year": "1876",
+  "summary": "The Lancashire and Yorkshire Railway opened this station simply as Bootle. The addition of Oriel Road helps distinguish it from the older stop at what is now Bootle New Strand, a little further north.",
+  "heading": "A second stopping place for Bootle",
+  "history": [
+    "The Liverpool, Crosby and Southport Railway had laid its route through Bootle in 1850. By the time the platforms here opened on 1 May 1876, the Lancashire and Yorkshire Railway was running the line. Its new station gave passengers another option alongside Marsh Lane, the older stop further north. [station strand]",
+    "The electric service of 1904 changed what a Bootle passenger needed to know about a train. A local terminating at Hall Road and a stopping train for Southport could both serve the same intermediate station. An express heading for the resort could pass through without picking anyone up. [coast dk]"
+  ],
+  "label": "Running times · 1911",
+  "guide": "Dick, Kerr compared a 25-minute steam stopping journey from Liverpool to Hall Road with 17 minutes under electric operation. Bootle lay within that short suburban run. The figures cover the whole journey, rather than the time to Oriel Road alone. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2011,
+      "path": "photos/bootle-oriel-road-2011.webp",
+      "caption": "Bootle Oriel Road station",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bootle_Oriel_Road_railway_station,_Merseyside_-_geograph.org.uk_-_3265826.jpg"
+    },
+    {
+      "year": 2020,
+      "path": "photos/bootle-oriel-road-2020.webp",
+      "caption": "The street entrance at Oriel Road",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bootle_Oriel_Road_station_2020.jpg"
+    }
+  ]
+}

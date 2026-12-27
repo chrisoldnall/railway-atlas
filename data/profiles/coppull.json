@@ -1,0 +1,28 @@
+{
+  "source": "Coppull_railway_station",
+  "heading": "A move of seventy yards",
+  "history": [
+    "The North Union Railway opened Coppull on 31 October 1838. The station served the centre of the village from Station Road. The Railway Hotel, brickworks and Station Farm help locate it on the survey.",
+    "On 2 September 1895 the platforms moved about seventy yards. Passenger trains continued to call until 6 October 1969, the day Balshaw Lane and Euxton also closed. The main line remained in use for through trains."
+  ],
+  "guide": "The 1994 photograph looks along the former station site. The later view shows the separate crossing at Spendmore Lane, a way to follow the surviving railway through the village.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1994",
+      "path": "photos/coppull-47.x.webp",
+      "caption": "Looking north at the former station site.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Coppull_station_site_geograph-3319217-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2014",
+      "path": "photos/coppull-66.179.webp",
+      "caption": "The bridge over Spendmore Lane nearby, away from the former platforms.",
+      "author": "JThomas",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Railway_bridge_over_Spendmore_Lane_-_geograph.org.uk_-_4218675.jpg"
+    }
+  ]
+}

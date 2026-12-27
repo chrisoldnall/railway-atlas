@@ -1,0 +1,28 @@
+{
+  "source": "Heald_Green_railway_station",
+  "heading": "Where airport trains turn west",
+  "history": [
+    "The London and North Western Railway opened Heald Green in 1909 on the route from Slade Lane Junction to Wilmslow. For most of the twentieth century a passenger heading south from here continued towards Styal.",
+    "In 1993 a branch took trains from the Manchester direction into the airport. A later connection from the Wilmslow side completed a triangle, letting trains from the south enter the airport without first having to reverse at a station to the north."
+  ],
+  "guide": "Follow the railway south from the platforms. The Edinburgh service takes the right-hand fork. The straight line preserves the original journey towards Wilmslow.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/heald-green-46.11.webp",
+      "caption": "Heald Green",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heald_Green_station_-_down_side_building_-_geograph.org.uk_-_827118.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/heald-green-46.0.webp",
+      "caption": "Heald Green",
+      "author": "Kevin Waterhouse",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heald_Green_railway_station_-_geograph.org.uk_-_7754990.jpg"
+    }
+  ]
+}

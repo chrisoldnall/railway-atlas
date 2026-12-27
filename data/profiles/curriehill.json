@@ -1,0 +1,28 @@
+{
+  "source": "Curriehill_railway_station",
+  "heading": "Currie returns to the timetable",
+  "history": [
+    "The Caledonian Railway opened Currie in February 1848. The station lay outside the village, across the valley from the later Balerno branch. The branch gave the district a second station on the Water of Leith route.",
+    "The main-line station closed in March 1951. British Rail returned to the site in October 1987 with a new name, Curriehill. By then development around the western edge of Edinburgh had changed the potential traffic for a suburban service."
+  ],
+  "guide": "Look for the land between the railway and the settlement. The view across the fields helps explain the distance a passenger once had to walk.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2008",
+      "path": "photos/curriehill-24.9.webp",
+      "caption": "Curriehill across the fields.",
+      "author": "M J Richardson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Curriehill_Station_from_across_the_fields_-_geograph.org.uk_-_988813.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/curriehill-24.8.webp",
+      "caption": "The reopened station at Curriehill.",
+      "author": "Jim Smillie",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Curriehill_Station_-_geograph.org.uk_-_8420343.jpg"
+    }
+  ]
+}

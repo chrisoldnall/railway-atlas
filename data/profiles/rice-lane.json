@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "Until May 1984 this station was called Preston Road. Its neighbour Walton is on the Ormskirk branch. Both lines lead back to Kirkdale, though their northbound trains go in different directions.",
+  "heading": "Why a train for Preston Road went towards Wigan",
+  "history": [
+    "The Liverpool and Bury route opened here on 20 November 1848 under the Lancashire and Yorkshire Railway. Preston Road was the station name, but trains for the Preston line would soon take a different route at Walton Junction. The two branches remain close enough for the neighbouring stations to be easily confused. [station faz walton]",
+    "The 1977 electrification towards Kirkby made the station part of the new suburban operation. British Rail retained the old name until 14 May 1984. The 2023 extension to Headbolt Lane changed the destination on the train once more without moving the junction or the platforms. [station kirk head]"
+  ],
+  "label": "Photographed · 1964",
+  "guide": "Alan Murray-Rust labelled his photograph as an approach to Preston Road. The title preserves a name that survived for another twenty years. A search of older photographs under Rice Lane alone would miss it. [photo station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1964,
+      "path": "photos/rice-lane-1964.webp",
+      "caption": "Approaching Rice Lane when it was still called Preston Road",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Approaching_Preston_Road_Station_%E2%80%93_1964_-_geograph.org.uk_-_6497700.jpg"
+    },
+    {
+      "year": 2012,
+      "path": "photos/rice-lane-2012.webp",
+      "caption": "The ticket office at Rice Lane",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ticket_Office,_Rice_Lane_Railway_Station_(geograph_2995870).jpg"
+    }
+  ]
+}

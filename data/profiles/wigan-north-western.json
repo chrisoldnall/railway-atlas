@@ -1,0 +1,28 @@
+{
+  "source": "Wigan_North_Western_railway_station",
+  "heading": "Two Wigan stations on Wallgate",
+  "history": [
+    "The Wigan Branch Railway reached the town from Parkside in 1832. The North Union Railway needed a through route to Preston and opened the replacement station on the present alignment in October 1838. Wigan had become a stage on a north–south journey.",
+    "A second station on Wallgate served traffic across Lancashire. In June 1924 the main-line station took the name North Western, recalling the London and North Western Railway after its absorption into the LMS."
+  ],
+  "guide": "The stations are close enough to change on foot. Follow the north–south tracks to pick out the route used by Scottish trains when they ran directly from Preston through Wigan towards Manchester.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2006",
+      "path": "photos/wigan-north-western-18.6.webp",
+      "caption": "Wigan North Western",
+      "author": "David Long",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Approach_to_Wigan_North_Western_Station_-_geograph.org.uk_-_164920.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/wigan-north-western-18.0.webp",
+      "caption": "Wigan North Western",
+      "author": "DS Pugh",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platforms_5,_4_and_3_at_Wigan_North_Western_-_geograph.org.uk_-_8396588.jpg"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "Burnage_railway_station",
+  "heading": "A later stop on the Styal line",
+  "history": [
+    "The London and North Western Railway opened its alternative route to Wilmslow in 1909. Burnage joined the timetable in 1910, giving the growing suburb a stop between Mauldeth Road and East Didsbury.",
+    "Reconstruction in 1958 came just before electric services began on the Styal route in 1959. The platforms were rebuilt again in 2007. By then trains for the airport were sharing the line with services continuing south towards Wilmslow and Crewe."
+  ],
+  "guide": "Compare the two views across thirty years. Both belong to the electric railway, but the first predates the airport branch by four years.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/burnage-43.29.webp",
+      "caption": "Burnage",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Burnage_station_-_geograph.org.uk_-_827036.jpg"
+    },
+    {
+      "year": "2019",
+      "path": "photos/burnage-43.28.webp",
+      "caption": "Burnage",
+      "author": "Gerald England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Burnage_Station_-_geograph.org.uk_-_6169660.jpg"
+    }
+  ]
+}

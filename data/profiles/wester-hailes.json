@@ -1,0 +1,28 @@
+{
+  "source": "Wester_Hailes_railway_station",
+  "heading": "A station for a new neighbourhood",
+  "history": [
+    "The Caledonian main line was already well over a century old when British Rail opened Wester Hailes on 11 May 1987. The western expansion of Edinburgh had brought a large residential district to a railway built to carry traffic between Scotland and England.",
+    "The new stop gave the district a local service through Haymarket to Waverley on the Edinburgh to Glasgow route via Shotts. Longer-distance trains use the same pair of tracks through the neighbourhood."
+  ],
+  "guide": "The survey gives a view before the housing development. Follow the railway through the open ground and compare the number of roads reaching it today. The marker identifies where the platforms would eventually be built.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2012",
+      "path": "photos/wester-hailes-23.0.webp",
+      "caption": "Wester Hailes",
+      "author": "Signalhead",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wester_Hailes_August_2012.jpg"
+    },
+    {
+      "year": "2021",
+      "path": "photos/wester-hailes-23.1.webp",
+      "caption": "Wester Hailes",
+      "author": "JThomas",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Exit_from_Wester_Hailes_Railway_Station_-_geograph.org.uk_-_6974395.jpg"
+    }
+  ]
+}

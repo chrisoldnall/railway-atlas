@@ -1,0 +1,28 @@
+{
+  "source": "Carnforth_railway_station",
+  "heading": "A junction where expresses pass",
+  "history": [
+    "Carnforth and Yealand opened on the Lancaster and Carlisle Railway in 1846 with a single platform. The arrival of the Ulverstone and Lancaster Railway in 1857 turned a small main-line stop into the gateway to the coast around Morecambe Bay.",
+    "A joint station followed in 1880. In May 1970 the main-line platforms closed to passengers ahead of electrification. Trains on the Furness and Leeds routes continued to call, preserving the interchange on one side of the site."
+  ],
+  "guide": "Find the fork in the tracks. A northbound Edinburgh service passes the station on the straight alignment while a passenger for Barrow uses the curving platforms.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1986",
+      "path": "photos/carnforth-26.0.webp",
+      "caption": "Carnforth",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnforth_station_entrance_geograph-3099842-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2025",
+      "path": "photos/carnforth-26.80.webp",
+      "caption": "Carnforth",
+      "author": "Roy Hughes",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Leeds_bound_train_at_Carnforth_station_-_geograph.org.uk_-_8127027.jpg"
+    }
+  ]
+}

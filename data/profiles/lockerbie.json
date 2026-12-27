@@ -1,0 +1,28 @@
+{
+  "source": "Lockerbie_railway_station",
+  "heading": "From temporary railhead to junction",
+  "history": [
+    "In September 1847 the Caledonian Railway opened the section from Carlisle to Beattock through Lockerbie. Travellers could go north by rail as far as the foot of the climb. Completion of the route over Beattock in 1848 made a through journey possible.",
+    "A line to Dumfries via Lochmaben opened in 1863. At Lockerbie passengers could change from the Caledonian main line to a train across Annandale. Passenger services on the branch ended in 1952 and the remaining goods traffic finished in 1966."
+  ],
+  "guide": "On the survey look for tracks diverging towards the west. The modern platforms concentrate on the north–south route across the border.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2012",
+      "path": "photos/lockerbie-4.7.webp",
+      "caption": "Lockerbie",
+      "author": "John Baker",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockerbie_railway_station_-_geograph.org.uk_-_2901554.jpg"
+    },
+    {
+      "year": "2021",
+      "path": "photos/lockerbie-4.32.webp",
+      "caption": "Lockerbie",
+      "author": "M J Richardson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockerbie_Station_-_geograph.org.uk_-_7001429.jpg"
+    }
+  ]
+}

@@ -1,12 +1,14 @@
 import unittest
-from build import region, ROOT
+from catalogue import Catalogue, ROOT
+
+DB = Catalogue(ROOT)
 from liverpool import network, project
 
 
 class AtlasTests(unittest.TestCase):
     def test_electric_day(self):
         from replay import journeys
-        runs = journeys()
+        runs = journeys(DB.timetables['mersey-1911'])
         self.assertEqual(len(runs), 230)
         self.assertLess(min(r['start'] for r in runs), 320)
         self.assertTrue(1440 < max(r['finish'] for r in runs) <= 1450)
@@ -16,14 +18,14 @@ class AtlasTests(unittest.TestCase):
                 self.assertTrue(r['start'] < r['hall'] < r['finish'])
 
     def test_profiles(self):
-        from station_changes import CHANGES
+        CHANGES = DB.events
         import tempfile
         from pathlib import Path
         import station_pages
-        folder = ROOT / "regions" / "liverpool"
-        _, sites, routes = region(folder)
+        c = DB.collections['liverpool']
+        sites = c.sites
         with tempfile.TemporaryDirectory() as tmp:
-            station_pages.build(folder, Path(tmp), sites, routes)
+            station_pages.build(c, Path(tmp))
             profiles = Path(tmp) / "stations"
             directory = (profiles / "index.html").read_text()
             self.assertTrue(CHANGES.keys() <= sites.keys())
@@ -51,7 +53,8 @@ class AtlasTests(unittest.TestCase):
             project((53.43, -2.91))
 
     def test_stations(self):
-        tracks = network(*region(ROOT / "regions" / "liverpool")[1:])
+        c = DB.collections['liverpool']
+        tracks = network(c.sites, c.routes)
         stops = [[p[2] for p in row if len(p) > 2] for row in tracks]
         self.assertEqual(len(set(sum(stops, []))), 52)
         self.assertEqual(len(set(sum(stops[1:5], []))), 37)
@@ -70,22 +73,32 @@ class ExpansionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'web').mkdir()
+            data = root / 'data'
+            (data / 'routes').mkdir(parents=True)
+            def feature(kind, key, coords, **props):
+                return dict(type='Feature', properties=dict(id=key, name='Central', **props),
+                            geometry=dict(type=kind, coordinates=coords))
+            a, b = [13.4, 52.5], [13.5, 52.51]
+            stations = [feature('Point', 'a', a, status='open'),
+                        feature('Point', 'b', b, status='unknown')]
+            (data/'places.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=stations)))
+            route = feature('LineString', 'local', [a,b], stops=['a','b'], period='current')
+            (data/'routes/local.geojson').write_text(json.dumps(route))
             for slug in ('example-one', 'example-two'):
                 folder = root / 'regions' / slug
                 folder.mkdir(parents=True)
-                (folder / 'region.json').write_text(json.dumps({'name': slug}))
-                def feature(kind, key, coords, **props):
-                    return dict(type='Feature', properties=dict(id=key, name='Central', **props),
-                                geometry=dict(type=kind, coordinates=coords))
-                a, b = [13.4, 52.5], [13.5, 52.51]
-                stations = [feature('Point', 'a', a, status='open'),
-                            feature('Point', 'b', b, status='unknown')]
-                routes = [feature('LineString', 'local', [a,b], stops=['a','b'], period='current')]
-                for name, rows in [('stations', stations), ('routes', routes)]:
-                    (folder / (name+'.geojson')).write_text(json.dumps(dict(type='FeatureCollection', features=rows)))
+                (folder/'region.json').write_text(json.dumps({'name': slug}))
+                config = dict(schema=1, routes=['local'], places=[dict(id='a'), dict(id='b')])
+                (folder/'collection.json').write_text(json.dumps(config))
             self.assertEqual(len(build(root)), 2)
             self.assertTrue((root / '_site/regions/example-two/routes.geojson').exists())
-            (folder / 'stations.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=stations[:1])))
+            stations[0]['properties']['name'] = 'Revised'
+            (data/'places.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=stations)))
+            build(root)
+            for path in (root/'_site/regions').glob('*/stations.geojson'):
+                self.assertIn('Revised', path.read_text())
+            config['places'].pop()
+            (folder/'collection.json').write_text(json.dumps(config))
             with self.assertRaisesRegex(ValueError, 'station references'):
                 build(root)
 
@@ -96,7 +109,8 @@ class CorridorTests(unittest.TestCase):
         import base64
         import json
         folder = ROOT / 'regions' / 'anglo-scottish'
-        meta, sites, tracks = region(folder)
+        c = DB.collections['anglo-scottish']
+        meta, sites, tracks = c.meta, c.sites, c.routes
         self.assertEqual(meta['type'], 'corridor')
         self.assertEqual(len(meta['sections']), 7)
         self.assertEqual(len([s for s in sites.values() if s['properties']['time']]), 12)
@@ -131,8 +145,7 @@ class CorridorTests(unittest.TestCase):
         from pathlib import Path
         with tempfile.TemporaryDirectory() as temp:
             out = Path(temp)
-            datasets = [region(ROOT/'regions'/k) for k in ('liverpool','anglo-scottish')]
-            directory.build(out, datasets, ROOT)
+            directory.build(out, DB)
             rows = json.loads((out/'directory.json').read_text())['records']
             self.assertEqual(sum(r['region']=='liverpool' for r in rows), 52)
             corridor = {r['name']:r for r in rows if r['region']=='anglo-scottish'}
@@ -154,3 +167,60 @@ class CorridorTests(unittest.TestCase):
                 self.assertTrue(row['routes'])
                 if row['state']=='open':
                     self.assertRegex(row['crs'], r'^[A-Z]{3}$')
+
+
+class MigrationTests(unittest.TestCase):
+    def test_database_and_published_assets(self):
+        from build import publish_collection
+        from contextlib import closing
+        from pathlib import Path
+        import database
+        import json
+        import sqlite3
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            database.export(DB, root / 'atlas.sqlite')
+            with closing(sqlite3.connect(root / 'atlas.sqlite')) as conn:
+                self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
+                for table, count in [('places', 105), ('profiles', 99), ('routes', 8),
+                                     ('events', 45), ('photos', 184)]:
+                    self.assertEqual(conn.execute(f'SELECT count(*) FROM {table}').fetchone()[0], count)
+            for name, c in DB.collections.items():
+                dest = root / name
+                publish_collection(c, dest)
+                for layer in ('stations', 'routes'):
+                    self.assertEqual(json.loads((dest / f'{layer}.geojson').read_text()), c.layer(layer))
+                for key, p in c.profiles.items():
+                    if p['collection'] != name:
+                        continue
+                    page = (dest / 'stations' / f'{key}.html').read_text()
+                    for photo in p['photos']:
+                        self.assertTrue((dest / photo['path']).is_file())
+                        self.assertIn(photo['path'], page)
+                    if c.renderer == 'corridor':
+                        self.assertIn('Historic map coverage', page)
+                        self.assertTrue((dest / 'modern' / f'{key}.svg').is_file())
+            runs = json.loads((root / 'liverpool/electric.json').read_text())['runs']
+            self.assertEqual(len(runs), 230)
+
+    def test_reuse_profile_from_another_map(self):
+        from pathlib import Path
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / 'example'
+            folder.mkdir()
+            (folder/'region.json').write_text('{"name":"Example"}')
+            stops = DB.routes['exchange']['properties']['stops']
+            config = dict(schema=1, routes=['exchange'], places=[dict(id=k) for k in stops])
+            path = folder / 'collection.json'
+            path.write_text(json.dumps(config))
+            c = DB.resolve(folder)
+            self.assertIs(c.profiles['sandhills'], DB.profiles['sandhills'])
+            self.assertEqual(c.sites['sandhills']['properties']['profileCollection'], 'liverpool')
+            self.assertNotIn('profileCollection', DB.places['sandhills']['properties'])
+            config['places'][0]['name'] = 'Accidental override'
+            path.write_text(json.dumps(config))
+            with self.assertRaisesRegex(ValueError, 'override'):
+                DB.resolve(folder)

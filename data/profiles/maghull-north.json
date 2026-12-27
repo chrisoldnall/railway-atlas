@@ -1,0 +1,30 @@
+{
+  "year": "2018",
+  "summary": "An infill station built between Maghull and Town Green, it opened on 18 June. A passenger travelling this way a week earlier would have passed the new platforms on the same stretch of track.",
+  "heading": "Putting a footbridge over a working railway",
+  "history": [
+    "Network Rail began work for Merseytravel in September 2017. The railway through the site was already carrying the Ormskirk service. A twelve-day engineering programme over the festive period preceded installation of the bridge and lifts. The sequence allowed the two new platforms to be connected across an existing pair of tracks. [magbuild]",
+    "An early construction notice anticipated a May opening. The later passenger announcement set Monday 18 June 2018. These records capture the difference between a construction target and the day a traveller could actually buy a ticket and use the new station. [magbuild mag]"
+  ],
+  "label": "Photographed · 22 June 2018",
+  "guide": "Only four days after opening, Rodhullandemu photographed 507013 arriving. A train from the earlier electric fleet was among the first users of the new platforms. The second picture shows a Class 508 four years later. [photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2018,
+      "path": "photos/maghull-north-2018.webp",
+      "caption": "Class 507 unit 507013 arriving four days after opening",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:507013_arriving_at_Maghull_North,_20180622.jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/maghull-north-2022.webp",
+      "caption": "A Class 508 at Maghull North",
+      "author": "Alex Noble",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:20221120_Merseyrail_508103_Maghull_North.jpg"
+    }
+  ]
+}

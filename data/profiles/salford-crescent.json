@@ -1,0 +1,28 @@
+{
+  "source": "Salford_Crescent_railway_station",
+  "heading": "A new connection across Salford",
+  "history": [
+    "British Rail opened Salford Crescent in May 1987 where the routes from Bolton and the west converge. A year later the Windsor Link connected the approaches from the north with the line towards Deansgate. Trains that would once have run into Victoria could now serve Oxford Road and Piccadilly.",
+    "The island platform became a place to change between trains heading for different sides of Manchester. The 1989 photograph catches the interchange when both the station and the new link were still recent additions."
+  ],
+  "guide": "Look for the older tracks crossing the survey. The missing piece is the southward connection that now lets a train from Bolton continue to the airport.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/salford-crescent-39.68.webp",
+      "caption": "Looking south two years after opening.",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salford_Crescent_station_1989_-_geograph.org.uk_-_821143.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/salford-crescent-39.0.webp",
+      "caption": "Salford Crescent on the approaches to Manchester.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salford_Crescent_railway_station,_Greater_Manchester_-_geograph.org.uk_-_8381955.jpg"
+    }
+  ]
+}

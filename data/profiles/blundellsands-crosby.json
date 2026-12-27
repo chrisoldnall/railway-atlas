@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "The station opened as Crosby on the original Waterloo to Southport line. In 1852 it moved about 230 metres north. A second move in 1865 took the platforms across Blundellsands Road.",
+  "heading": "The crossing that moved the platforms",
+  "history": [
+    "In July 1848 the Liverpool, Crosby and Southport Railway opened a station named Crosby. The second site, in use from 1852, put passengers just south of Blundellsands Road. Road and railway initially crossed at the same level. In 1865 passengers began using the north side of the road. Two versions of the new station name appeared that year. [station]",
+    "Crosby became an important destination for commuters as the railway reached Liverpool. The Lancashire and Yorkshire Railway’s electrification extended the intensive suburban service northwards to Hall Road. This left Crosby inside the overlap between the suburban service and the longer Southport route. [dk coast]"
+  ],
+  "label": "Steam service · before 1904",
+  "guide": "The contractor’s retrospective account puts the number of Liverpool to Crosby trains at about 36 in each direction per day. It describes a similar number on the longer journey to Southport. These were distinct destinations in the company’s traffic figures. [steam]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1962,
+      "path": "photos/blundellsands-crosby-1962.webp",
+      "caption": "Blundellsands & Crosby in the British Rail era",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Blundellsands_%26_Crosby_Station_1836988_ce6d8c53.jpg"
+    },
+    {
+      "year": 2016,
+      "path": "photos/blundellsands-crosby-2016.webp",
+      "caption": "The station at Blundellsands & Crosby",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Blundellsands_and_Crosby_Railway_Station_-_geograph.org.uk_-_4951363.jpg"
+    }
+  ]
+}

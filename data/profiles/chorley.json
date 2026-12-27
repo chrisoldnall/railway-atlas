@@ -1,0 +1,28 @@
+{
+  "source": "Chorley_railway_station",
+  "heading": "A temporary end of the line",
+  "history": [
+    "The Bolton and Preston Railway reached Chorley in December 1841. For a time a passenger from Bolton could travel this far and no further by that route. Completion of the connection at Euxton in 1843 allowed trains to continue over North Union metals into Preston.",
+    "Chorley also became a crossing point on the route between Blackburn and Wigan. That passenger service ended in January 1960. Rebuilding in the 1980s left the station focused on the through railway from Bolton."
+  ],
+  "guide": "Look across the road from the station for the site of the bus interchange, opened in 2004. The walk between trains and buses replaced an earlier opportunity to change between railway routes.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2008",
+      "path": "photos/chorley-12.11.webp",
+      "caption": "Chorley",
+      "author": "David Long",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chorley_Interchange_-_the_Railway_Station_-_geograph.org.uk_-_1088886.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "photos/chorley-12.19.webp",
+      "caption": "Chorley",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chorley_railway_station_Lancashire_(geograph_5975300).jpg"
+    }
+  ]
+}

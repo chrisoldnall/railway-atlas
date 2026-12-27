@@ -1,0 +1,30 @@
+{
+  "year": "1864",
+  "summary": "The first passengers here travelled into Brunswick, ten years before Central High Level opened. The station lost passenger trains in 1972 and regained them in 1978 when the new underground railway reached Garston.",
+  "heading": "From a dockside terminus to the Garden Festival",
+  "history": [
+    "The Garston and Liverpool Railway opened its route on 1 June 1864. From the platforms in the cutting, Brunswick was just one short leg away. The Cheshire Lines Committee’s extension into Central changed the northern end of the trip in 1874, leaving the local station on a much longer suburban route. [clc station]",
+    "When British Rail reopened the line to Garston, it brought electric trains to the platforms below the street. Getting people down to them was a separate problem. The 1984 International Garden Festival brought ramps to the station. Later work provided lifts, with walkways from the high-level building to the new access points. [station]"
+  ],
+  "label": "Photographed · February 1967",
+  "guide": "Alan Murray-Rust caught steam locomotive 46520 passing the platform on 18 February. Look above the rails for the underside of the old canopy. A second photograph in this collection places the same engine at Central. [photo highphoto]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1967,
+      "path": "photos/st-michaels-1967.webp",
+      "caption": "Steam locomotive 46520 passes beneath the canopy at St Michaels",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:46520_passing_St_Michael%27s_Station_%E2%80%93_1967_-_geograph.org.uk_-_6746616.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/st-michaels-2024.webp",
+      "caption": "A Class 777 beside the platforms and overbridge",
+      "author": "Foulger Rail Photos",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777032_at_St_Michaels_210324_(53602664845).jpg"
+    }
+  ]
+}

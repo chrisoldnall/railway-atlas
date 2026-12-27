@@ -1,0 +1,28 @@
+{
+  "source": "Bolton_railway_station",
+  "heading": "Trinity Street and the road north",
+  "history": [
+    "The Manchester and Bolton Railway reached Trinity Street from Salford in 1838. Bolton already had a railway to the west from Great Moor Street. The street names mattered to passengers because the two stations handled different journeys across the town.",
+    "The Bolton and Preston Railway built north in stages, completing its connection towards Preston in 1843. Great Moor Street lost its regular passenger service in 1954. Trinity Street developed into the present interchange, with buses alongside the railway."
+  ],
+  "guide": "In 1965 a steam locomotive could still be seen at the platforms. Electric running through Bolton on the Preston route began in 2019 after work on the tunnels, bridges and clearances south of here.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1965",
+      "path": "media/local.webp",
+      "caption": "No. 75047 at Bolton Trinity Street on 3 May.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bolton_Trinity_Street_railway_station_2118121_46569013.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "photos/bolton-13.0.webp",
+      "caption": "Bolton",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bolton_(Trinity_Street)_railway_station,_Greater_Manchester_(geograph_5975456).jpg"
+    }
+  ]
+}

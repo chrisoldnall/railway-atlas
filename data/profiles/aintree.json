@@ -1,0 +1,30 @@
+{
+  "year": "1849",
+  "summary": "This was the earlier of the two Aintree stations shown here. It stood on the line to Ormskirk more than thirty years before the Cheshire Lines opened its own racecourse station. The latter became Aintree Central.",
+  "heading": "The station by the Sefton Arms",
+  "history": [
+    "The East Lancashire Railway opened the station on the Ormskirk route in April 1849. The Lancashire and Yorkshire took over a decade later. The Sefton Arms name used in older railway records is especially useful because there was soon another station serving the same racecourse across Park Lane. [station race]",
+    "Electric working from Exchange reached Aintree in 1906. The electrical plant had to supply a new inland route branching away from the coast. By 1911 the company’s engineering account described a substation at Aintree and trains continuing to Town Green. For the Grand National the company recorded putting ten coaches between two motor cars to cope with the crowds. The neighbouring Cheshire Lines platforms remained a separate operation. [station dk battery national]"
+  ],
+  "label": "Photographed · 1959",
+  "guide": "Ben Brooksbank identified the electric train approaching Aintree Sefton Arms as an Exchange to Ormskirk working. That detail fixes both the railway and the station in a period when passengers could still use Aintree Central too. [photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1959,
+      "path": "photos/aintree-1959.webp",
+      "caption": "Aintree, also known as Sefton Arms",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aintree_Sefton_Arms_station_geograph-2387124-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": 2026,
+      "path": "photos/aintree-2026.webp",
+      "caption": "Looking down on today’s Aintree platforms",
+      "author": "Kevin Waterhouse",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Merseyrail_Aintree_Station_-_geograph.org.uk_-_8429083.jpg"
+    }
+  ]
+}

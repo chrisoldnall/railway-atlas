@@ -1,0 +1,28 @@
+{
+  "source": "Euxton_Balshaw_Lane_railway_station",
+  "heading": "Two stations a quarter of a mile apart",
+  "history": [
+    "The London and North Western Railway opened Balshaw Lane and Euxton on 2 September 1905. Local trains called on the Wigan side of the junction where the route through Chorley leaves the main line. British Rail closed the stop on 6 October 1969.",
+    "When trains began calling again on 15 December 1997, the words on the sign had changed places. Euxton Balshaw Lane also occupied a new site roughly a quarter of a mile to the south."
+  ],
+  "guide": "The bridge carrying the A581 is the viewpoint in the old photograph. Follow the tracks south from there to the modern station marker to see the distance between the sites.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1964",
+      "path": "photos/euxton-balshaw-lane-28.2.webp",
+      "caption": "The original Balshaw Lane & Euxton, looking south from the A581.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Balshaw_Lane_%26_Euxton_Station_1749966_050c14df.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "photos/euxton-balshaw-lane-28.0.webp",
+      "caption": "The replacement station, further south.",
+      "author": "Kevin Waterhouse",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Euxton_Balshaw_Lane_Railway_Station_-_geograph.org.uk_-_8235425.jpg"
+    }
+  ]
+}

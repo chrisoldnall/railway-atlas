@@ -1,0 +1,28 @@
+{
+  "source": "Ardwick_railway_station",
+  "heading": "A platform beside the wrong tracks for the airport",
+  "history": [
+    "The Sheffield, Ashton-under-Lyne and Manchester Railway opened Ardwick in November 1842. The little station stood on the eastern approach to Manchester, close to the point where lines from Sheffield and Stockport came together.",
+    "The spread of sidings and depots around Ardwick made it an important railway workplace. Local passenger traffic dwindled and a proposal to close the station was shelved in 2006. A limited service survived."
+  ],
+  "guide": "Follow the tracks away from Piccadilly. The platforms serve the line towards Guide Bridge. Airport trains pass alongside on the southern route, so a place on the map here does not imply a possible interchange.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1992",
+      "path": "photos/ardwick-41.27.webp",
+      "caption": "Looking east towards Guide Bridge.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ardwick_station_geograph-3240113-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2021",
+      "path": "photos/ardwick-41.24.webp",
+      "caption": "Ardwick on the eastern side of the junction.",
+      "author": "N Chadwick",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ardwick_Station_-_geograph.org.uk_-_7400991.jpg"
+    }
+  ]
+}

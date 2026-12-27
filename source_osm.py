@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.request import urlopen, Request
 
-from build import ROOT, read, valid_id
+from catalogue import ROOT, read, valid_id
 
 
 def tracks(path, refs):

@@ -1,0 +1,30 @@
+{
+  "year": "1850",
+  "summary": "Passengers first knew this stop as Marsh Lane. In 1886 a replacement station opened as Marsh Lane & Strand Road. Old timetables therefore give two clues to the local streets before the modern shopping centre supplied the name.",
+  "heading": "Why the railway moved above Marsh Lane",
+  "history": [
+    "The Liverpool, Crosby and Southport Railway opened Marsh Lane on 1 October 1850. By the 1880s the growing traffic needed more room. A replacement station opened on 11 April 1886 on the south side of the road. The higher alignment carried four tracks past the new platforms. [station]",
+    "The Lancashire and Yorkshire Railway called the replacement Marsh Lane & Strand Road. On 6 March 1967 British Rail changed the name again in anticipation of the New Strand shopping centre. A name that sounds like a new station therefore belongs to a railway site with a much longer history. [station]"
+  ],
+  "label": "The suburban service · 1911",
+  "guide": "A passenger reading the electric timetable had to look under Marsh Lane. The local service turning back at Hall Road ran over this stretch alongside the longer Southport stopping service. The railway counted 60 trains each way on the shorter service in its comparison with steam. [dk station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2015,
+      "path": "photos/bootle-new-strand-2015.webp",
+      "caption": "Bootle New Strand seen from outside",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bootle_New_Strand_Railway_Station_-_geograph.org.uk_-_4709978.jpg"
+    },
+    {
+      "year": 2020,
+      "path": "photos/bootle-new-strand-2020.webp",
+      "caption": "The entrance and Merseyrail signs",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bootle_New_Strand_station.jpg"
+    }
+  ]
+}

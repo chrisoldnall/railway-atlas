@@ -1,0 +1,257 @@
+{
+  "blundellsands-crosby": [
+    {
+      "date": "24 July 1848",
+      "name": "Crosby",
+      "note": "North of Warren House Lane, now Mersey Road.",
+      "latlon": [
+        53.4855,
+        -3.03803
+      ]
+    },
+    {
+      "date": "1 June 1852",
+      "name": "Crosby",
+      "note": "About 250 yards north, just south of Blundellsands Road.",
+      "latlon": [
+        53.48722,
+        -3.03991
+      ]
+    },
+    {
+      "date": "1865",
+      "name": "Blundellsands for Crosby",
+      "note": "Across the road to the present site."
+    },
+    {
+      "date": "November 1865",
+      "name": "Blundellsands & Crosby",
+      "note": "The name changed again on the same site."
+    }
+  ],
+  "birkdale": [
+    {
+      "date": "July 1848",
+      "name": "Gilbert’s Crossing",
+      "note": "The first stopping place is too uncertain to plot.",
+      "latlon": null
+    },
+    {
+      "date": "By December 1848",
+      "name": "Old Gilbert’s",
+      "note": "The crossing opposite today’s Dunkirk Road.",
+      "latlon": [
+        53.6255,
+        -3.02192
+      ]
+    },
+    {
+      "date": "1851–52",
+      "name": "Birkdale",
+      "note": "The station moved nearer to Southport."
+    },
+    {
+      "date": "1854",
+      "name": "Birkdale Park",
+      "note": "The name advertised the growing district."
+    },
+    {
+      "date": "1865",
+      "name": "Birkdale",
+      "note": "The shorter name returned."
+    }
+  ],
+  "sandhills": [
+    {
+      "date": "1854",
+      "name": "Sandhills",
+      "note": "North of Sandhills Lane. Liverpool North Docks was another early name.",
+      "latlon": [
+        53.43093,
+        -2.9916
+      ]
+    },
+    {
+      "date": "By July 1881",
+      "name": "Sandhills",
+      "note": "The platforms were now south of the lane."
+    }
+  ],
+  "southport": [
+    {
+      "date": "1848",
+      "name": "Southport Eastbank Street",
+      "note": "The temporary terminus between Portland and Eastbank streets.",
+      "latlon": [
+        53.6418,
+        -3.0031
+      ]
+    },
+    {
+      "date": "5 August 1851",
+      "name": "Southport Chapel Street",
+      "note": "The line extended further into town."
+    },
+    {
+      "date": "1969",
+      "name": "Southport",
+      "note": "The street name disappeared from the timetable."
+    }
+  ],
+  "bootle-new-strand": [
+    {
+      "date": "1850",
+      "name": "Marsh Lane",
+      "note": "The first station lay north of the road. Its exact position is omitted.",
+      "latlon": null
+    },
+    {
+      "date": "1886",
+      "name": "Marsh Lane & Strand Road",
+      "note": "Replacement platforms south of the road."
+    },
+    {
+      "date": "6 March 1967",
+      "name": "Bootle New Strand",
+      "note": "Named for the shopping centre."
+    }
+  ],
+  "bootle-oriel-road": [
+    {
+      "date": "1876",
+      "name": "Bootle"
+    },
+    {
+      "date": "2 June 1924",
+      "name": "Bootle Oriel Road"
+    }
+  ],
+  "seaforth-litherland": [
+    {
+      "date": "1850",
+      "name": "Seaforth"
+    },
+    {
+      "date": "1886",
+      "name": "Seaforth",
+      "note": "Rebuilt on an embankment."
+    },
+    {
+      "date": "July 1905",
+      "name": "Seaforth & Litherland"
+    }
+  ],
+  "hightown": [
+    {
+      "date": "1848",
+      "name": "Hightown"
+    },
+    {
+      "date": "1850s",
+      "name": "Hightown & Ince"
+    },
+    {
+      "date": "By 1861",
+      "name": "Hightown"
+    }
+  ],
+  "formby": [
+    {
+      "date": "1848",
+      "name": "Formby & Altcar"
+    },
+    {
+      "date": "1866",
+      "name": "Formby"
+    },
+    {
+      "date": "1913",
+      "name": "Formby",
+      "note": "Station rebuilt."
+    }
+  ],
+  "kirkdale": [
+    {
+      "date": "1848",
+      "name": "Bootle Lane"
+    },
+    {
+      "date": "1876",
+      "name": "Kirkdale"
+    }
+  ],
+  "rice-lane": [
+    {
+      "date": "1848",
+      "name": "Preston Road"
+    },
+    {
+      "date": "May 1984",
+      "name": "Rice Lane"
+    }
+  ],
+  "aigburth": [
+    {
+      "date": "1864",
+      "name": "Mersey Road"
+    },
+    {
+      "date": "1880",
+      "name": "Mersey Road & Aigburth"
+    },
+    {
+      "date": "Today",
+      "name": "Aigburth"
+    }
+  ],
+  "knotty-ash": [
+    {
+      "date": "1879",
+      "name": "Old Swan & Knotty Ash"
+    },
+    {
+      "date": "1888",
+      "name": "Knotty Ash & Stanley"
+    }
+  ],
+  "aintree-central": [
+    {
+      "date": "1880",
+      "name": "Aintree Racecourse"
+    },
+    {
+      "date": "1950",
+      "name": "Aintree Central"
+    }
+  ],
+  "sefton-maghull": [
+    {
+      "date": "1884",
+      "name": "Sefton"
+    },
+    {
+      "date": "1886",
+      "name": "Sefton & Maghull"
+    }
+  ],
+  "mossbridge": [
+    {
+      "date": "1886",
+      "name": "Barton & Halsall"
+    },
+    {
+      "date": "1894",
+      "name": "Mossbridge"
+    }
+  ],
+  "ainsdale-beach": [
+    {
+      "date": "1901",
+      "name": "Seaside"
+    },
+    {
+      "date": "1912",
+      "name": "Ainsdale Beach"
+    }
+  ]
+}

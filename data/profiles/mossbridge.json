@@ -1,0 +1,22 @@
+{
+  "year": "1886",
+  "summary": "The original name was Barton & Halsall. Renamed in 1894, Mossbridge lost passenger trains in 1917 and never shared in Lydiate’s reopening. Goods traffic lasted until 1928.",
+  "heading": "The stop that missed the reopening",
+  "history": [
+    "The Southport and Cheshire Lines Extension Railway had been open for nineteen months when it added Barton & Halsall on 5 April 1886. The first name pointed to settlements on either side of the rural line. From 1894 a traveller had to look for the much more local name Mossbridge. [station north]",
+    "The January 1917 withdrawal looked much like the one at neighbouring Lydiate. The difference became apparent in April 1919, when passengers returned to Lydiate while trains passed Mossbridge without offering a local service. Goods business survived into December 1928. [station extension]"
+  ],
+  "label": "A timetable gap · 1942",
+  "guide": "A late wartime timetable listed five weekday Cheshire Lines arrivals at Southport, including two from Manchester. The inland trains traversed this stretch long after the local stop had disappeared. An arrival at Lord Street cannot be counted as a call at Mossbridge. [lord station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2016,
+      "path": "photos/mossbridge-2016.webp",
+      "caption": "The Cheshire Lines Path near Mossbridge, with a bridge in the distance",
+      "author": "Ian Greig",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_traffic_restriction_on_the_Cheshire_Lines_Path_%28geograph_5027752%29.jpg"
+    }
+  ]
+}

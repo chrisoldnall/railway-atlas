@@ -1,0 +1,28 @@
+{
+  "source": "Oxenholme_Lake_District_railway_station",
+  "heading": "Why Kendal needed a junction",
+  "history": [
+    "The Lancaster and Carlisle Railway took a course east of Kendal on its way to the climb over Shap. When the Windermere branch opened through Kendal in 1847, passengers for the town changed at a station called Kendal Junction that July.",
+    "The name Oxenholme came into use around 1860. British Rail added Lake District in 1988, making the purpose of the interchange clear to visitors reading a long-distance timetable."
+  ],
+  "guide": "Look for the branch peeling away towards Kendal at the north end. A passenger arriving from Edinburgh reverses geographical direction for part of the trip into the lakes.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1979",
+      "path": "photos/oxenholme-lake-district-8.66.webp",
+      "caption": "Oxenholme Lake District",
+      "author": "Trevor Littlewood",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Railway_station_at_Oxenholme,_1979_-_geograph.org.uk_-_6716424.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/oxenholme-lake-district-8.29.webp",
+      "caption": "Oxenholme Lake District",
+      "author": "Roy Hughes",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oxenholme_Lake_District_station_-_geograph.org.uk_-_7846475.jpg"
+    }
+  ]
+}

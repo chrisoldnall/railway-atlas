@@ -1,0 +1,30 @@
+{
+  "year": "1879",
+  "summary": "The station handled passengers for three years before goods facilities opened in 1882. Passenger services ended in 1960, while goods traffic continued until 1964.",
+  "heading": "Reading the station from two heights",
+  "history": [
+    "The Cheshire Lines Committee included West Derby among the first five stations on its North Liverpool Extension. The building beside Mill Lane met passengers at road level. From the former trackbed the surviving platform faces show how much lower the railway ran. Comparing the two photographs restores a dimension that a flat map loses. [north photo station]",
+    "Passengers lost the Aintree Central service on 7 November 1960. The station chronology gives 1 June 1964 for final closure. Trains carrying freight along the route outlasted the station itself. The walking and cycling route now gives a view along the space once occupied by the running lines. [station north]"
+  ],
+  "label": "A service near its end · 1959",
+  "guide": "A photograph by Jim Peden records a train from Central heading for Aintree Central the summer before closure. Its all-stations itinerary would have taken it past the platforms where the path runs today. [peden]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2005,
+      "path": "photos/west-derby-2005.webp",
+      "caption": "The former station building at West Derby",
+      "author": "Sue Adair",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Derby_railway_station_in_2005.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/west-derby-2024.webp",
+      "caption": "Looking along the surviving platforms from the walkway",
+      "author": "Bungle",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Derby_railway_station_from_walkway_July_2024.jpg"
+    }
+  ]
+}

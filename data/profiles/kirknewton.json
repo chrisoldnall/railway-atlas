@@ -1,0 +1,28 @@
+{
+  "source": "Kirknewton_railway_station",
+  "heading": "Why the sign said Midcalder",
+  "history": [
+    "The Caledonian Railway opened Kirknewton in February 1848 and changed the name to Midcalder and Kirknewton that April. By about 1855 the shorter Midcalder had taken over. The station carried the name of a settlement several miles from the platforms.",
+    "British Rail restored Kirknewton in 1982. The level crossing in the 1978 photograph is especially helpful here. It fixes the location of Midcalder on the same stretch of railway as the modern station."
+  ],
+  "guide": "Follow the line west towards Midcalder Junction. The Shotts route branches away there while trains for Carlisle continue towards Carstairs.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1978",
+      "path": "photos/kirknewton-25.16.webp",
+      "caption": "The level crossing when the station was called Midcalder.",
+      "author": "Andrew Richardson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Midcalder_Station_and_level_crossing_-_1978_-_geograph.org.uk_-_3052423.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/kirknewton-25.0.webp",
+      "caption": "The station under its restored name of Kirknewton.",
+      "author": "Jim Smillie",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirknewton_Station_-_geograph.org.uk_-_7886853.jpg"
+    }
+  ]
+}

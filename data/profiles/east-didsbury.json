@@ -1,0 +1,28 @@
+{
+  "source": "East_Didsbury_railway_station",
+  "heading": "Two routes into Didsbury",
+  "history": [
+    "The London and North Western Railway opened East Didsbury and Parrs Wood in 1909. Didsbury village already had a Midland Railway station on a different line into Manchester Central. The longer name helped passengers distinguish the two journeys.",
+    "The Styal line gained electric trains in 1959 and the station became East Didsbury in 1974. Part of the old Midland corridor returned to passenger use in 2013 as a Metrolink route ending nearby."
+  ],
+  "guide": "The 2024 photograph records the 14.44 from Manchester Airport to Saltburn. The train starts on a suburban railway before crossing the Pennines towards the North Sea.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/east-didsbury-44.35.webp",
+      "caption": "East Didsbury on the Styal line.",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:East_Didsbury_station_-_geograph.org.uk_-_827076.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/east-didsbury-44.1.webp",
+      "caption": "The 14.44 Manchester Airport to Saltburn.",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:185107_%26_185139,_East_Didsbury,_January_11th_2024.jpg"
+    }
+  ]
+}

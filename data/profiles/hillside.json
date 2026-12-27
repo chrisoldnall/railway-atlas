@@ -1,0 +1,30 @@
+{
+  "year": "1926",
+  "summary": "Hillside was added between Ainsdale and Birkdale almost eight decades after trains began running along this coast. It illustrates how the railway could serve a growing suburb without extending its tracks.",
+  "heading": "The gap between Ainsdale and Birkdale",
+  "history": [
+    "The London, Midland and Scottish Railway inherited an electric railway when it took over the coastal route. It opened Hillside in May 1926, adding a stop beside Wellington Road. Unlike the Victorian stations nearby, Hillside had electric trains from its first day. [station coast]",
+    "Nationalisation put the station under British Railways in 1948. Three decades later the city end of the journey changed. Southport trains left the old approach to Exchange for the Link, giving passengers a direct ride to Moorfields and Central. The station at Hillside stayed in place. [station link]"
+  ],
+  "label": "A missing stop · 1911",
+  "guide": "The historic train graph predates Hillside by fifteen years. Follow the all-stations service past Ainsdale towards Birkdale and the gap is genuine. The later platform site was still plain running line. [dk station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/hillside-1987.webp",
+      "caption": "Hillside station in winter",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hillside_(1987).jpg"
+    },
+    {
+      "year": 2011,
+      "path": "photos/hillside-2011.webp",
+      "caption": "Wellington Road bridge opposite Hillside station",
+      "author": "John S Turner",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wellington_Road_bridge_opposite_Hillside_Station_-_geograph.org.uk_-_7398473.jpg"
+    }
+  ]
+}

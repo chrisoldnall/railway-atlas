@@ -1,0 +1,30 @@
+{
+  "year": "1906",
+  "summary": "The Lancashire and Yorkshire Railway added Orrell Park Halt to an established route. The word Halt later disappeared. The neighbouring stations at Walton and Aintree both date from 1849.",
+  "heading": "A halt between two Victorian stations",
+  "history": [
+    "The Lancashire and Yorkshire Railway opened Orrell Park Halt on 19 November 1906. The railway had run through the district for more than half a century. Inserting the platforms between Walton and Aintree meant local residents could use an established railway without first travelling to one of those older stops. [station walton aintree]",
+    "The timing coincided with electric working to Aintree. The new stop therefore began life in the period of short, frequent suburban journeys. British Rail later dropped Halt from the name. The older wording survives in written records and helps distinguish the opening of the stop from the construction of the line. [station aintree]"
+  ],
+  "label": "In the service plan · 1911",
+  "guide": "The contractor’s diagrams already include the route through Orrell Park to Town Green. An early electric passenger could travel beyond Aintree, but completing the journey to Ormskirk under electric power had to wait until 1913. [dk orm]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2009,
+      "path": "photos/orrell-park-2009.webp",
+      "caption": "The road approach to Orrell Park",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Approach_to_Orrell_Park_station_-_geograph.org.uk_-_1161905.jpg"
+    },
+    {
+      "year": 2012,
+      "path": "photos/orrell-park-2012.webp",
+      "caption": "Orrell Park railway station",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Orrell_Park_railway_station,_Merseyside_(geograph_3266689).jpg"
+    }
+  ]
+}

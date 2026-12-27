@@ -1,0 +1,30 @@
+{
+  "year": "1850",
+  "summary": "Two companies shared the terminus on Tithebarn Street. The Exchange name came in 1859 and a larger station opened in 1888. The last change was underground, when the Link diverted trains away from the elevated approach.",
+  "heading": "A bigger terminus on Tithebarn Street",
+  "history": [
+    "The Lancashire and Yorkshire and East Lancashire railways shared the station that opened on 13 May 1850. The coastal railway joined the approach later that year. The companies had brought several routes together, but their passengers still had to finish the journey into Liverpool at the end of the elevated tracks. [exchange station]",
+    "The rebuilt terminus opened in 1888. Its scale is easier to understand from the traffic figures. Disused Stations records 115 arrivals and 115 departures that year in a typical day’s service. Electric trains later increased the suburban frequency. British Rail finally diverted the approach underground, leaving the frontage on Tithebarn Street. [exchange steam link]"
+  ],
+  "label": "Last departure · 29 April 1977",
+  "guide": "At 23:35 on Friday a farewell special left Exchange. The first recorded departure from its replacement, Moorfields, was the 06:07 for Southport on Tuesday 3 May. The short gap between those two entries marks a permanent change in Liverpool’s railway geography. [exchange]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1954,
+      "path": "archive/photo1.webp",
+      "caption": "An express for Blackpool under the roof at Exchange",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Exchange_Station_2057102_9e8419a0.jpg"
+    },
+    {
+      "year": 2025,
+      "path": "photos/liverpool-exchange-2025.webp",
+      "caption": "The surviving Exchange façade on Tithebarn Street",
+      "author": "Arthur C Harris",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Exchange_Station_-_geograph.org.uk_-_8163277.jpg"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "Manchester_Piccadilly_railway_station",
+  "heading": "London Road becomes Piccadilly",
+  "history": [
+    "Manchester’s new terminus opened as Store Street in 1842 and became London Road in 1847. The arrival of the South Junction line in 1849 brought a different kind of train to its side. These trains could continue across the city without reversing in the main shed.",
+    "The 1959 photograph catches reconstruction of that through route during the modernisation of the West Coast Main Line. British Rail renamed the station Manchester Piccadilly in 1960."
+  ],
+  "guide": "Look along the edge of the main terminus for platforms 13 and 14. Their position explains how an Edinburgh train can call here and carry straight on to Manchester Airport.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1959",
+      "path": "photos/manchester-piccadilly-61.3.webp",
+      "caption": "Rebuilding the South Junction side of London Road.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_London_Road_Station_geograph-3004472-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/manchester-piccadilly-16.4.webp",
+      "caption": "The station under its new name, Manchester Piccadilly.",
+      "author": "User:Hassocks5489",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Piccadilly_Railway_Station_(April_2024)_(1).jpg"
+    }
+  ]
+}

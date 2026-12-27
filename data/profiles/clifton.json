@@ -1,0 +1,28 @@
+{
+  "source": "Clifton_railway_station_(Greater_Manchester)",
+  "heading": "Where the Bury trains turned off",
+  "history": [
+    "The route towards Bury opened in 1846 and the East Lancashire Railway opened Clifton Junction in June 1847. The four platforms served trains on two alignments, with the Bury line leaving the older Bolton railway to cross the Irwell valley.",
+    "The loss of the Bury service left the Bolton pair in use. British Rail dropped Junction from the name on 6 May 1974. The sparse service in later years makes the scale of the former interchange particularly striking."
+  ],
+  "guide": "Trace the diverging line towards the viaduct across the valley. The old survey explains the space beside the platforms in the later photographs.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/clifton-37.2.webp",
+      "caption": "Clifton",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Clifton_Junction_station_1989_-_geograph.org.uk_-_821110.jpg"
+    },
+    {
+      "year": "2023",
+      "path": "photos/clifton-37.7.webp",
+      "caption": "Clifton",
+      "author": "Gorillawill98",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Clifton_railway_station,_Greater_Manchester,_November_2023.jpg"
+    }
+  ]
+}

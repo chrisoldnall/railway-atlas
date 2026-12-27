@@ -1,0 +1,28 @@
+{
+  "source": "Lostock_railway_station",
+  "heading": "A junction with platforms on one arm",
+  "history": [
+    "Lostock Junction opened around 1852 where the railway from Bolton divided towards Preston and Wigan. Platforms on the two arms allowed travellers to join services in either direction. British Rail closed the station on 7 November 1966.",
+    "The junction continued to carry trains. When Lostock Parkway opened on 16 May 1988 the replacement platforms served only the line towards Preston. The Parkway suffix subsequently disappeared."
+  ],
+  "guide": "Follow both arms away from Bolton on the survey. A train for Wigan via Westhoughton can still pass the junction without going through a platform at Lostock. The earlier stop called Lostock Lane stood further towards Horwich.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2008",
+      "path": "photos/lostock-33.17.webp",
+      "caption": "Lostock",
+      "author": "Ian Blinkhorn",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lostock_Station_-_geograph.org.uk_-_747720.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/lostock-33.20.webp",
+      "caption": "Lostock",
+      "author": "Gerald England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lostock_Station_-_geograph.org.uk_-_7757317.jpg"
+    }
+  ]
+}

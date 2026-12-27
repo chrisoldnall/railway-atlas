@@ -1,0 +1,30 @@
+{
+  "year": "1874",
+  "summary": "A train shed on Ranelagh Street brought the Cheshire Lines Committee into the city centre. Trains left southwards, even for Southport. By 1972 the only regular passenger journey left was the short run to Gateacre.",
+  "heading": "The sound that told a driver to brake",
+  "history": [
+    "The Cheshire Lines Committee opened Central on 2 March 1874. Its trains had previously stopped at Brunswick, inconvenient for the shops and offices of the city centre. Driving a railway through the sandstone brought them into Ranelagh Street. The last part of the journey was spent in darkness before the rails spread out beneath the roof. [clc tunnel]",
+    "From 1892 a second railway ended below the first. A traveller could walk between them, but the tracks approached the building at different heights. When the Gateacre service finished on Saturday 15 April 1972, it was the upper station that fell silent. Engineers could now tackle the difference in level inside the southern approach. [gate tunnel]"
+  ],
+  "label": "Driver’s recollection · 1971",
+  "guide": "Rod Dixon learnt to listen for a rumble where his line crossed the Wapping branch underground. In a tunnel so dark that he could scarcely see ahead, that sound told him when to start braking for the buffers. [dixon]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1967,
+      "path": "photos/liverpool-central-high-level-1967.webp",
+      "caption": "46520 in the cutting at Central High Level",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:46520_at_Liverpool_Central_Station_%E2%80%93_1967_%E2%80%93_3_-_geograph.org.uk_-_6746612.jpg"
+    },
+    {
+      "year": 2023,
+      "path": "photos/liverpool-central-high-level-2023.webp",
+      "caption": "The entrance to today’s underground Central on the former terminus site",
+      "author": "Richard Hoare",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Liverpool_Central_station_-_geograph.org.uk_-_7659511.jpg"
+    }
+  ]
+}

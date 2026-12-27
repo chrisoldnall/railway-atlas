@@ -1,0 +1,28 @@
+{
+  "source": "Mauldeth_Road_railway_station",
+  "heading": "Coal for Withington",
+  "history": [
+    "The London and North Western Railway opened Mauldeth Road for Withington in 1909 on its new line to Wilmslow via Styal. Coal sidings beside the passenger station brought domestic fuel into the growing suburbs and survived into the 1960s.",
+    "Electric working came in 1959. British Rail dropped the words for Withington in 1974. Refurbishment in 2007 and platform extensions in 2023 adapted the station to the demands of longer passenger trains."
+  ],
+  "guide": "Look at the length of the access ramp in the earlier view. The railway crosses the road well above the level of the surrounding streets.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/mauldeth-road-42.36.webp",
+      "caption": "Mauldeth Road",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mauldeth_Road_station_entrance_-_geograph.org.uk_-_827053.jpg"
+    },
+    {
+      "year": "2013",
+      "path": "photos/mauldeth-road-42.25.webp",
+      "caption": "Mauldeth Road",
+      "author": "Rept0n1x",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mauldeth_Road_railway_station_(9).JPG"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "year": "1880",
+  "summary": "The Cheshire Lines station opened as Aintree Racecourse. The name Central arrived only in 1950, ten years before regular passenger services ceased. Compare the two Aintree sites on the map to see the competing approaches.",
+  "heading": "Race trains outlasted the timetable",
+  "history": [
+    "The Cheshire Lines Committee reached Park Lane in July 1880 to serve race meetings. Across the road was the rival station on the Ormskirk railway. From September 1884 the extension to Southport gave the committee’s own station a second job as a through stop on an inland route to the sea. [race north]",
+    "After the Lord Street service ended in January 1952, ordinary trains from Liverpool terminated here. They finished on 7 November 1960. Race traffic continued until March 1963. Later photographs showing trains on these tracks need to be read in that context. [race]"
+  ],
+  "label": "Railtour · 21 July 1968",
+  "guide": "The 8D photographic record identifies British Railways Black Five 45110 leaving Aintree Central on a Roch Valley Railway Society excursion. It was heading towards Halewood on one leg of a tour using several routes between Manchester and Southport. [north]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1967,
+      "path": "photos/aintree-central-1967.webp",
+      "caption": "Aintree Central after regular passenger services had ended",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aintree_Central_Station_%E2%80%93_1967_-_geograph.org.uk_-_6746618.jpg"
+    }
+  ]
+}

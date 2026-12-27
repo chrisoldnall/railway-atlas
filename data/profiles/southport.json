@@ -1,0 +1,30 @@
+{
+  "year": "1851",
+  "summary": "The Chapel Street terminus opened three years after the first railway reached Southport. From 1884 it competed with Lord Street. Chapel Street lost the street name in 1969 and is now simply Southport.",
+  "heading": "How Chapel Street handled a day at the seaside",
+  "history": [
+    "The first coastal trains reached Eastbank Street in 1848. The Liverpool, Crosby and Southport Railway moved its terminus to Chapel Street on 5 August 1851. As traffic grew, special platforms associated with London Street helped accommodate excursions. Despite the different street names, these were part of the same station. [station]",
+    "The Lancashire and Yorkshire Railway’s electrification allowed some trains to continue beyond the resort towards Crossens. British Rail later reduced the number of platforms. The gallery pairs a crowded royal visit in 1955 with a view beneath the roof more than seventy years later. [dk station photo]"
+  ],
+  "label": "A resort timetable · 1911",
+  "guide": "The engineering booklet reports 70 electric trains each way between Liverpool and Southport against about 36 in the steam comparison. Seventeen services in each direction continued to or from Crossens, giving some passengers a journey beyond the apparent terminus. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1955,
+      "path": "photos/southport-1955.webp",
+      "caption": "The royal visit to Southport",
+      "author": "George Craven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_visit_to_Southport_in_1955_(2)_-_geograph.org.uk_-_7286671.jpg"
+    },
+    {
+      "year": 2026,
+      "path": "photos/southport-2026.webp",
+      "caption": "Inside Southport’s train shed",
+      "author": "Jonathan Wilkins",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Train_shed_interior_-_geograph.org.uk_-_8323177.jpg"
+    }
+  ]
+}

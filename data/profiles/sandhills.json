@@ -1,0 +1,30 @@
+{
+  "year": "1854",
+  "summary": "A July 1854 timetable records a stop here. Follow the lines north and the coastal route separates from the trains heading towards Kirkdale. Southbound passengers once arrived at Exchange, while trains now descend towards Moorfields.",
+  "heading": "Where the dock lines met the coast",
+  "history": [
+    "An early name, Liverpool North Docks, described the station’s market. The railway running south from Waterloo joined the existing approach to Liverpool here. A passenger north of the city could now choose between the coast and the routes inland. By July 1881 the platforms had moved from the north side of Sandhills Lane to the south. [station coast]",
+    "Electrification gave Sandhills another job. The Lancashire and Yorkshire Railway installed equipment to convert the power delivered to the railway into the current the trains needed. The substation was one of the three largest described by the equipment supplier, with four rotary converters. [plant]"
+  ],
+  "label": "Fast trains · 1911",
+  "guide": "Dick, Kerr listed Sandhills among the few places where a fast Liverpool to Southport train might call. Ordinary stopping trains also served it. The distinction mattered to a traveller trying to reach a smaller station beyond the junction. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1967,
+      "path": "photos/sandhills-1967.webp",
+      "caption": "Looking along a train passing Sandhills",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Passing_Sandhills_Station_%E2%80%93_1967_-_geograph.org.uk_-_6724387.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/sandhills-2024.webp",
+      "caption": "Class 777 unit 777018 at Sandhills",
+      "author": "Foulger Rail Photos",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777018_at_Sandhills_190324_(53598386533).jpg"
+    }
+  ]
+}

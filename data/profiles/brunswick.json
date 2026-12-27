@@ -1,0 +1,30 @@
+{
+  "year": "1998",
+  "summary": "The name goes back to an earlier terminus on Sefton Street, opened in 1864 and closed in 1874 when trains began running into Central. Today’s platforms occupy a different site on the through line between two tunnels.",
+  "heading": "A terminus beside the docks",
+  "history": [
+    "On 1 June 1864 the Garston and Liverpool Railway began carrying passengers to Sefton Street. A dockside terminus made good sense for goods wagons but left passengers some distance from the commercial centre. The Cheshire Lines Committee took its passenger trains through to Ranelagh Street in March 1874. [clc station]",
+    "The dock connection continued to matter for goods long after passengers left. When a station called Brunswick finally opened again on 26 March 1998, it was on the route that had bypassed the old passenger terminus. The new platforms occupy a short open stretch between tunnels, with a footbridge linking the two sides. [station]"
+  ],
+  "label": "A train in the open · 22 June 2024",
+  "guide": "Quackdave77 recorded unit 507001 on working 2U41 from Southport to Hunts Cross. The photograph shows how briefly the railway emerges here. The modern platforms let passengers board a through train for Central where a Victorian traveller would have reached the end of the journey. [photo station]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2006,
+      "path": "photos/brunswick-2006.webp",
+      "caption": "The approach past the docks at Brunswick",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Brunswick_Station_-_geograph.org.uk_-_293776.jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/brunswick-2024.webp",
+      "caption": "A Class 507 at the platform",
+      "author": "Quackdave77",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:507001_at_Brunswick_2024-06-22.jpg"
+    }
+  ]
+}

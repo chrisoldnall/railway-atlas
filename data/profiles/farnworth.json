@@ -1,0 +1,28 @@
+{
+  "source": "Farnworth_railway_station",
+  "heading": "The tunnel that gave a station its name",
+  "history": [
+    "The first stop here opened as Tunnel on 29 May 1838. It closed in 1841 and returned as Halshaw Moor in September 1845. Farnworth gradually made its way onto the signs, becoming the short form in 1974.",
+    "Two separate bores eventually carried the tracks beneath the hill. In 2015 engineers enlarged the older tunnel to take both lines and the overhead wires. Bringing the tracks together required changes to the platforms and their approaches."
+  ],
+  "guide": "Follow the tracks towards the tunnel mouth. The difference between the 1989 and 2018 views records the effect of the engineering work above ground.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/farnworth-35.0.webp",
+      "caption": "Farnworth before the tunnel works.",
+      "author": "Peter Whatley",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Farnworth_railway_station_in_1989.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "photos/farnworth-35.1.webp",
+      "caption": "Farnworth after track realignment.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Farnworth_railway_station,_Greater_Manchester_(geograph_5975433).jpg"
+    }
+  ]
+}

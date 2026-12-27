@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "The coastal railway served Ainsdale from its first summer. A second company opened a separate stop called Seaside in 1901, later Ainsdale Beach. Only the older route survived the closure of the Lord Street line.",
+  "heading": "From a corn mill to a commuter station",
+  "history": [
+    "The Liverpool, Crosby and Southport Railway opened Ainsdale on 24 July 1848. Three years later a siding ran east towards Ainsdale Corn Mill. At 53 chains, a little over a kilometre, this short branch connected local industry directly to a railway better known for seaside traffic. [station]",
+    "Electrification in 1904 put Ainsdale on the Lancashire and Yorkshire Railway’s through electric route. The inland competitor still served a different station closer to the beach. When that service ended in 1952 the older railway remained. Compare the platform structures in the 1987 and 2020 views. [coast beach photo]"
+  ],
+  "label": "A timetable distinction · 1911",
+  "guide": "The fast service description names Formby and Freshfield but omits Ainsdale. A passenger wanting a dependable call here would look for the all-stations train between Liverpool and Southport. [dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/ainsdale-1987.webp",
+      "caption": "Ainsdale in the British Rail era",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ainsdale_(1987).jpg"
+    },
+    {
+      "year": 2020,
+      "path": "photos/ainsdale-2020.webp",
+      "caption": "Ainsdale station after rebuilding",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ainsdale_railway_station,_Lancashire_(geograph_6605634).jpg"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "year": "1864",
+  "summary": "Look for Mersey Road in an early timetable. The station acquired the longer name Mersey Road & Aigburth in 1880. Its six-year closure from 1972 ended when electric services began through Central Low Level.",
+  "heading": "The railway below Mersey Road",
+  "history": [
+    "The Garston and Liverpool Railway brought trains through the southern suburbs on 1 June 1864. Mersey Road gave passengers a precise place to find the entrance. From the platform the scale of the cutting becomes clear. The building sits above the railway, with the trains passing below the surrounding streets. [clc station]",
+    "The Cheshire Lines Committee took passengers through to Central High Level from 1874. By the early 1970s the service depended on a local train to Gateacre. British Rail’s reconstruction preserved this stretch of track but changed both ends of the journey. By 1983 a passenger could travel through the city underground or continue south to Hunts Cross. [gate south]"
+  ],
+  "label": "Photographed · 22 March 2024",
+  "guide": "Foulger Rail Photos recorded 777001 beside the building. The contrast with the older station sign in the gallery captures two generations of Merseyrail equipment on a Victorian alignment. [photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2012,
+      "path": "photos/aigburth-2012.webp",
+      "caption": "Aigburth station sign",
+      "author": "Rept0n1x",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aigburth_railway_station_-_2012-10-22_(1).JPG"
+    },
+    {
+      "year": 2024,
+      "path": "photos/aigburth-2024.webp",
+      "caption": "Electric unit 777001 beneath the station buildings",
+      "author": "Foulger Rail Photos",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777001_at_Aigburth_220324_(53604259901).jpg"
+    }
+  ]
+}

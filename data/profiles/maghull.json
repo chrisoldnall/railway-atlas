@@ -1,0 +1,30 @@
+{
+  "year": "1849",
+  "summary": "Maghull was on the original line towards Ormskirk. A competing railway later served Sefton & Maghull further west. In 2018 the original line gained a second stop for the town at Maghull North.",
+  "heading": "The crossing at the south end",
+  "history": [
+    "The line promoted by the Liverpool, Ormskirk and Preston Railway reached Maghull in April 1849. At the south end the road crossed the tracks on the level. The footbridge linking the platforms gave passengers a way across even when the gates were closed against road traffic. [station orm]",
+    "Electric working advanced northwards in stages. Maghull and Town Green were reached before the final section to Ormskirk. The town then had a choice between the electric route and a geographically separate steam railway at Sefton & Maghull. In 2018 a new neighbour arrived on Maghull’s own line. [orm heritage mag]"
+  ],
+  "label": "Photographed · 5 December 2022",
+  "guide": "Southsea_Matt recorded unit 508120 on 2O27, the 12:46 Liverpool Central to Ormskirk service. The time identifies its scheduled departure from Central, not the instant it passed Maghull. Compare its platform setting with the photographs at Maghull North, where the same generation of trains served a station built almost 170 years later. [photo mag]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2013,
+      "path": "photos/maghull-2013.webp",
+      "caption": "A train approaching Maghull",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Train_approaching_Maghull_station_-_geograph.org.uk_-_3586641.jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/maghull-2022.webp",
+      "caption": "Unit 508120 at Maghull",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:508120,_Maghull,_December_5th_2022.jpg"
+    }
+  ]
+}

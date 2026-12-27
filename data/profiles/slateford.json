@@ -1,0 +1,28 @@
+{
+  "source": "Slateford_railway_station",
+  "heading": "A different way into Edinburgh",
+  "history": [
+    "When the Caledonian Railway opened Slateford in January 1853, its Edinburgh trains headed for Lothian Road. The company developed a city terminus at Princes Street in 1870. A traveller from the south could arrive in Edinburgh without passing through Haymarket.",
+    "British Rail withdrew passenger services from Princes Street in September 1965. Today a train from Kirknewton swings north towards Haymarket and reaches Waverley from the west. Slateford is a local stop on that approach."
+  ],
+  "guide": "Trace the tracks east towards the former Caledonian terminus. The angle between the routes explains why the modern journey bends away from the direct line into town.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2010",
+      "path": "photos/slateford-21.15.webp",
+      "caption": "Slateford",
+      "author": "M J Richardson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_2,_Slateford_Station_-_geograph.org.uk_-_1746340.jpg"
+    },
+    {
+      "year": "2023",
+      "path": "photos/slateford-21.3.webp",
+      "caption": "Slateford",
+      "author": "Richard Webb",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance,_Slateford_Station_-_geograph.org.uk_-_7386711.jpg"
+    }
+  ]
+}

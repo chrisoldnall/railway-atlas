@@ -1,0 +1,28 @@
+{
+  "source": "Preston_railway_station",
+  "heading": "Two railways under one roof",
+  "history": [
+    "The North Union Railway reached Preston from Wigan in 1838. In 1850 the East Lancashire Railway acquired its own side of the station. Trains approaching over different crossings of the Ribble could draw up alongside one another in the town.",
+    "The rebuilt station opened in July 1880 with seven through platforms and four bays. Further enlargement followed in 1903 and 1913. Rationalisation removed the East Lancashire platforms in the 1970s, taking away the part of the station seen in the 1953 photograph."
+  ],
+  "guide": "Follow the tracks south across the river. Both routes towards Manchester use the same exit today before separating near Euxton.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1953",
+      "path": "photos/preston-10.136.webp",
+      "caption": "The East Lancashire section, since demolished.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Preston_Station,_East_Lancashire_section,_1953_-_geograph.org.uk_-_4318276.jpg"
+    },
+    {
+      "year": "2016",
+      "path": "photos/preston-10.66.webp",
+      "caption": "Preston after the removal of the East Lancashire platforms.",
+      "author": "Richard Sutcliffe",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Preston_railway_station_-_geograph.org.uk_-_5202515.jpg"
+    }
+  ]
+}

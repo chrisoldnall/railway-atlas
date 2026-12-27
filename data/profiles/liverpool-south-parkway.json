@@ -1,0 +1,30 @@
+{
+  "year": "2006",
+  "summary": "A walkway connects platforms on two rail corridors that meet at an angle. The interchange brought Northern Line services together with main-line trains and buses to Liverpool John Lennon Airport. Nearby Garston closed when this station opened.",
+  "heading": "Two railways and a walk between them",
+  "history": [
+    "Building a single station here meant working on two different alignments. Allerton closed in 2005 so its site could be rebuilt for main-line passengers. On the Northern Line the builders provided new platforms further east than Garston. From above, the angle between the railways explains the length and direction of the connecting walkway. [park station]",
+    "The June 2006 opening changed the geography of the local service. A passenger approaching from Hunts Cross could now change directly for a main-line train or a bus to the airport. The railway remained on its old course. Moving the stopping point brought those connections within one station. [park south]"
+  ],
+  "label": "Opening year · 2006",
+  "guide": "The first photograph dates from June, the month the interchange opened. Compare the curved roof over the entrance with the much narrower canopies over the tracks in the later platform view. They shelter different stages of the same journey. [photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2006,
+      "path": "photos/liverpool-south-parkway-2006.webp",
+      "caption": "Liverpool South Parkway in its opening year",
+      "author": "L1v3rp00l",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_South_Parkway.jpg"
+    },
+    {
+      "year": 2016,
+      "path": "photos/liverpool-south-parkway-2016.webp",
+      "caption": "A train at the main-line platforms",
+      "author": "N Chadwick",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Train,_Platform_1,_Liverpool_South_Parkway_Station_-_geograph.org.uk_-_4944184.jpg"
+    }
+  ]
+}

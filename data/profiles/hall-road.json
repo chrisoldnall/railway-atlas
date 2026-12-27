@@ -1,0 +1,30 @@
+{
+  "year": "1874",
+  "summary": "Hall Road opened more than 25 years after the first trains passed through this stretch of coastline. It became a turning point for shorter suburban services after electrification in 1904.",
+  "heading": "How a small station turned trains back",
+  "history": [
+    "The Lancashire and Yorkshire Railway added Hall Road to its coastal route in 1874. Its importance grew far beyond the immediate neighbourhood. Turning local trains back here allowed the company to offer extra capacity through the densely spaced stations towards Liverpool without sending every train all the way to Southport. [station dk]",
+    "Electric working brought an unusual installation. Hall Road lay roughly midway between the power equipment at Seaforth and Formby. The company put a large battery here to support the supply where successive suburban trains were stopping, turning round and drawing current to accelerate again. [battery]"
+  ],
+  "label": "Battery register · 1911",
+  "guide": "Dick, Kerr rated the Hall Road battery at 1,600 amperes for an hour and a peak of 4,000 amperes. It was a fixed installation beside the railway. Today’s batteries on the Headbolt Lane service travel on the train. [battery head]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2001,
+      "path": "photos/hall-road-2001.webp",
+      "caption": "Unit 507027 at Hall Road",
+      "author": "Steve Jones",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:507027_at_Hall_Road_on_11th_August_2001.jpg"
+    },
+    {
+      "year": 2021,
+      "path": "photos/hall-road-2021.webp",
+      "caption": "Looking north from Hall Road",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_north_from_Hall_Road_station_footbridge.jpg"
+    }
+  ]
+}

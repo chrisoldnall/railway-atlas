@@ -1,0 +1,30 @@
+{
+  "year": "1849",
+  "summary": "The station opened as Walton Junction. Look east on the map for Rice Lane. These neighbouring stations offer different journeys because one lies on the Ormskirk route and the other on the line through Kirkby.",
+  "heading": "Where the Preston route left the Bury line",
+  "history": [
+    "The name Walton Junction described a decision a driver had already made by the time the train reached the platforms. The route opened in April 1849 for the Liverpool, Ormskirk and Preston undertaking. Trains using it diverged from the older line towards Bury, with Rice Lane on the other side of the fork. [station rice]",
+    "Lancashire and Yorkshire electric services passed this way to Aintree and then Town Green. A century later another change of rolling stock altered the platforms themselves. In November 2018 work adjusted the edges and heights in preparation for the new fleet, bringing the stopping position and the train doors into closer alignment. [dk station]"
+  ],
+  "label": "An electric timetable · 1911",
+  "guide": "The engineering company listed a stopping service to Town Green. Walton lay inside that electric territory two years before the full electric service reached Ormskirk. [dk orm]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2005,
+      "path": "photos/walton-2005.webp",
+      "caption": "Walton station on the Ormskirk branch",
+      "author": "Andimania",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WALTON_STATION_2005_003.JPG"
+    },
+    {
+      "year": 2015,
+      "path": "photos/walton-2015.webp",
+      "caption": "A view along Walton’s platforms",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Walton_Railway_Station_-_geograph.org.uk_-_4710874.jpg"
+    }
+  ]
+}

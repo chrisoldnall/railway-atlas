@@ -14,17 +14,53 @@ python3 -m http.server 8000 --directory _site
 
 Open [the atlas](http://localhost:8000/), [the Liverpool guide](http://localhost:8000/regions/liverpool/) or [the map explorer](http://localhost:8000/regions/liverpool/explorer.html). The Python build uses only the standard library. Rebuild after editing. The build replaces the ignored _site directory. The shared map uses vendored Leaflet and online OpenStreetMap tiles. The Liverpool explorer has its own cached basemap.
 
-## Add a region
+## Shared catalogue
 
-Create a folder under regions/ with a lowercase slug, for example regions/edinburgh/. Add three UTF-8 files. No new code or deployment configuration is needed for a standard region.
+Edit the files under [data](data/). Running `python3 build.py` validates them, writes a local `atlas.sqlite` for analysis and builds the static site in a temporary directory before replacing `_site`. Both outputs are regenerated. GitHub Pages serves the static site and needs no database server.
 
-1. **region.json** contains a required name and optional description. For example, `{"name":"Edinburgh","description":"Historic and current routes"}`.
-2. **stations.geojson** is a WGS84 FeatureCollection of Points in longitude, latitude order. Each has properties id, name, status and optionally note. Use open, remains, demolished or unknown for current conditions.
-3. **routes.geojson** is a WGS84 FeatureCollection of LineStrings. Each has properties id, name, period (historic or current), stops (ordered station IDs, possibly empty) and optionally source.
+| File | Contents |
+| --- | --- |
+| [places.geojson](data/places.geojson) | One WGS84 point per station or landmark, in longitude, latitude order. A stable ID identifies each site even if two sites share a name. |
+| [routes](data/routes/) | One GeoJSON LineString feature per route. Filename stems match the route IDs. The ordered stops list references place IDs. |
+| [profiles](data/profiles/) | One JSON file per illustrated station. The collection field identifies the publisher of its page and media. Each photo records its date, caption, credit, licence and source. |
+| [events.json](data/events.json) | Dated station names and moves. The optional latlon pair uses latitude first. A null position means unknown, while omission uses the station point. |
+| [timetables](data/timetables/) | Source observations for replays. The 1911 diagram uses minute offsets from 05:00. |
+| [Collection example](regions/anglo-scottish/collection.json) | Ordered route and place references, map-specific journey times, track indices, display labels and attribution. |
 
-IDs use lowercase letters, digits and single hyphens. They are unique within a layer and region. Display names can repeat. Edit the files in QGIS. See [the first region](regions/liverpool/) for examples. Add sources, dates and uncertainty in notes. Use the tests before publishing.
+For example, after a build this query lists the stations with the most photographs.
 
-The builder discovers regions, generates regions.json and publishes their GeoJSON. Link to a region with `?region=edinburgh`. The map fits the regional extent. A custom story is optional. Set the story property to a link title and supply story/index.html with its own assets. The Liverpool adapter in liverpool.py is specific to the original archived basemap and time slider.
+```sql
+SELECT p.name, count(*) AS photographs
+FROM places p JOIN photos f ON f.place = p.id
+GROUP BY p.id ORDER BY photographs DESC, p.name LIMIT 10;
+```
+
+See [database.py](database.py) for the tables and [catalogue.py](catalogue.py) for validation. Images and survey tiles stay with their original publisher so existing links remain stable.
+
+## Add a collection
+
+Create a folder such as `regions/exchange-study/`. Use lowercase letters, digits and single hyphens in IDs. Give it a `region.json` containing the display metadata.
+
+```json
+{"name":"Exchange approach","description":"Liverpool Exchange to Sandhills"}
+```
+
+Add a `collection.json` alongside it. This working example reuses the existing route, stations, histories and photographs.
+
+```json
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": ["exchange"],
+  "places": [{"id":"liverpool-exchange"}, {"id":"sandhills"}]
+}
+```
+
+Run the tests and build, then visit `/?region=exchange-study` locally. The shared directory includes each station once in the unfiltered view. Each relevant collection can find it with its own filters.
+
+For a new alignment, add a feature to its own file in [routes](data/routes/) with properties id, name, period (historic or current), stops and optional source. Add any missing points to [places.geojson](data/places.geojson) with id, name, status (open, remains, demolished or unknown) and optional crs and note. Include every stop in the manifest. Use the existing ID wherever a station is already recorded.
+
+The default map renderer supports new maps and links to existing profiles. New places without profiles link to their map position. The mersey and corridor renderers handle the original collections’ bespoke histories, survey maps and animations. Adding a new illustrated page layout or replay still requires a renderer. Keep the existing collection order intact where the journey player relies on track indices.
 
 ## Source railway data
 
@@ -51,7 +87,7 @@ Third-party materials retain their own terms. No blanket licence is applied.
 
 ## Edinburgh to Manchester Airport
 
-[Open the journey](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish) or [compare approaches to Manchester](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish&view=history). This first corridor has a dedicated reader in web/collections.js. The section ranges in region.json index the ordered points in stations.geojson. Each point indexes its own route geometry. Keep those references aligned if editing. The Wigan line begins at Preston and hands back to the main route near Deansgate. The historical flag describes the Scottish service using that route, not a closed railway.
+[Open the journey](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish) or [compare approaches to Manchester](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish&view=history). This first corridor has a dedicated reader in web/collections.js. The section ranges in region.json index the ordered places in collection.json. Each point indexes its own route geometry. Keep those references aligned if editing. The Wigan line begins at Preston and hands back to the main route near Deansgate. The historical flag describes the Scottish service using that route, not a closed railway.
 
 The calls and timings follow the [December 2026 weekday timetable](https://www.tpexpress.co.uk/-/media/PDFs/Dec-26-TT/Drafts/DEC-26-Anglo-Scot.pdf), 08:12 from Edinburgh. Additional landmarks have no time. The selector shows dated service examples rather than a complete history of each track.
 
@@ -61,6 +97,6 @@ Further sources include the [Shap summit gradient post](https://www.lakesguides.
 
 ### Shared station directory
 
-The [directory](https://chrisoldnall.github.io/railway-atlas/stations.html) indexes the station features in each map. Use the collection identifier in the query string, e.g. `stations.html?region=liverpool`, to preselect a map. Station codes and additional passing stations are adapted from [davwheat](https://github.com/davwheat/uk-railway-stations), [Trainline EU and its sources](https://github.com/trainline-eu/stations#licence), including OpenStreetMap contributors, under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Adapted datasets are in [Liverpool](regions/liverpool/stations.geojson) and [the intercity corridor](regions/anglo-scottish/stations.geojson).
+The [directory](https://chrisoldnall.github.io/railway-atlas/stations.html) indexes the station features in each map. Use the collection identifier in the query string, e.g. `stations.html?region=liverpool`, to preselect a map. Station codes and additional passing stations are adapted from [davwheat](https://github.com/davwheat/uk-railway-stations), [Trainline EU and its sources](https://github.com/trainline-eu/stations#licence), including OpenStreetMap contributors, under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Adapted datasets are in the [shared place catalogue](data/places.geojson).
 
 Intermediate points are station locations on or alongside the alignment, including stations where the through train uses separate tracks. They do not imply a scheduled call. Their fractional indices locate the nearest segment and fraction along it on the named route, or on the Bolton trace for shared sections. Historical entries cover the sites mapped so far.

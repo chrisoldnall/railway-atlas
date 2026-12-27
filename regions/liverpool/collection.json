@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "renderer": "mersey",
+  "timetables": ["mersey-1911"],
+  "routes": [
+    "central",
+    "trunk",
+    "southport",
+    "ormskirk",
+    "kirkby",
+    "exchange"
+  ],
+  "places": [
+    {
+      "id": "liverpool-central-high-level"
+    },
+    {
+      "id": "st-michaels"
+    },
+    {
+      "id": "aigburth"
+    },
+    {
+      "id": "cressington"
+    },
+    {
+      "id": "garston"
+    },
+    {
+      "id": "hunts-cross"
+    },
+    {
+      "id": "gateacre"
+    },
+    {
+      "id": "childwall"
+    },
+    {
+      "id": "knotty-ash"
+    },
+    {
+      "id": "west-derby"
+    },
+    {
+      "id": "warbreck"
+    },
+    {
+      "id": "aintree-central"
+    },
+    {
+      "id": "sefton-maghull"
+    },
+    {
+      "id": "lydiate"
+    },
+    {
+      "id": "mossbridge"
+    },
+    {
+      "id": "woodvale"
+    },
+    {
+      "id": "ainsdale-beach"
+    },
+    {
+      "id": "southport-lord-street"
+    },
+    {
+      "id": "liverpool-south-parkway"
+    },
+    {
+      "id": "brunswick"
+    },
+    {
+      "id": "liverpool-central"
+    },
+    {
+      "id": "moorfields"
+    },
+    {
+      "id": "sandhills"
+    },
+    {
+      "id": "bank-hall"
+    },
+    {
+      "id": "bootle-oriel-road"
+    },
+    {
+      "id": "bootle-new-strand"
+    },
+    {
+      "id": "seaforth-litherland"
+    },
+    {
+      "id": "waterloo"
+    },
+    {
+      "id": "blundellsands-crosby"
+    },
+    {
+      "id": "hall-road"
+    },
+    {
+      "id": "hightown"
+    },
+    {
+      "id": "formby"
+    },
+    {
+      "id": "freshfield"
+    },
+    {
+      "id": "ainsdale"
+    },
+    {
+      "id": "hillside"
+    },
+    {
+      "id": "birkdale"
+    },
+    {
+      "id": "southport"
+    },
+    {
+      "id": "kirkdale"
+    },
+    {
+      "id": "walton"
+    },
+    {
+      "id": "orrell-park"
+    },
+    {
+      "id": "aintree"
+    },
+    {
+      "id": "old-roan"
+    },
+    {
+      "id": "maghull"
+    },
+    {
+      "id": "maghull-north"
+    },
+    {
+      "id": "town-green"
+    },
+    {
+      "id": "aughton-park"
+    },
+    {
+      "id": "ormskirk"
+    },
+    {
+      "id": "rice-lane"
+    },
+    {
+      "id": "fazakerley"
+    },
+    {
+      "id": "kirkby"
+    },
+    {
+      "id": "headbolt-lane"
+    },
+    {
+      "id": "liverpool-exchange"
+    }
+  ]
+}

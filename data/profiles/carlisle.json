@@ -1,0 +1,28 @@
+{
+  "source": "Carlisle_railway_station",
+  "heading": "The joint station at the border",
+  "history": [
+    "Carlisle Citadel opened in September 1847. The Lancaster and Carlisle and Caledonian railways shared the station, with William Tite designing a Tudor-style frontage near the city’s old defences. Behind it, trains from England could meet the new railway into Scotland.",
+    "An enlargement in 1875 accommodated the growing number of routes converging on Carlisle. Edinburgh passengers once had a choice of quite different landscapes. The Waverley route ran by Hawick and Galashiels until its closure in January 1969."
+  ],
+  "guide": "Use the frontage to orient the two photographs. North of the station the modern Edinburgh train takes the western crossing into Scotland through Gretna and Lockerbie.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1986",
+      "path": "photos/carlisle-5.66.webp",
+      "caption": "Citadel station from England Street.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Carlisle_Citadel_Station_exterior_geograph-3099798-by-Ben-Brooksbank.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/carlisle-5.3.webp",
+      "caption": "Carlisle’s listed station.",
+      "author": "Tilman2007",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1196969_Citadel_Station,_Court_Square_Carlisle_20240527_0333.jpg"
+    }
+  ]
+}

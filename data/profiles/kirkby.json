@@ -1,0 +1,30 @@
+{
+  "year": "2023",
+  "summary": "For decades this was where electric trains from Liverpool met trains towards Wigan. The interchange moved one stop east in October 2023. Battery operation allowed electric trains to continue beyond the end of the third rail.",
+  "heading": "When a through railway became two services",
+  "history": [
+    "The Liverpool and Bury Railway brought trains to a largely rural district in 1848. Under the Lancashire and Yorkshire Railway the line became part of the route from Liverpool Exchange towards Wigan and Manchester Victoria. The road bridge beside the station is a useful landmark in photographs taken before and after rebuilding. [knowsley station]",
+    "British Rail rebuilt Kirkby in 1977. Electric trains from Liverpool and diesel trains from the east terminated on opposite parts of the platform. Passengers walked between them. When Headbolt Lane opened in 2023 that break in the journey shifted east, allowing Merseyrail trains to run through Kirkby. [station head]"
+  ],
+  "label": "A fleet notice · 30 January 2023",
+  "guide": "On 5 December 2022 a photographer recorded unit 507008 working 2G89, the 13:58 from Kirkby to Central. Just weeks later the published rollout notice allocated new Class 777 trains to the Kirkby line between 06:13 and 19:35 from that Monday. It also warned of cancellations. The times define the planned period of operation, not the duration of one train journey. [rollout photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2008,
+      "path": "photos/kirkby-2008.webp",
+      "caption": "Kirkby when passengers changed here for Wigan",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirkby_Station_-_geograph.org.uk_-_747868.jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/kirkby-2022.webp",
+      "caption": "Unit 507008 in the final year before the extension opened",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:507008,_Kirkby,_December_5th_2022_-_55007894751.jpg"
+    }
+  ]
+}

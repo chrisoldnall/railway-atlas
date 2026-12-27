@@ -1,6 +1,6 @@
 """Illustrated station histories for the Anglo-Scottish corridor."""
 from html import escape
-import json
+from catalogue import pictures
 import math
 import re
 from zipfile import ZipFile
@@ -44,9 +44,8 @@ def maps(site, target):
     via <a href="https://openfreemap.org/">OpenFreeMap</a>. Minor features are simplified.</small>'''
 
 
-def build(folder, target, sites):
-    photos = json.loads((folder / 'photos.json').read_text())
-    notes = json.loads((folder / 'histories.json').read_text())
+def build(c, target):
+    folder, notes, sites = c.folder, c.profiles, c.sites
     for group in ('survey', 'modern', 'photos'):
         dest = target / group
         dest.mkdir()
@@ -76,7 +75,7 @@ def build(folder, target, sites):
         <h1>{name}</h1><small>{status}</small>
         <p><a class="map" href="../../../?region=anglo-scottish&amp;station={key}">Locate on the atlas ↗</a></p>
         <h2>{escape(n['heading'])}</h2>{paragraphs}
-        {gallery.render(target, key, photos[key])}
+        {gallery.render(target, key, pictures(n))}
         <h2>Then and now</h2><p>{escape(n['guide'])}</p>{maps(site, target)}
         {section}<h2>Sources and further reading</h2><ul>
         <li><a href="https://en.wikipedia.org/wiki/{n['source']}">{name} · station chronology and bibliography (Wikipedia)</a></li>

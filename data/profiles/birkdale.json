@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "The first stop was called Gilbert’s Crossing. The station reached its present site in 1852 and became Birkdale Park two years later. The shorter name Birkdale followed in 1865.",
+  "heading": "The last call before the resort",
+  "history": [
+    "Gilbert’s Crossing was an early stopping place on the Liverpool, Crosby and Southport Railway. The station moved in its first few years. Birkdale Park became the name in 1854, before the shorter Birkdale appeared in 1865. The place served by the railway was becoming a destination in its own right. [station]",
+    "The Lancashire and Yorkshire Railway made Birkdale an electrical supply point. Its substation fed the final section towards Southport and on towards Crossens. A passenger waiting here was close to the end of the journey but also near a key source of power for the line beyond. [power]"
+  ],
+  "label": "Express service · 1911",
+  "guide": "The equipment supplier distinguished Liverpool to Birkdale expresses from fast trains making selected intermediate calls. It even measured the energy used on the express run separately, because stopping patterns changed the amount of work the motors did. More than a century later, a photographer caught 777016 approaching Birkdale on 2S35 to Southport on 30 May 2024. [dk express photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/birkdale-1987.webp",
+      "caption": "Birkdale on the Southport branch",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Birkdale_(1987).jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/birkdale-2024.webp",
+      "caption": "Class 777 unit 777016 at Birkdale",
+      "author": "SmoIchopper",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:777016_-_BDL.jpg"
+    }
+  ]
+}

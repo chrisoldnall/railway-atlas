@@ -1,0 +1,28 @@
+{
+  "source": "Standish_railway_station",
+  "heading": "From Standish Lane to Standish",
+  "history": [
+    "The North Union Railway opened Standish Lane on 31 October 1838. By 1844 timetables used the shorter Standish. The railway passed beneath Rectory Lane, leaving passengers to descend from road level to the platforms.",
+    "British Railways closed the station on 23 May 1949. Nearby Boar’s Head also lost its passenger trains that year, leaving fewer places to board a local service between Wigan and Preston."
+  ],
+  "guide": "The 1914 postcard shows the station while trains still called. In the later photograph the entrance provides a link back to the old layout. Find the road crossing on the survey before tracing the line north.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1914",
+      "path": "photos/standish-48.0.webp",
+      "caption": "Standish station on a period postcard.",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:StandishStationPostcard.jpg"
+    },
+    {
+      "year": "2008",
+      "path": "photos/standish-48.2.webp",
+      "caption": "The former entrance at Standish.",
+      "author": "David Ashcroft",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Standish_Station_entrance_-_geograph.org.uk_-_1193974.jpg"
+    }
+  ]
+}

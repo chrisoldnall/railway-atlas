@@ -1,0 +1,30 @@
+{
+  "year": "1892",
+  "summary": "The Mersey Railway opened its underground terminus beneath the Cheshire Lines station. Rebuilding in the 1970s gave the Northern Line two platform faces and the Wirral Loop a deeper third platform. Follow the Link chapter to see how the southern tunnels met the station.",
+  "heading": "How a dead end became a through station",
+  "history": [
+    "The Mersey Railway reached Ranelagh Street on 11 January 1892. Trains arriving from the Wirral ended beneath the existing surface terminus. The station’s lower level was therefore already eighty years old when the last Gateacre train left High Level. British Rail’s engineers had a platform site to work with and two quite different approaches to connect. [station tunnel]",
+    "The Link brought trains from the north into the old low-level station. South of the platforms the builders lowered the floor of the old approach for one running line and drove a separate tunnel for the other. Wirral trains took their own deeper route around the Loop. Through running to Garston began in 1978. [tunnel link south]"
+  ],
+  "label": "Engineering record · 325 yards",
+  "guide": "Rail Engineer describes the northernmost 325 yards of the original two-track tunnel. Retaining the high arch while cutting down below the old rails left room for a running line and a siding where a train could reverse. [tunnel]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2010,
+      "path": "photos/liverpool-central-2010.webp",
+      "caption": "A train at Central’s underground platforms",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Central_Station_-_geograph.org.uk_-_1956176.jpg"
+    },
+    {
+      "year": 2023,
+      "path": "photos/liverpool-central-2023.webp",
+      "caption": "The entrance from Ranelagh Street",
+      "author": "N Chadwick",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Central_Station_-_geograph.org.uk_-_8230554.jpg"
+    }
+  ]
+}

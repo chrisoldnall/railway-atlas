@@ -1,0 +1,30 @@
+{
+  "year": "1850",
+  "summary": "Bank Hall belongs to the extension that brought the coastal railway south from Waterloo into Liverpool. It is the first stop after Sandhills on the Southport branch. Trains for Ormskirk and Headbolt Lane take the other route.",
+  "heading": "Power for the approach to Exchange",
+  "history": [
+    "The Liverpool, Crosby and Southport Railway reached the northern approaches to Liverpool in 1850. Bank Hall served the last stretch of that extension before the junction at Sandhills. Travellers on the inland railway reached the same destination at Exchange without coming through Bank Hall. [station coast]",
+    "Under the Lancashire and Yorkshire Railway the district became an important part of the electric supply system. Power travelled from a generating station near Formby to substations along the line. Bank Hall helped feed the busy inner section towards Liverpool, where the local trains made frequent starts. [power plant]"
+  ],
+  "label": "Equipment register · 1911",
+  "guide": "The contractor placed the Bank Hall substation about two miles from Liverpool. It recorded four rotary converters there, the same number as at Sandhills. This was a substantial railway installation well beyond the platforms themselves. [power plant]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2011,
+      "path": "photos/bank-hall-2011.webp",
+      "caption": "Bank Hall station",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bank_Hall_railway_station,_Merseyside_-_geograph.org.uk_-_3265831.jpg"
+    },
+    {
+      "year": 2019,
+      "path": "photos/bank-hall-2019.webp",
+      "caption": "Bank Hall on the Southport branch",
+      "author": "The Basingstoker",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:General_Railway_Pictures_2019_142.jpg"
+    }
+  ]
+}

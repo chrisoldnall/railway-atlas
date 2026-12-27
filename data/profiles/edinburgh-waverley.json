@@ -1,0 +1,28 @@
+{
+  "source": "Edinburgh_Waverley_railway_station",
+  "heading": "Three stations in one valley",
+  "history": [
+    "In 1846 the North British Railway brought trains from Berwick into North Bridge. Two more stations opened in 1847. General took trains from Glasgow and Canal Street linked the city to the ferries at Granton. A passenger changing companies might have to walk between stations in the same valley.",
+    "The North British brought the sites together in 1866–68. Later rebuilding spread the platforms below the bridges carrying city traffic across the valley. The first electric services from London over the East Coast route arrived in 1991."
+  ],
+  "guide": "Find North Bridge on the survey. The airport train leaves at the opposite end of the station, under the Mound and through Princes Street Gardens.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1974",
+      "path": "photos/edinburgh-waverley-60.2.webp",
+      "caption": "The eastern approaches to Waverley.",
+      "author": "Robin Webster",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Waverley,_eastern_approaches,_1974_-_geograph.org.uk_-_5720216.jpg"
+    },
+    {
+      "year": "2025",
+      "path": "photos/edinburgh-waverley-0.0.webp",
+      "caption": "The station in its valley, seen from the air.",
+      "author": "瑞丽江的河水",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Waverley_railway_station_-_aerial_-_2025-04-19_01.jpg"
+    }
+  ]
+}

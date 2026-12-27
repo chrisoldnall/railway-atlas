@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "Bootle Lane was the original name here, replaced by Kirkdale in 1876. This is the last shared station for trains from Liverpool before the Ormskirk and Headbolt Lane branches separate.",
+  "heading": "Two railways sharing the way into Liverpool",
+  "history": [
+    "The Liverpool and Bury and Liverpool, Ormskirk and Preston schemes needed a common way into town. Their joint approach began at the station known as Bootle Lane. It opened on 20 November 1848, before the trains could reach the new Exchange terminus. The Kirkdale name dates from February 1876. [station exchange]",
+    "Electric trains bound for the Ormskirk line used this section well before electric working reached Kirkby. The difference lasted into the British Rail era. Rebuilding the city approach and electrifying the Kirkby service in 1977 brought both routes into the new underground network. [dk kirk link]"
+  ],
+  "label": "Photographed · 5 December 2022",
+  "guide": "The photographer’s description identifies 508141 on working 2O30, the 13:31 Liverpool Central to Ormskirk. Earlier that day the same unit had been photographed heading the other way at Old Roan. Compare the reporting numbers. The train changed duties while the number on the unit stayed the same. [photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2012,
+      "path": "photos/kirkdale-2012.webp",
+      "caption": "The footbridge and ticket office at Kirkdale",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Footbridge_and_Ticket_Office,_Kirkdale_Railway_Station_(geograph_2995950).jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/kirkdale-2022.webp",
+      "caption": "Unit 508141 at Kirkdale",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:508141,_Kirkdale,_December_5th_2022.jpg"
+    }
+  ]
+}

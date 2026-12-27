@@ -1,0 +1,28 @@
+{
+  "source": "Gatley_railway_station",
+  "heading": "A station for Cheadle",
+  "history": [
+    "Gatley for Cheadle opened in 1909 on the London and North Western Railway’s Styal line. Its name told passengers that they could leave the train here for the onward journey by road into Cheadle.",
+    "Electrification brought a regular half-hourly service by 1960. The name shortened to Gatley in May 1974. Opening the airport branch in 1993 introduced a new destination a short distance south of the village."
+  ],
+  "guide": "The two photographs record different patterns of through working. The later train is the 14.32 from Manchester Airport to Liverpool Lime Street, travelling through Manchester and out via Eccles.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/gatley-45.19.webp",
+      "caption": "A train on the Altrincham service at Gatley.",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gatley_station_-_up_side_-_geograph.org.uk_-_827101.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/gatley-45.2.webp",
+      "caption": "The 14.32 Manchester Airport to Liverpool Lime Street via Eccles.",
+      "author": "Southsea_Matt",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:331022,_Gatley,_January_11th_2024.jpg"
+    }
+  ]
+}

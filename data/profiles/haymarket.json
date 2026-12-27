@@ -1,0 +1,28 @@
+{
+  "source": "Haymarket_railway_station",
+  "heading": "Where Glasgow trains once stopped",
+  "history": [
+    "On 21 February 1842 the Edinburgh and Glasgow Railway reached its Edinburgh terminus here on the western edge of town. Anyone bound for Princes Street completed the journey by road. Extending the line through the gardens to General in 1847 turned the terminus into a through station.",
+    "The tracks east of Haymarket became a shared approach to Waverley. To the west, trains spread out towards Fife, Glasgow and the Caledonian route through Slateford. A new concourse opened in December 2013 as the tram interchange took shape."
+  ],
+  "guide": "Use the old entrance as a reference point. The new accommodation extends over the railway, where there was more room than on the street frontage.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2008",
+      "path": "photos/haymarket-1.8.webp",
+      "caption": "Haymarket and the former Caledonian Ale House from the station car park.",
+      "author": "A-M-Jervis",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Caledonian_pub_(deceased)_and_Haymarket_station_-_geograph.org.uk_-_1005183.jpg"
+    },
+    {
+      "year": "2025",
+      "path": "photos/haymarket-1.97.webp",
+      "caption": "Haymarket after the new concourse opened.",
+      "author": "Anne Burgess",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Haymarket_Station_-_geograph.org.uk_-_8213755.jpg"
+    }
+  ]
+}

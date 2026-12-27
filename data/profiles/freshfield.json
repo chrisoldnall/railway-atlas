@@ -1,0 +1,30 @@
+{
+  "year": "1854",
+  "summary": "Freshfield appeared in the timetable by April 1854, six years after the coastal line opened. Compare its position with Formby. Southport-bound trains now serve the town twice before continuing north towards Ainsdale.",
+  "heading": "A siding for Liverpool’s night soil",
+  "history": [
+    "The original Waterloo to Southport trains passed the future station site. When the stop appeared in the 1850s it served more than passengers. A siding on land offered by Thomas Fresh received waste from Liverpool, valuable to growers trying to improve the light sandy soil. [station]",
+    "A less conspicuous installation arrived with the Lancashire and Yorkshire Railway’s electric service. Freshfield became one of the places where a stationary battery helped meet sudden demand for current. It supplemented the supply on the outer section of the route through the dunes. [battery]"
+  ],
+  "label": "Electrical register · 1911",
+  "guide": "The engineering account lists a 1,000 ampere-hour battery at Freshfield. It also identifies the station as a possible fast call. The two entries place the stop in both the electrical supply plan and the passenger timetable. [battery dk]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/freshfield-1987.webp",
+      "caption": "Freshfield on the Southport line",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Freshfield_(1987).jpg"
+    },
+    {
+      "year": 2022,
+      "path": "photos/freshfield-2022.webp",
+      "caption": "Unit 507013 at Freshfield",
+      "author": "Alex Noble",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:20221119_Merseyrail_507013_Freshfield.jpg"
+    }
+  ]
+}

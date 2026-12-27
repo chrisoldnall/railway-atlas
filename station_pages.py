@@ -3,9 +3,9 @@ from station_changes import timeline
 from html import escape
 from urllib.parse import quote
 from guide import chapters
-import json
+from catalogue import pictures as photo_rows
 from gallery import render
-from chronicle import read_chapters, history
+from chronicle import history
 
 STATUS = {'open':'Open', 'remains':'Closed · remains recorded',
           'demolished':'Closed · demolished', 'unknown':'Closed · remains unconfirmed'}
@@ -46,17 +46,10 @@ for(const link of document.querySelectorAll('.enlarge')) link.onclick=event=>{{
 </script></html>'''
 
 
-def build(folder, target, sites, routes):
+def build(c, target):
+    sites, routes = c.sites, c.routes
     out = target / 'stations'
     out.mkdir()
-    stories = {}
-    for row in (folder / 'history.txt').read_text(encoding='utf8').splitlines():
-        key, year, story = row.split('|')
-        if key in stories or not year.isdigit() or not story.strip():
-            raise ValueError(row)
-        stories[key] = year, story
-    if stories.keys() != sites.keys():
-        raise ValueError(stories.keys() ^ sites.keys())
 
     def name(k):
         return escape(sites[k]['properties']['name'])
@@ -64,15 +57,15 @@ def build(folder, target, sites, routes):
     def neighbour(k):
         return f'<a href="{k}.html">{name(k)}</a>'
 
-    archive = json.loads((folder / "photos.json").read_text(encoding="utf8"))
-    if archive.keys() != sites.keys():
-        raise ValueError("Station and photo IDs differ")
-    essays = read_chapters(folder, sites)
     cards = []
     for key in sorted(sites, key=name):
         p = sites[key]['properties']
         status = p['status']
-        year, story = stories[key]
+        profile = c.profiles[key]
+        year, story = profile['year'], profile['summary']
+        essay = (profile['heading'], *profile['history'], profile['label'], profile['guide'])
+        if not year.isdigit() or not story.strip() or not all('[' in essay[i] for i in (1, 2, 4)):
+            raise ValueError(f'{key}: incomplete Liverpool record')
         lines = []
         ids = []
         for route, feature in routes.items():
@@ -86,7 +79,7 @@ def build(folder, target, sites, routes):
             right = neighbour(stops[j+1]) if j+1 < len(stops) else ''
             lines.append(f'''<section class="{r['period']}"><b>{escape(r['name'])}</b>
             <div class="line"><span>{left}</span><strong>{name(key)}</strong><span>{right}</span></div></section>''')
-        pictures = archive[key]
+        pictures = photo_rows(profile)
         count = len(pictures)
         years = ' → '.join(str(pic[0]) for pic in pictures)
         preview = pictures[-1][1]
@@ -98,13 +91,13 @@ def build(folder, target, sites, routes):
                    else 1 if status != 'open' and key not in ('southport-lord-street','liverpool-central-high-level')
                    else 0)
         slug, _, _, title = chapters[chapter][:4]
-        lead, narrative, bibliography = history(key, sites, pictures, essays[key], source)
-        picture = render(folder, key, pictures)
+        lead, narrative, bibliography = history(key, sites, pictures, essay, source)
+        picture = render(c.folder, key, pictures)
         note = f'<p>{escape(p["note"])}</p>' if p['note'] else ''
         body = f'''<a href="../../../stations.html?region=liverpool">← Liverpool stations</a><article><small>{STATUS[status]} · Key year {year}</small>
         <h1>{name(key)}</h1><p>{escape(story)} {lead}</p>
         <a class="map" href="../../../?region=liverpool&amp;station={key}">Locate on the atlas ↗</a>
-        {timeline(key, sites[key], source(key,p['name']))}
+        {timeline(key, sites[key], source(key,p['name']), c.events)}
         {narrative}{picture}{note}<h2>Follow the railway</h2>
         <div>Adjacent sites in the atlas · selected stops across different years</div>
         {''.join(lines)}{bibliography}<footer><a href="../{slug}.html">{title} →</a>

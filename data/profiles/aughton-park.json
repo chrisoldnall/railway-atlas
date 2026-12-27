@@ -1,0 +1,30 @@
+{
+  "year": "1907",
+  "summary": "Aughton Park gave passengers a new stop between Town Green and Ormskirk on a route already nearly sixty years old. It remains the last station before the electric trains reach their northern terminus.",
+  "heading": "A cutting and a sand siding",
+  "history": [
+    "The Lancashire and Yorkshire Railway opened Aughton Park in 1907. The platforms sat in a cutting between the older stations at Town Green and Ormskirk. A nearby freight connection known as Crook’s Sand Siding linked local quarries with the railway. [station orm]",
+    "A train from Liverpool could reach Town Green under electric power before it could reach Aughton Park. The last stretch towards Ormskirk gained a partial electric service on 1 April 1913 and the full service followed on 1 May. This short final extension changed the trains at an already established station. [orm]"
+  ],
+  "label": "Wagons on the line",
+  "guide": "Community Rail Lancashire records Joseph Crook’s distinctive red open wagons on the section between Town Green and Ormskirk. They provide a glimpse of the local freight business that a passenger timetable alone would miss. [orm]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 2009,
+      "path": "photos/aughton-park-2009.webp",
+      "caption": "Aughton Park viewed along the tracks",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aughton_Park_railway_station_-_geograph.org.uk_-_1161917.jpg"
+    },
+    {
+      "year": 2025,
+      "path": "photos/aughton-park-2025.webp",
+      "caption": "A spring view of the line through Aughton Park",
+      "author": "JakesoTrains",
+      "licence": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aughton_Park_Station_in_Spring_2025.jpg"
+    }
+  ]
+}

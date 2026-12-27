@@ -1,0 +1,28 @@
+{
+  "source": "Buckshaw_Parkway_railway_station",
+  "heading": "From a factory halt to a new village",
+  "history": [
+    "The Royal Ordnance Factory at Chorley had its own railway halt for workers. Trains could bring large numbers of people directly to the factory at shift changes. The halt closed in 1964, leaving a gap between Leyland and Chorley in the local timetable.",
+    "Redevelopment of the factory land as Buckshaw Village brought a different demand for trains. Buckshaw Parkway opened on 3 October 2011, giving residents access to the Preston and Bolton line close to the former works halt."
+  ],
+  "guide": "Compare the survey with the street pattern of the new village. Both photographs belong to the new station, the first taken in its opening year.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2011",
+      "path": "photos/buckshaw-parkway-29.0.webp",
+      "caption": "Buckshaw Parkway in its opening year.",
+      "author": "Rob500",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BuckshawParkway2011.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "photos/buckshaw-parkway-29.2.webp",
+      "caption": "Buckshaw Parkway seven years on.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Buckshaw_Parkway_railway_station,_Lancashire_(geograph_5975413).jpg"
+    }
+  ]
+}

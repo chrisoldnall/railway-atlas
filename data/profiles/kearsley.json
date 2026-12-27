@@ -1,0 +1,28 @@
+{
+  "source": "Kearsley_railway_station",
+  "heading": "Three names for one stop",
+  "history": [
+    "In 1838 the new railway between Salford and Bolton opened a station called Ringley. The company changed it to Stoneclough within the year. Both names related the platforms to communities along the Irwell valley.",
+    "The Lancashire and Yorkshire Railway adopted Kearsley and Stoneclough in 1894 and shortened it to Kearsley in 1903. More than a century later the footbridge was among the structures affected by the 2015 work to make room for overhead wires."
+  ],
+  "guide": "Use the road crossing to place the platforms on the survey. The sequence of names gives a clue to the different places within walking distance of the same trains.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "1989",
+      "path": "photos/kearsley-36.4.webp",
+      "caption": "Kearsley",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kearsley_station_1989_-_geograph.org.uk_-_821120.jpg"
+    },
+    {
+      "year": "2022",
+      "path": "photos/kearsley-36.3.webp",
+      "caption": "Kearsley",
+      "author": "Gerald England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kearsley_Station_-_geograph.org.uk_-_7293443.jpg"
+    }
+  ]
+}

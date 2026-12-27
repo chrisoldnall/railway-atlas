@@ -1,0 +1,30 @@
+{
+  "year": "1848",
+  "summary": "Originally Formby and Altcar, the station shortened its name in 1866 and was rebuilt in 1913. The original name is a reminder that the coastal line once advertised access to places further inland.",
+  "heading": "From a passing place to a power station",
+  "history": [
+    "The first platforms lay north of the Kirklake Road crossing. The Liverpool, Crosby and Southport Railway provided a long loop here so trains could pass one another on an otherwise single stretch. A train waiting here could let a train coming the other way clear the next section. [station]",
+    "The Lancashire and Yorkshire Railway chose the River Alt near Formby for its generating station. The location offered water and a short route for distributing electricity towards both ends of the line. The plant also fed the nearby track directly. The passenger station itself was rebuilt in 1913. [power station]"
+  ],
+  "label": "Fast service · 1911",
+  "guide": "Formby was among the possible intermediate calls for fast trains. In March 2024, Foulger Rail Photos recorded 507014 here, more than a century after the railway first generated its own electricity nearby. [dk photo]",
+  "collection": "liverpool",
+  "photos": [
+    {
+      "year": 1987,
+      "path": "photos/formby-1987.webp",
+      "caption": "Formby in the winter of 1987",
+      "author": "Lamberhurst",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Formby_(1987).jpg"
+    },
+    {
+      "year": 2024,
+      "path": "photos/formby-2024.webp",
+      "caption": "Class 507 unit 507014 at Formby",
+      "author": "Foulger Rail Photos",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:507014_at_Formby_190324_(53598385778).jpg"
+    }
+  ]
+}

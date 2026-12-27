@@ -1,0 +1,20 @@
+{
+  "source": "Lostock_Lane_railway_station",
+  "heading": "A country stop at a road bridge",
+  "history": [
+    "The Bolton and Preston Railway opened Lostock Lane in November 1846 where a country road crossed the tracks. The platforms stood immediately west of the bridge. As the district industrialised, much of the growth took place closer to neighbouring stations.",
+    "The Lancashire and Yorkshire Railway closed the stop on 1 June 1879. The railway continued to carry trains between Bolton and Preston. The present Lostock station occupies the junction further towards Bolton."
+  ],
+  "guide": "The survey was made after closure. Use the crossing in the photograph to locate the site on the map. The absence of a station label here is consistent with the short life of the stop.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2010",
+      "path": "photos/lostock-lane-50.x.webp",
+      "caption": "Lostock Lane bridge, the landmark for the former station.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lostock_Lane_Bridge_-_geograph.org.uk_-_2042339.jpg"
+    }
+  ]
+}

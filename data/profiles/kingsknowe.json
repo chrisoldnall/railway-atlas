@@ -1,0 +1,28 @@
+{
+  "source": "Kingsknowe_railway_station",
+  "heading": "Two closures at the crossing",
+  "history": [
+    "The Caledonian opened King’s Knowe or Slateford in 1848. The double name helped travellers find a stop serving both places. When Slateford gained its own station in 1853 the older stop lost that part of its name.",
+    "The first interruption came during the First World War, from 1917 to 1919. A second closure in July 1964 lasted until February 1971. Throughout those later years trains continued to use the route past the empty platforms."
+  ],
+  "guide": "Start at the level crossing in the earlier photograph. Road and railway meet at the same point on both maps, a useful way to locate the old stop among the houses.",
+  "collection": "anglo-scottish",
+  "photos": [
+    {
+      "year": "2009",
+      "path": "photos/kingsknowe-22.6.webp",
+      "caption": "Looking east from the level crossing.",
+      "author": "kim traynor",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kingsknowe_Station_-_geograph.org.uk_-_1351744.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "photos/kingsknowe-22.9.webp",
+      "caption": "Kingsknowe on the line out of Edinburgh.",
+      "author": "Richard Webb",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kingsknowe_Station_-_geograph.org.uk_-_7955353.jpg"
+    }
+  ]
+}
