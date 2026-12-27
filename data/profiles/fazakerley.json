@@ -25,6 +25,23 @@
       "author": "silver-novice ~ ne res adversae impediant",
       "licence": "CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Class_777-0049_at_Fazakerley_station_20230123.jpg"
+    },
+    {
+      "year": "2020",
+      "path": "details/fazakerley.webp",
+      "caption": "The booking office between Longmoor Lane and the footbridge at Fazakerley.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ticket_office_at_Fazakerley_railway_station.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Three names in twelve years",
+    "paragraphs": [
+      "The original Simonswood stop was already called Aintree when Quick first found it in Bradshaw in December 1850. By then the Ormskirk railway had a station at Aintree too. A booking clerk hearing the name alone needed to establish which route the passenger wanted.",
+      "Fazakerley appeared in Bradshaw in 1860. The ticket office beside the footbridge in the photograph now marks an entrance whose name gives little hint of that early competition between neighbouring lines."
+    ],
+    "page": 191
+  }
 }

@@ -23,7 +23,7 @@ def build(out, db):
             if not set(lines) <= names.keys():
                 raise ValueError(f'Unknown station route for {region}/{key}')
             profile = c.profiles.get(key)
-            pictures = photo_rows(profile) if profile else []
+            pictures = photo_rows(profile, detail=False) if profile else []
             owner = profile['collection'] if profile else region
             folder = f'regions/{owner}/'
             link = f'./?region={region}&station={key}'
@@ -33,6 +33,6 @@ def build(out, db):
             records.append(dict(id=key, name=p['name'], state=p['status'], region=region,
                                 routes=lines, link=link, time=p.get('time',''),
                                 crs=p.get('crs',''), period=p.get('period',''),
-                                os=db.collections[owner].renderer == 'corridor' or bool(p.get('archive')), image=image,
+                                os=bool(profile) or bool(p.get('archive')), image=image,
                                 years=[pic[0] for pic in pictures]))
     (out/'directory.json').write_text(json.dumps(dict(records=records, collections=collections)))

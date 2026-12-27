@@ -23,6 +23,23 @@
       "author": "Roy Hughes",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Leeds_bound_train_at_Carnforth_station_-_geograph.org.uk_-_8127027.jpg"
+    },
+    {
+      "year": "1986",
+      "path": "details/carnforth.webp",
+      "caption": "The West Coast Main Line side of Carnforth after passenger calls on those tracks ended.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnforth_station_geograph-3843525-by-Ben-Brooksbank.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A passenger looking for Yealand",
+    "paragraphs": [
+      "Between 1849 and 1864 travellers might encounter either Carnforth or a longer form including Yealand. Quick found both in contemporary guides. The village name widened the area a stranger could recognise when deciding where to leave the train.",
+      "A century later the crucial question was which tracks the train used. From 4 May 1970 a passenger on the West Coast Main Line could see Carnforth pass the window while someone standing at the junction could still board a train towards the coast."
+    ],
+    "page": 121
+  }
 }

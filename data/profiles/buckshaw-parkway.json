@@ -24,5 +24,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Buckshaw_Parkway_railway_station,_Lancashire_(geograph_5975413).jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Who was allowed off the train?",
+    "paragraphs": [
+      "The old factory stop is unusually well documented for a platform many travellers could never use. The 1938 opening instructions restricted access, a ticket survives in the record under the factory name and the 1951 working timetable locates the halt at Chorley. It closed on 31 August 1964.",
+      "When Buckshaw Parkway opened, the purpose of the journey had reversed for many local passengers. The old railway brought people into a workplace. The new one allowed residents of the redeveloped land to leave home for work elsewhere."
+    ],
+    "page": 132
+  }
 }

@@ -25,6 +25,23 @@
       "author": "El Pollock",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Platform,_Seaforth_and_Litherland_Railway_Station_(geograph_2994513).jpg"
+    },
+    {
+      "year": "2020",
+      "path": "details/seaforth-litherland.webp",
+      "caption": "The entrance built into the bridge abutment at Seaforth & Litherland.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Seaforth_and_Litherland_station.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two weeks with a different station each way",
+    "paragraphs": [
+      "On Boxing Day 1886 passengers travelling towards Liverpool began using the first part of the new high-level station. The other direction had to wait until 9 January 1887. Quick draws on the Ormskirk Advertiser and the railway company’s minutes for the two stages.",
+      "For a fortnight the way a local passenger reached the train depended on the direction of travel. The present entrance through the bridge abutment is a reminder of just how far the tracks had been raised from the original level crossing."
+    ],
+    "page": 408
+  }
 }

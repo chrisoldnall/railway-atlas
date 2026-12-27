@@ -23,6 +23,23 @@
       "author": "Rept0n1x",
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Mauldeth_Road_railway_station_(9).JPG"
+    },
+    {
+      "year": "2014",
+      "path": "details/mauldeth-road.webp",
+      "caption": "The northbound platform at Mauldeth Road.",
+      "author": "David Martin",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Northbound_platform_at_Mauldeth_Road_station_-_geograph.org.uk_-_3912677.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The destination after the word “for”",
+    "paragraphs": [
+      "The London and North Western printed Mauldeth Road for Withington in its October 1909 timetable. The London, Midland and Scottish was still using the wording in 1930. Withington made the stop useful to a stranger who knew the district but had never heard of the road.",
+      "British Rail dropped the extra words on 6 May 1974. The long approach in the earlier photograph gives a sense of the last stage of the journey. Even after the train stopped there was some distance to travel before reaching street level."
+    ],
+    "page": 311
+  }
 }

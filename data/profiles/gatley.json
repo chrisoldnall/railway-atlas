@@ -2,7 +2,7 @@
   "source": "Gatley_railway_station",
   "heading": "A station for Cheadle",
   "history": [
-    "Gatley for Cheadle opened in 1909 on the London and North Western Railway’s Styal line. Its name told passengers that they could leave the train here for the onward journey by road into Cheadle.",
+    "Gatley opened in 1909 on the London and North Western Railway’s Styal line. From 1911 the longer name Gatley for Cheadle told passengers that they could leave the train here for the onward journey by road into Cheadle.",
     "Electrification brought a regular half-hourly service by 1960. The name shortened to Gatley in May 1974. Opening the airport branch in 1993 introduced a new destination a short distance south of the village."
   ],
   "guide": "The two photographs record different patterns of through working. The later train is the 14.32 from Manchester Airport to Liverpool Lime Street, travelling through Manchester and out via Eccles.",
@@ -23,6 +23,23 @@
       "author": "Southsea_Matt",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:331022,_Gatley,_January_11th_2024.jpg"
+    },
+    {
+      "year": "2010",
+      "path": "details/gatley.webp",
+      "caption": "Gatley station from the road.",
+      "author": "Gerald England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gatley_Station_Entrance_-_geograph.org.uk_-_1930692.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Cheadle arrived two years later",
+    "paragraphs": [
+      "The opening record for 1 May 1909 gives the short name Gatley. Quick dates the addition of Cheadle to 1 February 1911. It was still there in the company timetable ten years later and in the LMS book of 1930.",
+      "This is a good example of a change in the destination offered to a passenger without a move of the platforms. Cheadle travelled onto the timetable through a few words on the page. The onward journey from the station still had to be made by road."
+    ],
+    "page": 205
+  }
 }

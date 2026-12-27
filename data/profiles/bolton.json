@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Bolton_(Trinity_Street)_railway_station,_Greater_Manchester_(geograph_5975456).jpg"
+    },
+    {
+      "year": "1988",
+      "path": "details/bolton.webp",
+      "caption": "Bolton’s replacement station buildings, across the road from the earlier entrance.",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bolton_station_buildings_1988_-_geograph.org.uk_-_821022.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Cross the road for the new station",
+    "paragraphs": [
+      "On 8 March 1987 the buildings on the main overbridge closed. Travellers who had learnt to look for their booking office above the tracks had to find a single-storey replacement alongside the road. A photograph taken the following summer catches the new arrangement while it was still unfamiliar.",
+      "Even the name had changed within living memory. British Rail had dropped Trinity Street on 6 May 1968. In the space of nineteen years Bolton passengers lost both the street name on the timetable and the familiar way in from that street."
+    ],
+    "page": 91
+  }
 }

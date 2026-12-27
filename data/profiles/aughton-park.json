@@ -25,6 +25,23 @@
       "author": "JakesoTrains",
       "licence": "CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Aughton_Park_Station_in_Spring_2025.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/aughton-park.webp",
+      "caption": "The platforms at Aughton Park.",
+      "author": "David Robinson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aughton_Park_Railway_Station_-_geograph.org.uk_-_5902916.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A second invitation to Aughton",
+    "paragraphs": [
+      "On 1 May 1907 Aughton Park appeared on a railway that already offered a stop called Town Green and Aughton. Travellers now needed to know which part of the district they wanted. The Ormskirk newspaper reported the new station the following day.",
+      "The six years before electric working reached Ormskirk are easy to overlook. The platforms were already in use by the time the electric service extended past Town Green. A passenger could experience the change of traction without changing the walk to the station."
+    ],
+    "page": 60
+  }
 }

@@ -25,6 +25,23 @@
       "author": "John S Turner",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Wellington_Road_bridge_opposite_Hillside_Station_-_geograph.org.uk_-_7398473.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/hillside.webp",
+      "caption": "The main station building at Hillside.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Main_building,_Hillside_Railway_Station_(geograph_2993494).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The word that disappeared from the timetable",
+    "paragraphs": [
+      "An LMS circular issued on the opening day in May 1926 gives the name Hillside Southport. The longer form also appears in the 1938 handbook. A passenger consulting Bradshaw would find the much shorter Hillside. Quick records both usages.",
+      "The difference says something about the readers. An official list covering the whole railway gained precision by placing Hillside in Southport. Someone following the coastal service down the column already had Ainsdale and Birkdale to tell them where they were."
+    ],
+    "page": 242
+  }
 }

@@ -184,7 +184,7 @@ class MigrationTests(unittest.TestCase):
             with closing(sqlite3.connect(root / 'atlas.sqlite')) as conn:
                 self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
                 for table, count in [('places', 105), ('profiles', 99), ('routes', 8),
-                                     ('events', sum(len(v) for v in DB.events.values())), ('photos', 184)]:
+                                     ('events', sum(len(v) for v in DB.events.values())), ('photos', 261)]:
                     self.assertEqual(conn.execute(f'SELECT count(*) FROM {table}').fetchone()[0], count)
             for name, c in DB.collections.items():
                 dest = root / name
@@ -205,9 +205,11 @@ class MigrationTests(unittest.TestCase):
                     for photo in p['photos']:
                         self.assertTrue((dest / photo['path']).is_file())
                         self.assertIn(photo['path'], page)
-                    if c.renderer == 'corridor':
-                        self.assertIn('Historic map coverage', page)
-                        self.assertTrue((dest / 'modern' / f'{key}.svg').is_file())
+                    self.assertIn('Historic map coverage', page)
+                    self.assertTrue((dest / 'modern' / f'{key}.svg').is_file())
+                    self.assertIn('id="archive"', page)
+                    self.assertIn('Stations.pdf#page=', page)
+                    self.assertEqual(page.count('class="enlarge"'),len(p['photos']))
             runs = json.loads((root / 'liverpool/electric.json').read_text())['runs']
             self.assertEqual(len(runs), 230)
 

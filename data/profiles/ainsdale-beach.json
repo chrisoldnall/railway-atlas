@@ -26,5 +26,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Coastal_Road_and_the_site_of_Ainsdale_Beach_station_-_geograph.org.uk_-_7908657.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Selling the seaside",
+    "paragraphs": [
+      "On 19 June 1901 a new destination appeared on the inland route. Seaside for Ainsdale put the attraction before the village. The older coastal railway already had a station called Ainsdale, and the newcomer needed to give visitors a reason to choose a different train.",
+      "The company put the place name first on New Year’s Day 1912 when the stop became Ainsdale Beach. Five years to the day later the station closed under wartime economies. The public service eventually returned in April 1919."
+    ],
+    "page": 46
+  }
 }

@@ -23,6 +23,23 @@
       "author": "DS Pugh",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Platforms_5,_4_and_3_at_Wigan_North_Western_-_geograph.org.uk_-_8396588.jpg"
+    },
+    {
+      "year": "2017",
+      "path": "details/wigan-north-western.webp",
+      "caption": "Looking across the tracks at Wigan North Western.",
+      "author": "Jaggery",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Across_Wigan_North_Western_railway_station_-_geograph.org.uk_-_5641079.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A hundred yards that changed the journey",
+    "paragraphs": [
+      "The first Wigan station lay in Chapel Lane. Quick puts the move on 31 October 1838 at about a hundred yards north. That is a modest distance on foot. For a train arriving from Parkside it was the difference between reaching the end of the branch and being able to carry on towards Preston.",
+      "The name North Western arrived much later, on 2 June 1924. An early photograph captioned simply Wigan can therefore show the present main-line site decades after the old terminus had gone."
+    ],
+    "page": 487
+  }
 }

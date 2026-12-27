@@ -25,6 +25,23 @@
       "author": "Foulger Rail Photos",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:777001_at_Aigburth_220324_(53604259901).jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/aigburth.webp",
+      "caption": "The cutting at Aigburth seen from the footbridge.",
+      "author": "John S Turner",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aigburth_station_from_the_footbridge_-_geograph.org.uk_-_3060526.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two names below the road",
+    "paragraphs": [
+      "For a passenger looking down from the road the railway is partly hidden. Its original name, Mersey Road, made the entrance the place to look for. The addition of Aigburth around 1879–80 reached beyond that one street to the district the railway wanted to serve.",
+      "The double name survived until the old passenger service finished in 1972. When electric trains returned in January 1978, the shorter Aigburth appeared. Seen together, the street entrance and the view from the footbridge explain why the road once mattered so much."
+    ],
+    "page": 46
+  }
 }

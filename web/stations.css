@@ -560,3 +560,24 @@ article sup a:hover {
   .jump {gap: 12px;}
   .jump .map {flex-basis:100%;text-align:center;}
 }
+
+.archive-story {
+  padding: 28px 0 30px;
+  border-bottom: 1px solid #cddad5;
+  scroll-margin-top: 16px;
+}
+.archive-story > small:first-child {
+  color: #006352;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: 12px;
+}
+.archive-story h2 {
+  margin: 10px 0 18px;
+  font-size: clamp(30px,4vw,42px);
+}
+.archive-story small {line-height: 1.6;}
+.archive-print {margin: 22px 0;}
+.archive-print .enlarge img {aspect-ratio:auto;max-height: 490px;}
+.archive-print figcaption {line-height:1.55;}
+.archive-print figcaption small {font-weight:400;}

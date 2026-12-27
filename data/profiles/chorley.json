@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Chorley_railway_station_Lancashire_(geograph_5975300).jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/chorley.webp",
+      "caption": "The road approach to Chorley station.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chorley_Rail_Station_-_geograph.org.uk_-_2786573.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A stop the public could not use",
+    "paragraphs": [
+      "On 24 January 1938 a new passenger platform came into use on the railway north of Chorley. It served the Royal Ordnance Factory. The opening arrangements specifically excluded the general public. A worker’s ticket could carry the factory name while an ordinary traveller going through the same district saw no corresponding opportunity to alight.",
+      "By 1951 a British Railways working timetable recorded the halt. The distinction between that staff document and the public book explains why a search confined to ordinary passenger tables can miss a whole stream of railway traffic."
+    ],
+    "page": 132
+  }
 }

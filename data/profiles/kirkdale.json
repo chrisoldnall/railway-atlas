@@ -25,6 +25,23 @@
       "author": "Southsea_Matt",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:508141,_Kirkdale,_December_5th_2022.jpg"
+    },
+    {
+      "year": "2020",
+      "path": "details/kirkdale.webp",
+      "caption": "The booking office partway across the footbridge at Kirkdale.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ticket_office_at_Kirkdale_railway_station.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A decision in January, a name in February",
+    "paragraphs": [
+      "The railway’s records contain two dates for the disappearance of Bootle Lane. A company document gives 11 January 1876. The published chronology gives 1 February for Kirkdale. Quick suggests the earlier entry may record the decision rather than the moment the public saw the new name.",
+      "The footbridge in the photographs gives a particularly good view of the present arrangement. From the booking office a passenger can choose a platform before descending to the tracks used by both northern branches."
+    ],
+    "page": 270
+  }
 }

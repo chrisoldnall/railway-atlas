@@ -25,6 +25,23 @@
       "author": "El Pollock",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Ticket_Office,_Rice_Lane_Railway_Station_(geograph_2995870).jpg"
+    },
+    {
+      "year": "2020",
+      "path": "details/rice-lane.webp",
+      "caption": "Looking south from the footbridge at Rice Lane.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Northern_Line_at_Rice_Lane_station_from_the_footbridge.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The day Preston Road disappeared",
+    "paragraphs": [
+      "On Monday 14 May 1984 the name Rice Lane entered the timetable in place of Preston Road. A passenger who had used the old name all their life could still follow the same railway towards Kirkby. The name Preston Road never meant that this was the train to Preston.",
+      "The neighbouring Walton station helps explain the distinction. The Ormskirk route and the Kirkby route run close together here. Street names are a much more reliable guide to the entrances than the distant towns they seem to promise."
+    ],
+    "page": 388
+  }
 }

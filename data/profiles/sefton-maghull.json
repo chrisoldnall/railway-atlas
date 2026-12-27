@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:The_Trans-Pennine_Trail_at_Maghull_-_geograph.org.uk_-_531080.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A trial run for the Grand National",
+    "paragraphs": [
+      "After the wartime closure the first returning passengers had a very particular destination. The railway handled race traffic in March 1919 before the full service resumed on 1 April. Anyone looking only at the April timetable would miss the first trains back.",
+      "Find the continuation towards Aintree on the survey. For the travelling public it was a rural route into Liverpool. For a race meeting it offered another way of bringing a large number of people to one place in a short time."
+    ],
+    "page": 409
+  }
 }

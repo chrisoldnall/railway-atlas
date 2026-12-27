@@ -25,6 +25,23 @@
       "author": "N Chadwick",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Train,_Platform_1,_Liverpool_South_Parkway_Station_-_geograph.org.uk_-_4944184.jpg"
+    },
+    {
+      "year": "2016",
+      "path": "details/liverpool-south-parkway.webp",
+      "caption": "Platforms 1 to 3 at Liverpool South Parkway.",
+      "author": "N Chadwick",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platforms_1,_2_%5E_3,_Liverpool_South_Parkway_Station_-_geograph.org.uk_-_4944193.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A Sunday change of station",
+    "paragraphs": [
+      "The date on the Merseyrail leaflet was Sunday 11 June 2006. Someone accustomed to joining a local train at Garston now had to learn a new approach to the railway. The reward was a connection to another set of lines without a separate journey through the city.",
+      "Try tracing a change of train rather than following the rails. The main line and Northern Line run at an angle. The important connection at South Parkway is the one made on foot between the two groups of platforms."
+    ],
+    "page": 286
+  }
 }

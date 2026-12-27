@@ -23,6 +23,23 @@
       "author": "The wub",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Lancaster_station_1_2025-06-16.jpg"
+    },
+    {
+      "year": "2010",
+      "path": "details/lancaster.webp",
+      "caption": "The canopy and tracks at Lancaster’s platform 3.",
+      "author": "Steve  Fareham",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_no._3_Lancaster_railway_station_-_geograph.org.uk_-_1883815.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Several Lancasters in one guide",
+    "paragraphs": [
+      "One of the earliest names a passenger might find in Bradshaw was Lancaster New Bailey. Later tables distinguished Castle from the Midland station down by the river. The London and North Western often dispensed with the extra word when the destination was obvious from the service being advertised.",
+      "That makes a useful exercise with an old timetable. Start with the stations on either side of Lancaster. They can tell you more about the building where a passenger would arrive than the heading printed over the column."
+    ],
+    "page": 274
+  }
 }

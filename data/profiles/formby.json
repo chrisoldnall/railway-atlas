@@ -25,6 +25,23 @@
       "author": "Foulger Rail Photos",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:507014_at_Formby_190324_(53598385778).jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/formby.webp",
+      "caption": "A Liverpool train approaching Formby.",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Liverpool_bound_train_pulls_into_Formby_station_-_geograph.org.uk_-_2383348.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The other Formby in the working timetable",
+    "paragraphs": [
+      "A railway employee looking through the LMS working timetable for 4 May 1942 could find a second Formby destination. The power station had its own arrangements for workmen’s trains, recorded between Formby and Altcar Rifle Range. Quick traces use by staff from at least 1917.",
+      "The passenger station and the power house had different jobs in the same electric service. One brought passengers onto the network. The other needed workers to reach the machinery that supplied the trains with electricity."
+    ],
+    "page": 198
+  }
 }

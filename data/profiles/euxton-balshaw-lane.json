@@ -23,6 +23,23 @@
       "author": "Kevin Waterhouse",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Euxton_Balshaw_Lane_Railway_Station_-_geograph.org.uk_-_8235425.jpg"
+    },
+    {
+      "year": "2014",
+      "path": "details/euxton-balshaw-lane.webp",
+      "caption": "Looking north at the reopened Euxton station.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Euxton_Railway_Station_(Looking_North)_-_geograph.org.uk_-_4248605.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The notice in the Wigan Examiner",
+    "paragraphs": [
+      "On 31 August 1895 the Wigan Examiner carried a railway notice about the change due the following Monday. The new stop at Balshaw Lane would replace Euxton. The two names describe successive arrangements on the main line, quite apart from the separate factory halt on the Bolton route.",
+      "That distinction is easy to lose when searching an archive by village. Start at the road bridge on the survey, then follow the railway south. It is the Wigan alignment that identifies the platforms in the 1964 photograph."
+    ],
+    "page": 65
+  }
 }

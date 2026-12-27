@@ -3,7 +3,7 @@
   "heading": "Currie returns to the timetable",
   "history": [
     "The Caledonian Railway opened Currie in February 1848. The station lay outside the village, across the valley from the later Balerno branch. The branch gave the district a second station on the Water of Leith route.",
-    "The main-line station closed in March 1951. British Rail returned to the site in October 1987 with a new name, Curriehill. By then development around the western edge of Edinburgh had changed the potential traffic for a suburban service."
+    "The station took the Curriehill name in 1874. The main-line stop closed in spring 1951. British Rail returned to the same site in October 1987 as new development changed the western edge of Edinburgh."
   ],
   "guide": "Look for the land between the railway and the settlement. The view across the fields helps explain the distance a passenger once had to walk.",
   "collection": "anglo-scottish",
@@ -23,6 +23,23 @@
       "author": "Jim Smillie",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Curriehill_Station_-_geograph.org.uk_-_8420343.jpg"
+    },
+    {
+      "year": "2017",
+      "path": "details/curriehill.webp",
+      "caption": "The footbridge at Curriehill.",
+      "author": "Anne Burgess",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Curriehill_Station_-_geograph.org.uk_-_5478634.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two Curries in one valley",
+    "paragraphs": [
+      "The main-line station began life as Currie. Quick dates the change to Curriehill to 1 May 1874, the year another Currie opened on the Balerno branch. Someone looking up an old address needs to ask which side of the valley the traveller meant.",
+      "The distinction survived the closure of the main-line stop in 1951. When trains began calling again on 5 October 1987, the name on the signs restored a distinction railway passengers had already been making for more than a century."
+    ],
+    "page": 154
+  }
 }

@@ -4,7 +4,7 @@
   "heading": "A halt between two Victorian stations",
   "history": [
     "The Lancashire and Yorkshire Railway opened Orrell Park Halt on 19 November 1906. The railway had run through the district for more than half a century. Inserting the platforms between Walton and Aintree meant local residents could use an established railway without first travelling to one of those older stops. [station walton aintree]",
-    "The timing coincided with electric working to Aintree. The new stop therefore began life in the period of short, frequent suburban journeys. British Rail later dropped Halt from the name. The older wording survives in written records and helps distinguish the opening of the stop from the construction of the line. [station aintree]"
+    "The timing coincided with electric working to Aintree. The new stop therefore began life in the period of short, frequent suburban journeys. The shorter form appeared in Bradshaw before nationalisation. The older wording survives in written records and helps distinguish the opening of the stop from the construction of the line. [station aintree]"
   ],
   "label": "In the service plan · 1911",
   "guide": "The contractor’s diagrams already include the route through Orrell Park to Town Green. An early electric passenger could travel beyond Aintree, but completing the journey to Ormskirk under electric power had to wait until 1913. [dk orm]",
@@ -25,6 +25,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Orrell_Park_railway_station,_Merseyside_(geograph_3266689).jpg"
+    },
+    {
+      "year": "2013",
+      "path": "details/orrell-park.webp",
+      "caption": "The station name on the platform at Orrell Park.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_sign,_Orrell_Park_railway_station_(geograph_3786904).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "When did the halt become a station?",
+    "paragraphs": [
+      "Quick puts the opening in November 1906 with a qualification. The first entry he found in Bradshaw appeared in December. The guide also preserves a much earlier limit for the disappearance of Halt than a reader might expect. It fell out of use between the 1925 and 1938 editions he consulted.",
+      "The modern sign is a small piece of evidence in its own right. The two words left on it preserve the name of the district while losing the railway’s original description of the facilities."
+    ],
+    "page": 351
+  }
 }

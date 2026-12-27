@@ -26,5 +26,13 @@
       "licence": "CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:777016_-_BDL.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The first winter at Gilbert’s Crossing",
+    "paragraphs": [
+      "Birkdale’s earliest days are preserved in the railway’s worries about money. On 13 November 1848 the directors discussed closing Birkdale and Hightown. Minutes from Boxing Day suggest a stopping place had already moved to Gilbert’s Crossing about a month before the meeting.",
+      "The precise first location is still uncertain. A question mark in the sequence matters here. The board minutes tell us a great deal about the decision to move a station and rather less about where the very first passenger stood."
+    ],
+    "page": 82
+  }
 }

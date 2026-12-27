@@ -25,6 +25,23 @@
       "author": "Jonathan Wilkins",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Train_shed_interior_-_geograph.org.uk_-_8323177.jpg"
+    },
+    {
+      "year": "1955",
+      "path": "details/southport.webp",
+      "caption": "Steam and crowds during the royal visit to Southport on 13 April 1955.",
+      "author": "George Craven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_visit_to_Southport_in_1955_(5)_-_geograph.org.uk_-_7286687.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A station with a street address",
+    "paragraphs": [
+      "The railway extended into Chapel Street on 5 August 1851. Its old Eastbank Street terminus had lasted only three years. Materials from the redundant station were soon being put to use further south at Crosby, where the railway was also moving its platforms.",
+      "The street name remained in the timetable until 5 May 1969. In the photographs from the royal visit of April 1955, the crowds are therefore standing at a station still officially distinguished by its town-centre address."
+    ],
+    "page": 424
+  }
 }

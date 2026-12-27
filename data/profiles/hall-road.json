@@ -25,6 +25,23 @@
       "author": "Rodhullandemu",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:View_north_from_Hall_Road_station_footbridge.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/hall-road.webp",
+      "caption": "The view along the platform at Hall Road.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Along_the_platform,_Hall_Road_Railway_Station_(geograph_2994488).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Six days after the first train",
+    "paragraphs": [
+      "The Lancashire and Yorkshire board minutes of 6 October 1874 record an opening on the first of the month. For more than a quarter of a century the coast railway had passed the site without a Hall Road station. Within another generation trains were routinely starting and finishing here.",
+      "In the 1911 diagram, follow a line that ends at Hall Road and then one that continues north. The short service gave the inner suburbs extra trains without sending every carriage all the way to Southport."
+    ],
+    "page": 226
+  }
 }

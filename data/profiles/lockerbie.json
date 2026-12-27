@@ -23,6 +23,23 @@
       "author": "M J Richardson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Lockerbie_Station_-_geograph.org.uk_-_7001429.jpg"
+    },
+    {
+      "year": "2015",
+      "path": "details/lockerbie.webp",
+      "caption": "The enclosed footbridge at Lockerbie.",
+      "author": "JThomas",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Footbridge,_Lockerbie_Railway_Station_-_geograph.org.uk_-_4688455.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The day the timetable stopped at Beattock",
+    "paragraphs": [
+      "Try making the journey north on 10 September 1847. At Lockerbie the railway was already carrying passengers along the valley, but the train could only take them as far as Beattock. The climb beyond still stood between the Caledonian and a through railway into central Scotland.",
+      "It changes the way the first platforms look in retrospect. Lockerbie spent its first months as a stop on a railway with a very definite northern limit. Within a year the same valley formed part of a cross-border route."
+    ],
+    "page": 292
+  }
 }

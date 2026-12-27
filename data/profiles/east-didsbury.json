@@ -23,6 +23,23 @@
       "author": "Southsea_Matt",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:185107_%26_185139,_East_Didsbury,_January_11th_2024.jpg"
+    },
+    {
+      "year": "1989",
+      "path": "details/east-didsbury.webp",
+      "caption": "The up-side station building at East Didsbury.",
+      "author": "Whatlep",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:East_Didsbury_station_-_up_side_building_-_geograph.org.uk_-_827088.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "What the evening paper called it",
+    "paragraphs": [
+      "When the Styal line opened in May 1909, the railway used East Didsbury and Parrs Wood. The Manchester Evening News could make do with Parrs Wood. The newspaper’s readers already knew where that was. The longer name helped a traveller choosing between the different railways serving Didsbury.",
+      "British Rail removed the extra words on 6 May 1974. The 1989 views belong to the period when the railway had the shorter name and the former Midland corridor had yet to return to passenger use as a tramway."
+    ],
+    "page": 176
+  }
 }

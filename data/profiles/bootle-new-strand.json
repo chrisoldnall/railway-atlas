@@ -25,6 +25,23 @@
       "author": "Rodhullandemu",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Bootle_New_Strand_station.jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/bootle-new-strand.webp",
+      "caption": "A platform view at Bootle New Strand.",
+      "author": "Raymond Knapman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bootle_New_Strand_station_platform_-_geograph.org.uk_-_2382973.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The station that closed during the Blitz",
+    "paragraphs": [
+      "Marsh Lane and Strand Road disappeared from passenger service on 19 May 1941 following enemy action. Quick records the reopening on 12 July 1943. For more than two years a railway through a busy part of Bootle lacked its usual passenger stop.",
+      "The words New Strand belong to the later shopping centre and arrived on the railway in 1967. Wartime photographs and reports must be sought under the older double name. The embankment south of the road is the feature that links both periods."
+    ],
+    "page": 92
+  }
 }

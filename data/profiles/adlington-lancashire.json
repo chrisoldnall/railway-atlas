@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Adlington_railway_station,_Lancashire_(geograph_5975278).jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/adlington-lancashire.webp",
+      "caption": "Electrification work at Adlington in August 2018.",
+      "author": "GRALISTAIR",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Adlington_Station_1.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Missing from Bradshaw",
+    "paragraphs": [
+      "The Bolton Free Press of 24 December 1841 announced that trains would call at Adlington. Two years later the station disappeared from Bradshaw after the August issue. It returned in January 1844. Quick records the gap without turning those missing months into an unquestioned physical closure.",
+      "There was also an Adlington in Cheshire. The county appeared alongside the Lancashire stop in Bradshaw in 1938–39. For anyone trying to follow an old ticket, Chorley and Blackrod on the neighbouring lines of the timetable are equally useful clues."
+    ],
+    "page": 45
+  }
 }

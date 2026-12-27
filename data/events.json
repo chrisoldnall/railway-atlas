@@ -39,7 +39,7 @@
       "layout": "through"
     },
     {
-      "date": "January 1861",
+      "date": "1861 · date uncertain",
       "name": "Agecroft Bridge",
       "note": "The station closed permanently.",
       "layout": "closed"
@@ -147,6 +147,18 @@
       "name": "Aintree",
       "note": "The railway recorded the electrical plant that supplied trains on this section.",
       "layout": "mixed"
+    },
+    {
+      "date": "August 1951",
+      "name": "Aintree Sefton Arms",
+      "note": "The railway used the name of the neighbouring inn.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1968",
+      "name": "Aintree",
+      "note": "The shorter name returned.",
+      "layout": "through"
     }
   ],
   "aintree-central": [
@@ -157,7 +169,7 @@
       "layout": "terminus"
     },
     {
-      "date": "1950",
+      "date": "Early 1950s",
       "name": "Aintree Central",
       "note": "The recorded name changed from Aintree Racecourse.",
       "layout": "through"
@@ -175,9 +187,9 @@
       "layout": "race"
     },
     {
-      "date": "March 1963",
+      "date": "26 March 1966",
       "name": "Aintree Central",
-      "note": "The final race traffic ended.",
+      "note": "Quick records two final race specials.",
       "layout": "closed"
     }
   ],
@@ -212,8 +224,14 @@
   "bank-hall": [
     {
       "date": "1850",
-      "name": "Bank Hall",
+      "name": "Bank Hall site",
       "note": "The Southport railway extended south through Bank Hall towards Sandhills.",
+      "layout": "passing"
+    },
+    {
+      "date": "July 1870",
+      "name": "Bank Hall",
+      "note": "The railway opened the passenger stop.",
       "layout": "through"
     },
     {
@@ -263,8 +281,20 @@
   "blackrod": [
     {
       "date": "February 1841",
-      "name": "Horwich Road",
-      "note": "The stop gave road access to Horwich.",
+      "name": "Horwich and Blackrod",
+      "note": "An opening fare list used both names. The inspection report cast doubt on whether the platforms were ready.",
+      "layout": "through"
+    },
+    {
+      "date": "1870",
+      "name": "Horwich Junction",
+      "note": "The name advertised the connection.",
+      "layout": "through"
+    },
+    {
+      "date": "1873",
+      "name": "Blackrod and Horwich Junction",
+      "note": "Blackrod returned to the name.",
       "layout": "through"
     },
     {
@@ -340,6 +370,18 @@
       "layout": "through"
     },
     {
+      "date": "1968",
+      "name": "Bolton",
+      "note": "British Rail dropped Trinity Street from the name.",
+      "layout": "through"
+    },
+    {
+      "date": "1987",
+      "name": "Bolton",
+      "note": "The overbridge buildings closed and the entrance moved.",
+      "layout": "through"
+    },
+    {
       "date": "2019",
       "name": "Bolton",
       "note": "Electric trains began using the route through Bolton to Preston.",
@@ -358,6 +400,18 @@
       "date": "1886",
       "name": "Marsh Lane & Strand Road",
       "note": "Replacement platforms south of the road.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1941",
+      "name": "Marsh Lane & Strand Road",
+      "note": "Wartime damage closed the station.",
+      "layout": "closed"
+    },
+    {
+      "date": "July 1943",
+      "name": "Marsh Lane & Strand Road",
+      "note": "Passenger calls resumed.",
       "layout": "through"
     },
     {
@@ -419,6 +473,12 @@
     }
   ],
   "burnage": [
+    {
+      "date": "28 April 1910",
+      "name": "Burnage",
+      "note": "A special train collected aviator Louis Paulhan before regular services began.",
+      "layout": "through"
+    },
     {
       "date": "1910",
       "name": "Burnage",
@@ -504,7 +564,7 @@
       "layout": "through"
     },
     {
-      "date": "January 1931",
+      "date": "1930–31 · disputed",
       "name": "Childwall",
       "note": "Passenger calls ended, leaving goods traffic.",
       "layout": "closed"
@@ -544,7 +604,7 @@
   ],
   "clifton": [
     {
-      "date": "June 1847",
+      "date": "Spring 1847",
       "name": "Clifton Junction",
       "note": "Four platforms served two railway alignments.",
       "layout": "junction"
@@ -596,14 +656,20 @@
       "layout": "through"
     },
     {
+      "date": "1877",
+      "name": "Cressington and Grassendale",
+      "note": "The second district appeared in the name.",
+      "layout": "through"
+    },
+    {
       "date": "1972",
-      "name": "Cressington",
+      "name": "Cressington and Grassendale",
       "note": "Passenger services ceased.",
       "layout": "closed"
     },
     {
       "date": "1977",
-      "name": "Cressington",
+      "name": "Cressington and Grassendale",
       "note": "Work included a footbridge and longer platforms.",
       "layout": "closed"
     },
@@ -622,29 +688,35 @@
       "layout": "through"
     },
     {
-      "date": "March 1951",
-      "name": "Currie",
+      "date": "May 1874",
+      "name": "Curriehill",
+      "note": "The main-line stop changed its name as the Balerno branch neared opening.",
+      "layout": "through"
+    },
+    {
+      "date": "Spring 1951",
+      "name": "Curriehill",
       "note": "The main-line station closed.",
       "layout": "closed"
     },
     {
       "date": "October 1987",
       "name": "Curriehill",
-      "note": "British Rail reopened the same site under a new name.",
+      "note": "British Rail restored the station on its former site.",
       "layout": "through"
     }
   ],
   "deansgate": [
     {
       "date": "July 1849",
-      "name": "Knot Mill and Deansgate",
+      "name": "Knott Mill",
       "note": "The new elevated station opened on the South Junction line.",
       "layout": "through"
     },
     {
-      "date": "Before 1971",
+      "date": "1882",
       "name": "Knott Mill and Deansgate",
-      "note": "The spelling changed to Knott Mill.",
+      "note": "The railway added Deansgate to the name.",
       "layout": "through"
     },
     {
@@ -776,9 +848,9 @@
       "layout": "through"
     },
     {
-      "date": "1841",
+      "date": "December 1838",
       "name": "Tunnel",
-      "note": "The first stop closed.",
+      "note": "The company announced withdrawal of the tunnel stop. Some later lists give 1841.",
       "layout": "closed"
     },
     {
@@ -939,8 +1011,14 @@
   "gatley": [
     {
       "date": "1909",
+      "name": "Gatley",
+      "note": "The new station opened on the Styal line.",
+      "layout": "through"
+    },
+    {
+      "date": "1911",
       "name": "Gatley for Cheadle",
-      "note": "The station advertised onward journeys by road to Cheadle.",
+      "note": "The railway advertised onward travel to Cheadle.",
       "layout": "through"
     },
     {
@@ -1110,7 +1188,7 @@
   ],
   "horwich-parkway": [
     {
-      "date": "July 1999",
+      "date": "1999 · date disputed",
       "name": "Horwich Parkway",
       "note": "New platforms served the stadium and Middlebrook development.",
       "layout": "through"
@@ -1266,7 +1344,7 @@
       "layout": "through"
     },
     {
-      "date": "Around 1855",
+      "date": "By 1849 in Bradshaw",
       "name": "Midcalder",
       "note": "The shorter name took over.",
       "layout": "through"
@@ -1321,14 +1399,14 @@
   "leyland": [
     {
       "date": "October 1838",
-      "name": "Golden Hill",
-      "note": "The North Union opened a two-platform stop.",
+      "name": "Golden Hill?",
+      "note": "An early newspaper used this name. Official railway use remains uncertain.",
       "layout": "through"
     },
     {
-      "date": "Later in 1838",
+      "date": "Early railway records",
       "name": "Leyland",
-      "note": "The name changed to Leyland.",
+      "note": "Leyland became the established name for the stop.",
       "layout": "through"
     },
     {
@@ -1356,6 +1434,12 @@
       "name": "Liverpool Central Low Level",
       "note": "The upper terminus closed. The lower railway remained.",
       "layout": "terminus"
+    },
+    {
+      "date": "July 1975",
+      "name": "Liverpool Central Low Level",
+      "note": "The underground terminus closed for construction of the Loop.",
+      "layout": "closed"
     },
     {
       "date": "1977",
@@ -1675,7 +1759,7 @@
       "layout": "through"
     },
     {
-      "date": "30 October 1977",
+      "date": "1977–78 · disputed",
       "name": "Moorfields",
       "note": "The deeper Wirral Line platform opened on the one-way Loop. A passage connects the levels.",
       "layout": "levels"
@@ -1703,7 +1787,7 @@
   ],
   "mossbridge": [
     {
-      "date": "1886",
+      "date": "1884 or 1886",
       "name": "Barton & Halsall",
       "note": "The earliest name in this chronology.",
       "layout": "through"
@@ -1728,6 +1812,18 @@
     }
   ],
   "old-roan": [
+    {
+      "date": "May 1907",
+      "name": "Old Roan Halt",
+      "note": "The original halt opened.",
+      "layout": "through"
+    },
+    {
+      "date": "October 1909",
+      "name": "Old Roan Halt",
+      "note": "The halt closed.",
+      "layout": "closed"
+    },
     {
       "date": "February 1936",
       "name": "Old Roan",
@@ -1775,7 +1871,7 @@
       "layout": "through"
     },
     {
-      "date": "British Rail era",
+      "date": "Between 1925 and 1938",
       "name": "Orrell Park",
       "note": "The railway dropped Halt from the station name.",
       "layout": "through"
@@ -1783,9 +1879,15 @@
   ],
   "oxenholme-lake-district": [
     {
-      "date": "July 1847",
+      "date": "September 1846",
       "name": "Kendal Junction",
-      "note": "Passengers changed here for the branch to Kendal and Windermere.",
+      "note": "The main-line stop opened before its branch was ready.",
+      "layout": "through"
+    },
+    {
+      "date": "1847",
+      "name": "Kendal Junction",
+      "note": "The Windermere branch brought passengers through Kendal.",
       "layout": "junction"
     },
     {
@@ -1795,9 +1897,9 @@
       "layout": "junction"
     },
     {
-      "date": "1988",
+      "date": "From 1987",
       "name": "Oxenholme Lake District",
-      "note": "British Rail added the Lake District destination.",
+      "note": "The branch timetable and index added Lake District before the main table.",
       "layout": "junction"
     }
   ],
@@ -1829,7 +1931,7 @@
   ],
   "pendleton-bridge": [
     {
-      "date": "September 1843",
+      "date": "By October 1839",
       "name": "Pendleton Bridge",
       "note": "The canal ran directly behind the southbound platform.",
       "layout": "through"
@@ -1942,8 +2044,18 @@
   "sandhills": [
     {
       "date": "1854",
-      "name": "Sandhills",
+      "name": "Liverpool North Docks",
       "note": "North of Sandhills Lane. Liverpool North Docks was another early name.",
+      "latlon": [
+        53.43093,
+        -2.9916
+      ],
+      "layout": "through"
+    },
+    {
+      "date": "1857",
+      "name": "Sandhills",
+      "note": "The Sandhills name appeared in the timetable.",
       "latlon": [
         53.43093,
         -2.9916
@@ -2014,12 +2126,20 @@
       "date": "January 1853",
       "name": "Slateford",
       "note": "The Edinburgh approach led to Lothian Road.",
-      "layout": "through"
+      "layout": "through",
+      "latlon": null
     },
     {
       "date": "1870",
       "name": "Slateford",
       "note": "Trains served the new Princes Street terminus.",
+      "layout": "through",
+      "latlon": null
+    },
+    {
+      "date": "1871",
+      "name": "Slateford",
+      "note": "The station moved slightly east.",
       "layout": "through"
     },
     {
@@ -2107,7 +2227,7 @@
   ],
   "standish": [
     {
-      "date": "October 1838",
+      "date": "Late 1838",
       "name": "Standish Lane",
       "note": "The station opened on the North Union Railway.",
       "layout": "through"
@@ -2157,9 +2277,15 @@
       "layout": "through"
     },
     {
+      "date": "May 1975",
+      "name": "Town Green",
+      "note": "The Aughton suffix disappeared.",
+      "layout": "through"
+    },
+    {
       "date": "1994",
       "name": "Town Green",
-      "note": "Resignalling removed the local box. The atlas uses the present-day station name here.",
+      "note": "Resignalling removed the local signal box.",
       "layout": "through"
     }
   ],
@@ -2168,6 +2294,18 @@
       "date": "April 1849",
       "name": "Walton Junction",
       "note": "The station opened on the Ormskirk railway.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1973",
+      "name": "Walton",
+      "note": "The Junction suffix disappeared.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1984",
+      "name": "Walton Merseyside",
+      "note": "The timetable added a geographical qualifier.",
       "layout": "through"
     },
     {
@@ -2191,6 +2329,18 @@
       "layout": "through"
     },
     {
+      "date": "Winter 1929–30",
+      "name": "Warbreck Halt",
+      "note": "The first winter interruption.",
+      "layout": "closed"
+    },
+    {
+      "date": "25 May 1931",
+      "name": "Warbreck Halt",
+      "note": "Trains returned after the second winter closure.",
+      "layout": "through"
+    },
+    {
       "date": "November 1960",
       "name": "Warbreck",
       "note": "Passenger services ended. Tracks remained in use afterwards.",
@@ -2208,12 +2358,20 @@
       "date": "July 1848",
       "name": "Waterloo",
       "note": "The first trains from Southport terminated here.",
-      "layout": "terminus"
+      "layout": "terminus",
+      "latlon": null
     },
     {
       "date": "1850",
       "name": "Waterloo",
       "note": "The extension to Liverpool made Waterloo a through station.",
+      "layout": "through",
+      "latlon": null
+    },
+    {
+      "date": "July 1881",
+      "name": "Waterloo",
+      "note": "The platforms moved south of South Road as the crossing gave way to a bridge.",
       "layout": "through"
     },
     {
@@ -2287,8 +2445,14 @@
   "woodvale": [
     {
       "date": "1884",
-      "name": "Woodvale",
+      "name": "Woodville and Ainsdale",
       "note": "The new extension reached Woodvale.",
+      "layout": "through"
+    },
+    {
+      "date": "May 1898",
+      "name": "Woodvale",
+      "note": "The station acquired the shorter name.",
       "layout": "through"
     },
     {

@@ -25,6 +25,23 @@
       "author": "Gary Rogers",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Town_Green_railway_station,_Middlewood_Road,_Aughton_-_geograph.org.uk_-_5372451.jpg"
+    },
+    {
+      "year": "2016",
+      "path": "details/town-green.webp",
+      "caption": "The railway in Aughton at Town Green.",
+      "author": "Peter McDermott",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aughton_-_geograph.org.uk_-_5129442.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Eighty-six years of Aughton",
+    "paragraphs": [
+      "Town Green acquired the words and Aughton on 1 June 1889. The longer name survived the opening of Aughton Park further along the same railway in 1907. For decades the public timetable therefore offered two different ways of travelling to Aughton.",
+      "The wording finally reverted on 5 May 1975. An old ticket bearing the village name may still belong to Town Green, even if the passenger travelled long after the second station opened."
+    ],
+    "page": 454
+  }
 }

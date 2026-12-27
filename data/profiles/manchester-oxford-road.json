@@ -23,6 +23,23 @@
       "author": "Mtaylor848",
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Manchester_Oxford_Road_railway_station_(23rd_June_2026)_001.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/manchester-oxford-road.webp",
+      "caption": "The viaduct carrying trains west from Oxford Road towards Deansgate.",
+      "author": "Stephen Craven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oxford_Road_station_-_viaduct_to_Deansgate_-_geograph.org.uk_-_5724012.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A separate railway for an exhibition",
+    "paragraphs": [
+      "Manchester expected such a crush for the Art Treasures Exhibition in 1857 that the railway made special arrangements at Oxford Road. The Manchester Courier described work to provide a separate departure point for shuttle trains. Ordinary services needed to continue while visitors were being moved in large numbers.",
+      "Look west towards Deansgate in the photographs. The same narrow elevated approach had to accommodate both kinds of traffic. The difficulty of finding room on a viaduct was already apparent a century before the timber station roof arrived."
+    ],
+    "page": 306
+  }
 }

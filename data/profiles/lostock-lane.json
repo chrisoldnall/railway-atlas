@@ -16,5 +16,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Lostock_Lane_Bridge_-_geograph.org.uk_-_2042339.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The station that vanished from a book",
+    "paragraphs": [
+      "The September 1852 Bradshaw replaced Lostock Lane with Lostock Junction. It would be easy to conclude that the railway had renamed the station. A company distance diagram from 1851 puts the Lane stop well to the west of the junction, on the way to Horwich.",
+      "Lostock Lane appeared again in Bradshaw in February 1856. The diagram is the deciding piece of evidence here. Two names that took turns in the printed guide belonged to two different places on the ground."
+    ],
+    "page": 298
+  }
 }

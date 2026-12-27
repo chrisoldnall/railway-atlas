@@ -2,7 +2,7 @@
   "source": "Farnworth_railway_station",
   "heading": "The tunnel that gave a station its name",
   "history": [
-    "The first stop here opened as Tunnel on 29 May 1838. It closed in 1841 and returned as Halshaw Moor in September 1845. Farnworth gradually made its way onto the signs, becoming the short form in 1974.",
+    "The first stop here opened as Tunnel on 29 May 1838. It closed soon afterwards and returned as Halshaw Moor in September 1845. Farnworth gradually made its way onto the signs, becoming the short form in 1974.",
     "Two separate bores eventually carried the tracks beneath the hill. In 2015 engineers enlarged the older tunnel to take both lines and the overhead wires. Bringing the tracks together required changes to the platforms and their approaches."
   ],
   "guide": "Follow the tracks towards the tunnel mouth. The difference between the 1989 and 2018 views records the effect of the engineering work above ground.",
@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Farnworth_railway_station,_Greater_Manchester_(geograph_5975433).jpg"
+    },
+    {
+      "year": "2008",
+      "path": "details/farnworth.webp",
+      "caption": "The separate tunnel mouths seen from Farnworth station before rebuilding.",
+      "author": "Parrot of Doom",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Farnworth_tunnels.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The notice at the tunnel mouth",
+    "paragraphs": [
+      "A company notice in the Manchester Times in November 1838 announced that the stop at the north end of the tunnel would be given up from 1 December. This is earlier than the 1841 date in some station lists. The geographical description is unusually helpful because the name varied so much.",
+      "In September 1845 a notice listed only three additional calls, two in one direction and one in the other. By late October the Bolton Chronicle carried a much longer list. Reopening was a process passengers could watch gathering pace."
+    ],
+    "page": 190
+  }
 }

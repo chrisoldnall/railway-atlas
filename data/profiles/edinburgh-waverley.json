@@ -23,6 +23,23 @@
       "author": "瑞丽江的河水",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Waverley_railway_station_-_aerial_-_2025-04-19_01.jpg"
+    },
+    {
+      "year": "2010",
+      "path": "details/edinburgh-waverley.webp",
+      "caption": "The footbridge connecting platforms 10 and 11 at Waverley.",
+      "author": "Christine Johnstone",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Footbridge_between_platforms_11_and_10,_Edinburgh_Waverley_station_-_geograph.org.uk_-_1684814.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Which Edinburgh did the ticket mean?",
+    "paragraphs": [
+      "Take a passenger looking up a train to North Leith in Bradshaw’s 1871 guide. The departure point could still appear as Waverley Canal Street. A Glasgow passenger using another table might already be accustomed to the single name Waverley. Railway paperwork also used North Bridge, Waverley Bridge and even Waverley Street.",
+      "The old names give us a way to read the station. Each points towards a different approach to the valley. A single booking hall and a set of numbered platforms eventually made those distinctions less important to travellers."
+    ],
+    "page": 180
+  }
 }

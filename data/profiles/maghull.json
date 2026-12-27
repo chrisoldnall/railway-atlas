@@ -25,6 +25,23 @@
       "author": "Southsea_Matt",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:508120,_Maghull,_December_5th_2022.jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/maghull.webp",
+      "caption": "The Liverpool platform at Maghull.",
+      "author": "Sweetie candykim",
+      "licence": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Maghull_Station_Liverpool_platform_towards_Liverpool_2.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two Maghulls, a century apart",
+    "paragraphs": [
+      "The Southport Visiter reported the opening of the Ormskirk route in April 1849. The timetable then offered one Maghull. A passenger looking for another Maghull in late Victorian material will find Sefton and Maghull on the competing route to Lord Street.",
+      "Maghull North is a much later neighbour on the original alignment. The way to distinguish the two is to follow the train beyond the station. A service continuing towards Town Green belongs to the Ormskirk railway."
+    ],
+    "page": 304
+  }
 }

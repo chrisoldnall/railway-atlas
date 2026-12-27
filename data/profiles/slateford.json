@@ -23,6 +23,23 @@
       "author": "Richard Webb",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Entrance,_Slateford_Station_-_geograph.org.uk_-_7386711.jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/slateford.webp",
+      "caption": "The footbridge at Slateford, looking across the railway.",
+      "author": "kim traynor",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Slateford_Station_-_geograph.org.uk_-_2601277.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The station moved east",
+    "paragraphs": [
+      "The Caledonian’s new Slateford station opened on New Year’s Day 1853, two miles out from Lothian Road. A small but significant entry in Quick’s register places a move a little further east in 1871. The written evidence gives a direction without fixing the ends of the old platforms.",
+      "That is why the earliest site has no precise pin here. The road crossings and the alignment on the survey give a reliable frame for exploring the later station. Projecting its footprint back onto opening day would hide the move."
+    ],
+    "page": 419
+  }
 }

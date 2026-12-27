@@ -23,6 +23,23 @@
       "author": "Richard Sutcliffe",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Preston_railway_station_-_geograph.org.uk_-_5202515.jpg"
+    },
+    {
+      "year": "1977",
+      "path": "details/preston.webp",
+      "caption": "The station frontage and forecourt at Preston.",
+      "author": "Richard Sutcliffe",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Preston_Railway_Station,_1977_-_geograph.org.uk_-_6760181.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The 1899 passenger’s Preston",
+    "paragraphs": [
+      "Look up a Longridge train in the Lancashire and Yorkshire Railway’s 1899 timetable and the point of departure is Preston Fishergate. Turn to another service in the same book and the station can shrink to a single word. The London and North Western generally preferred plain Preston too.",
+      "Fishergate takes you to the town entrance. East Lancashire, the description attached to the 1953 photograph, takes you to one particular part of the railway behind it. These two ways of naming a station help locate a journey inside a very large building."
+    ],
+    "page": 377
+  }
 }

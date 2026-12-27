@@ -25,6 +25,23 @@
       "author": "Rodhullandemu",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Bootle_Oriel_Road_station_2020.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/bootle-oriel-road.webp",
+      "caption": "The platforms at Bootle Oriel Road.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wild_platforms,_Bootle_Oriel_Road_Railway_Station_(geograph_2995655).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "One station in place of two",
+    "paragraphs": [
+      "The station that opened on 1 May 1876 stood between two earlier stopping places. Quick identifies it as a replacement for the old Bootle and for Millers Bridge. A passenger who had used either now had to learn the route to a new entrance.",
+      "The name Oriel Road came much later. The railway record for 2 June 1924 ties the new wording to a particular street. That detail is especially useful in a town where several companies had offered a journey to somewhere called Bootle."
+    ],
+    "page": 93
+  }
 }

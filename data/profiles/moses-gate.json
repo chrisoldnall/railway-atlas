@@ -23,6 +23,23 @@
       "author": "MatthewHoobin",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Moses_Gate_railway_station_in_Farnworth,_Bolton,_Greater_Manchester,_England,_UK,_on_30_September_2022_(03).jpg"
+    },
+    {
+      "year": "2015",
+      "path": "details/moses-gate.webp",
+      "caption": "Work beside the line at Moses Gate.",
+      "author": "Bill Boaden",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Improvement_works_at_Moses_Gate_railway_station_-_geograph.org.uk_-_4654434.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Looking for Farnworth at Moses Gate",
+    "paragraphs": [
+      "For a short period in the 1840s, a search for Farnworth can lead to Moses Gate. Quick places the use of the name here around 1843–47. Meanwhile the stop near the tunnel was known by several descriptions, including Halshaw Moor.",
+      "A modern index makes these look like two unambiguous entries. A contemporary passenger had the river valley, the tunnel and the order of stops to help. Follow the tracks towards Manchester and the separation between the two sites becomes much easier to understand."
+    ],
+    "page": 325
+  }
 }

@@ -23,6 +23,23 @@
       "author": "Kevin Waterhouse",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Heald_Green_railway_station_-_geograph.org.uk_-_7754990.jpg"
+    },
+    {
+      "year": "2021",
+      "path": "details/heald-green.webp",
+      "caption": "The street entrance at Heald Green.",
+      "author": "Benjamin Shaw",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heald_Green_Station_entrance_-_geograph.org.uk_-_6721277.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The last common stretch",
+    "paragraphs": [
+      "The Manchester Evening News covered the opening of the Styal line in May 1909. A southbound passenger at Heald Green then had one railway to follow towards Wilmslow. Eighty-four years later the station became a useful place to watch two different journeys begin to diverge.",
+      "Trace the approaching tracks on the map before looking at the airport branch. The two services share the platforms and the line through the suburb. It is the direction taken beyond the station that determines whether the next stage ends at an airport terminal."
+    ],
+    "page": 234
+  }
 }

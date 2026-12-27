@@ -25,6 +25,23 @@
       "author": "Rodhullandemu",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Cressington_Station_2017-1.jpg"
+    },
+    {
+      "year": "2016",
+      "path": "details/cressington.webp",
+      "caption": "The eastbound platform at Cressington.",
+      "author": "John S Turner",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eastbound_platform_on_Cressington_station_-_geograph.org.uk_-_5243231.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Who could use the first trains?",
+    "paragraphs": [
+      "The date a railway passed through a cutting, the date its trains first stopped there and the first public service can be years apart. Quick records use outside the public timetable in April 1872 and gives 1 March 1873 for the public opening, drawing on Great Northern records.",
+      "By 1877 the longer name Cressington and Grassendale advertised two districts. It lasted until closure in 1972. The 1978 electric service restored the station with the shorter name that passengers see today."
+    ],
+    "page": 148
+  }
 }

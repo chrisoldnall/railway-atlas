@@ -23,6 +23,23 @@
       "author": "User:Hassocks5489",
       "licence": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Manchester_Piccadilly_Railway_Station_(April_2024)_(1).jpg"
+    },
+    {
+      "year": "2005",
+      "path": "details/manchester-piccadilly.webp",
+      "caption": "The approach to Piccadilly in April 2005.",
+      "author": "Tagishsimon",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_Piccadilly_station_approach_-_April_11_2005.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Three names for the end of the journey",
+    "paragraphs": [
+      "A traveller arriving in May 1842 might know the Manchester terminus as Store Street or Bank Top. Bradshaw began using London Road in 1844, yet a London and North Western company timetable could still describe it simply as Manchester in 1852.",
+      "The through railway alongside the shed added a further complication. A passenger could reach London Road from the west without ever using its imposing terminal frontage. British Rail settled on Piccadilly on 12 September 1960, while the physical distinction between the two kinds of arrival remains."
+    ],
+    "page": 306
+  }
 }

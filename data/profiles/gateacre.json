@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Transpennine_Trail_at_Gateacre_-_geograph.org.uk_-_40338.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "How long did Woolton survive?",
+    "paragraphs": [
+      "The 1887 junction diagram gave Gateacre and Woolton equal billing. In the Midland timetable of 1894 the wording suggested Gateacre was the place to alight for Woolton. The LMS was still offering that advice in 1930.",
+      "The national guide dropped the reference around 1938–39, but a railway handbook retained it as late as 1956. The apparent date of a change therefore depends on whether we follow the passenger’s timetable or the railway’s own reference book."
+    ],
+    "page": 204
+  }
 }

@@ -25,6 +25,23 @@
       "author": "Bungle",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:West_Derby_railway_station_from_walkway_July_2024.jpg"
+    },
+    {
+      "year": "2017",
+      "path": "details/west-derby.webp",
+      "caption": "Looking south from the western access ramp at West Derby.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Derby_station_platform.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The work that survived the last passenger",
+    "paragraphs": [
+      "The Liverpool Daily Post advertised the December 1879 opening just two days beforehand. Eighty years later West Derby still appeared in the passenger service that ended on 7 November 1960. The goods facilities had a different closing date, nearly four years later.",
+      "Follow the ramp in the photograph towards the former track bed. The levels are a useful clue to how people reached the railway from the streets above. The survey shows why a station handling goods also needed space beyond the two passenger faces."
+    ],
+    "page": 478
+  }
 }

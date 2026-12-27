@@ -23,6 +23,23 @@
       "author": "Gerald England",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Burnage_Station_-_geograph.org.uk_-_6169660.jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/burnage.webp",
+      "caption": "The approach to Burnage station.",
+      "author": "Stephen Armstrong",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Burnage_Station_Entrance_-_geograph.org.uk_-_4305849.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The aviator who arrived before the station opened",
+    "paragraphs": [
+      "On 28 April 1910 the French pilot Louis Paulhan completed his prize-winning flight from London to Manchester. He had broken the journey overnight at Lichfield. For the last part of his arrival in Manchester he used a more familiar form of transport. A special train took him away from Burnage.",
+      "Ordinary passengers had to wait until 1 July. Quick records the April working separately, a delightful example of how a station could handle an extraordinary passenger months before it had a place in the public service."
+    ],
+    "page": 110
+  }
 }

@@ -23,6 +23,23 @@
       "author": "N Chadwick",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Ardwick_Station_-_geograph.org.uk_-_7400991.jpg"
+    },
+    {
+      "year": "2014",
+      "path": "details/ardwick.webp",
+      "caption": "Ardwick’s entrance from the street.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ardwick_railway_station_entrance,_Manchester_-_geograph.org.uk_-_4247105.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A fare table and two Ardwick stations",
+    "paragraphs": [
+      "A notice dated 10 November 1842 gave fares to and from Ardwick for travel from the 20th. Quick uses it to establish that passengers could use the station by then. But he also lists Ardwick separately under the London and North Western Railway.",
+      "Look east from Piccadilly and the puzzle becomes clear. Two companies approached Manchester side by side before their lines separated. A search for an old journey needs the name of the railway as well as the station, particularly here beside the fork."
+    ],
+    "page": 54
+  }
 }

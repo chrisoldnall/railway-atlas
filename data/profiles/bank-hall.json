@@ -1,6 +1,6 @@
 {
-  "year": "1850",
-  "summary": "Bank Hall belongs to the extension that brought the coastal railway south from Waterloo into Liverpool. It is the first stop after Sandhills on the Southport branch. Trains for Ormskirk and Headbolt Lane take the other route.",
+  "year": "1870",
+  "summary": "Bank Hall opened in 1870 on the railway that had extended south from Waterloo twenty years earlier. It is the first stop after Sandhills on the Southport branch.",
   "heading": "Power for the approach to Exchange",
   "history": [
     "The Liverpool, Crosby and Southport Railway reached the northern approaches to Liverpool in 1850. Bank Hall served the last stretch of that extension before the junction at Sandhills. Travellers on the inland railway reached the same destination at Exchange without coming through Bank Hall. [station coast]",
@@ -25,6 +25,23 @@
       "author": "The Basingstoker",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:General_Railway_Pictures_2019_142.jpg"
+    },
+    {
+      "year": "2019",
+      "path": "details/bank-hall.webp",
+      "caption": "The view across Bankhall Street towards the station.",
+      "author": "Rodhullandemu",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bank_Hall_ticket_office_2.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Twenty years of trains before a station",
+    "paragraphs": [
+      "The railway arrived in the district in 1850. Quick dates the opening of Bank Hall itself to 1 July 1870, citing a contemporary Liverpool report. That leaves twenty years during which a passenger could travel along this stretch without having a Bank Hall stop in the timetable.",
+      "A Lancashire and Yorkshire ticket recorded in the chronology carries the longer form Bank Hall Street. Look at the street entrance in the photograph and the extra word feels practical. It told a passenger where to find a way down to the line."
+    ],
+    "page": 66
+  }
 }

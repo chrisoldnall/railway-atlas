@@ -46,8 +46,9 @@ PHOTO_FIELDS = ('year', 'path', 'caption', 'author', 'licence', 'url')
 CONTEXT = {'id', 'time', 'index', 'kind', 'via', 'shared', 'intermediate', 'archive'}
 
 
-def pictures(profile):
-    return [[photo[k] for k in PHOTO_FIELDS] for photo in profile['photos']]
+def pictures(profile, *, detail=None):
+    return [[photo[k] for k in PHOTO_FIELDS] for photo in profile['photos']
+            if detail is None or (photo.get('role') == 'detail') == detail]
 
 
 @dataclass

@@ -23,6 +23,23 @@
       "author": "Anne Burgess",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Haymarket_Station_-_geograph.org.uk_-_8213755.jpg"
+    },
+    {
+      "year": "2010",
+      "path": "details/haymarket.webp",
+      "caption": "The approach to Haymarket before the new concourse.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Haymarket_Station_(geograph_1897216).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A railway built for one day",
+    "paragraphs": [
+      "On 25 August 1881 Edinburgh hosted a Royal Volunteer Review. Getting large bodies of troops off trains at Haymarket would have tied up the Glasgow line. An extra line alongside it allowed soldiers to leave their trains away from the ordinary traffic.",
+      "There is a lovely distinction in the records between the station in the public timetable and the railway available on special occasions. In September 1905 another review brought passengers into the goods station on two consecutive days."
+    ],
+    "page": 180
+  }
 }

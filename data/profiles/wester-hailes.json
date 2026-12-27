@@ -23,6 +23,23 @@
       "author": "JThomas",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Exit_from_Wester_Hailes_Railway_Station_-_geograph.org.uk_-_6974395.jpg"
+    },
+    {
+      "year": "2014",
+      "path": "details/wester-hailes.webp",
+      "caption": "The passenger route down to the platforms at Wester Hailes.",
+      "author": "Nigel Thompson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wester_Hailes_railway_station,_Edinburgh_(geograph_3940424).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two new stations on one Monday",
+    "paragraphs": [
+      "On Monday 11 May 1987 British Rail began serving Wester Hailes. On the same day it opened Salford Crescent at the other end of this atlas journey. One was a local stop on a railway already running through a residential district. The other became an interchange on the approaches to Manchester.",
+      "The comparison is especially revealing on the survey. At Wester Hailes the older railway supplies the alignment. What a nineteenth-century surveyor could not have shown was the population which would eventually make a station here worthwhile."
+    ],
+    "page": 480
+  }
 }

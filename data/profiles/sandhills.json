@@ -25,6 +25,23 @@
       "author": "Foulger Rail Photos",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:777018_at_Sandhills_190324_(53598386533).jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/sandhills.webp",
+      "caption": "Looking along platform 1 at Sandhills.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Along_Platform_1,_Sandhills_Railway_Station_(geograph_2996002).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "What became of North Docks?",
+    "paragraphs": [
+      "An entry in the railway records dated 4 July 1854 says the station had opened. The name a traveller would have looked for was Liverpool North Docks. Sandhills appeared in the timetable in 1857, but the earlier description stayed useful long after the change.",
+      "The Lancashire and Yorkshire timetable of 1899 and the LMS book of 1930 both directed passengers to Sandhills for North Docks. By then the platforms had moved across Sandhills Lane. The destination survived both a change of name and a move."
+    ],
+    "page": 404
+  }
 }

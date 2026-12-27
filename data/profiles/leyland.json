@@ -1,8 +1,8 @@
 {
   "source": "Leyland_railway_station",
-  "heading": "A short life as Golden Hill",
+  "heading": "A stop between Wigan and Preston",
   "history": [
-    "Passengers on the North Union Railway on 31 October 1838 would have found Golden Hill in the list of stops between Wigan and Preston. Before the year ended the company had changed the name to Leyland, identifying the town served by the station.",
+    "When the North Union Railway opened through Leyland on 31 October 1838, a newspaper account associated the new stop with Golden Hill. Railway records are less clear about its original name.",
     "The two-platform railway grew into a four-track main line. With separate fast and slow roads, a local train for Manchester could use the slow line while a London express overtook it. The station gained a new ticket office in 2014."
   ],
   "guide": "The photographer recorded the formation of the 11.15 from Blackpool North in 1983. Three diesel cars, M51783, M59683 and M51792, were working to Manchester Victoria.",
@@ -23,6 +23,23 @@
       "author": "David Dixon",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Leyland_Railway_Station_-_geograph.org.uk_-_6991892.jpg"
+    },
+    {
+      "year": "2002",
+      "path": "details/leyland.webp",
+      "caption": "Looking south from Leyland towards Wigan and Crewe.",
+      "author": "Ben Brooksbank",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Leyland_station_geograph-3750022-by-Ben-Brooksbank.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Was it really Golden Hill?",
+    "paragraphs": [
+      "A contemporary newspaper used Goldenhill for the new stop. Quick could find no corresponding confirmation in railway records. The difference matters here because an opening report might describe the spot where passengers got off without reproducing the exact wording on a company notice.",
+      "The firm date is 31 October 1838. The Preston Chronicle reported the opening that week. Golden Hill deserves a place in the story, with a question mark over whether passengers ever saw it as an official station name."
+    ],
+    "page": 282
+  }
 }

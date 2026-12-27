@@ -1,10 +1,10 @@
 {
   "year": "1879",
-  "summary": "Passenger services ended here in 1931, long before the last trains to Gateacre. Goods traffic had begun in 1882. The two dates help explain why a railway can remain on a map after a station disappears from passenger timetables.",
+  "summary": "Passenger services ended here around 1930–31, long before the last trains to Gateacre. Goods traffic had begun in 1882. The two dates help explain why a railway can remain on a map after a station disappears from passenger timetables.",
   "heading": "A station half a mile from its village",
   "history": [
     "The Cheshire Lines Committee built the station on an embankment about half a mile east of Childwall village. On 1 December 1879 a passenger could travel as far as Walton on the Hill. Work was still under way on tunnels down to Huskisson, where freight would eventually provide much of the traffic. [child north]",
-    "The station stopped taking passengers on 1 January 1931. Goods facilities continued until August 1943, and trains serving other stations could still pass the site. Today the path at Well Lane makes it possible to follow the embankment without seeing the village that gave the stop its name. [station child]"
+    "The station stopped taking passengers around 1930–31. Goods facilities continued until August 1943, and trains serving other stations could still pass the site. Today the path at Well Lane makes it possible to follow the embankment without seeing the village that gave the stop its name. [station child]"
   ],
   "label": "December 1895 timetable",
   "guide": "The timetable reproduced by Disused Stations lists ten up and eight down departures on Mondays to Saturdays. The imbalance is a useful warning against simply doubling the departures in one direction to estimate the daily service. [child]",
@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Loop_Line_at_Well_Lane%2C_Childwall_%282%29.JPG"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The long wait after breakfast",
+    "paragraphs": [
+      "On a weekday in July 1922 the 08.34 departure took passengers to Liverpool Central. Anyone missing it had a considerable wait. The next train in that direction left at 13.05 and its destination was Manchester Central. The timetable reproduced by Disused Stations gives the evening a much denser pattern.",
+      "The end is disputed too. A Cheshire Lines letter cited by Quick places passenger closure in September 1930. The station history gives January 1931. Either way the goods facilities outlasted the passenger service by more than a decade."
+    ],
+    "page": 131
+  }
 }

@@ -2,7 +2,7 @@
   "source": "Kingsknowe_railway_station",
   "heading": "Two closures at the crossing",
   "history": [
-    "The Caledonian opened King’s Knowe or Slateford in 1848. The double name helped travellers find a stop serving both places. When Slateford gained its own station in 1853 the older stop lost that part of its name.",
+    "The Caledonian opened King’s Knowe or Slateford in 1848. The names vary between records, with Slateford alone in some early notices. When Slateford gained its own station in 1853 the older stop lost that part of its name.",
     "The first interruption came during the First World War, from 1917 to 1919. A second closure in July 1964 lasted until February 1971. Throughout those later years trains continued to use the route past the empty platforms."
   ],
   "guide": "Start at the level crossing in the earlier photograph. Road and railway meet at the same point on both maps, a useful way to locate the old stop among the houses.",
@@ -23,6 +23,23 @@
       "author": "Richard Webb",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Kingsknowe_Station_-_geograph.org.uk_-_7955353.jpg"
+    },
+    {
+      "year": "2019",
+      "path": "details/kingsknowe.webp",
+      "caption": "The buildings beside the level crossing at Kingsknowe.",
+      "author": "Rosser1954",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kingsknowe%27s_railway_station_buildings_and_level_crossing,_Shotts_Line,_Edinburgh._View_east.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "When Slateford was here",
+    "paragraphs": [
+      "There is a trap in looking for a passenger who got off at Slateford in 1848. The early Caledonian stop under that name was at what became Kingsknowe. On the first day of 1853 the railway gave Slateford to a new station nearer Edinburgh. The older stop appeared as Kings Knowes before the spelling settled.",
+      "An address from the first five years of the railway therefore needs a date as well as a place name. A modern search for Slateford will put the passenger one station too close to town."
+    ],
+    "page": 268
+  }
 }

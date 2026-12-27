@@ -25,6 +25,23 @@
       "author": "Peter Whatley",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Hunts_Cross_railway_station_-_geograph.org.uk_-_5328411.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/hunts-cross.webp",
+      "caption": "The brick station building at Hunts Cross.",
+      "author": "David Robinson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Station_Building,_Hunts_Cross_-_geograph.org.uk_-_5903007.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The village behind the station name",
+    "paragraphs": [
+      "Someone looking for Much Woolton in a Great Central timetable of 1903 could find it attached to Hunts Cross. Two of the successor companies were still printing that helpful qualification in the 1930s. Quick could not find it in the equivalent Bradshaw entries.",
+      "The choice mattered to a traveller coming from outside Liverpool. Gateacre also advertised Woolton. The two routes offered different approaches to the village, and a passenger who knew only the destination had a railway decision to make before leaving home."
+    ],
+    "page": 252
+  }
 }

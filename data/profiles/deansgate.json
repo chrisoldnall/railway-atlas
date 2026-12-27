@@ -2,8 +2,8 @@
   "source": "Deansgate_railway_station",
   "heading": "Knot Mill on the viaduct",
   "history": [
-    "The Manchester, South Junction and Altrincham Railway opened Knot Mill and Deansgate on 20 July 1849. Building above street level let trains cross the crowded southern edge of Manchester, passing warehouses and canal basins on their way towards London Road.",
-    "The spelling changed to Knott Mill before British Rail shortened the name to Deansgate on 3 May 1971. The Windsor Link brought another flow of trains onto the viaduct in 1988, this time from the Bolton direction."
+    "The Manchester, South Junction and Altrincham Railway opened Knott Mill on 20 July 1849. Building above street level let trains cross the crowded southern edge of Manchester, passing warehouses and canal basins on their way towards London Road.",
+    "Deansgate joined the name in 1882 before British Rail shortened the name to Deansgate on 3 May 1971. The Windsor Link brought another flow of trains onto the viaduct in 1988, this time from the Bolton direction."
   ],
   "guide": "Find the canal below the railway. The line bends east towards Oxford Road while the former Altrincham route now carries trams through Deansgate–Castlefield.",
   "collection": "anglo-scottish",
@@ -23,6 +23,23 @@
       "author": "DS Pugh",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Deansgate_platform_1_-_geograph.org.uk_-_8400814.jpg"
+    },
+    {
+      "year": "2015",
+      "path": "details/deansgate.webp",
+      "caption": "The canopy on platform 1 at Deansgate.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_1,_Deansgate_railway_station_(geograph_4531882).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "One T or two?",
+    "paragraphs": [
+      "Knott Mill was what the Manchester Courier called the stop when it opened in July 1849. Contemporary records used Knot as well. Quick places the addition of Deansgate in 1882, decades before that word took over completely in May 1971.",
+      "The two parts of the long name direct the eye in different ways. One points to the district around the canal and its warehouses. The other identifies the great street the railway crosses on its way towards Oxford Road."
+    ],
+    "page": 159
+  }
 }

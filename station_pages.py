@@ -4,7 +4,8 @@ from html import escape
 from urllib.parse import quote
 from guide import chapters
 from catalogue import pictures as photo_rows
-from gallery import render
+from gallery import render, credit
+from station_media import maps, unpack
 from chronicle import history
 
 STATUS = {'open':'Open', 'remains':'Closed · remains recorded',
@@ -28,7 +29,7 @@ def page(title, body, region='liverpool'):
         <script defer src="../../../changes.js?v=3"></script>"""
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=19">
+{assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=21">
 <header><a href="../../../?region={region}">← Railway Atlas</a><a href="{history}">History</a><a href="../../../stations.html?region={region}">Stations</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
@@ -44,6 +45,26 @@ for(const link of document.querySelectorAll('.enlarge')) link.onclick=event=>{{
  viewer.showModal();
 }};
 </script></html>'''
+
+
+def archive_feature(profile):
+    record = profile.get('feature')
+    if not record:
+        return ''
+    figures = []
+    for year, path, caption, author, licence, url in photo_rows(profile, detail=True):
+        figures.append(f"""<figure class="archive-print"><small>Archive detail · {year}</small>
+        <a class="enlarge" href="../{escape(path)}" aria-label="Enlarge {escape(caption)}">
+        <img loading="lazy" src="../{escape(path)}" alt="{escape(caption)}"><span aria-hidden="true">⤢</span></a>
+        <figcaption>{escape(caption)}<small><a href="{escape(url)}">{escape(author)}</a>
+        · {credit(licence)} · WebP copy</small></figcaption></figure>""")
+    a, b = record['paragraphs']
+    number = record['page']
+    return f"""<div class="archive-story" id="archive">
+      <small>From the archives</small><h2>{escape(record['heading'])}</h2>
+      <p>{escape(a)}</p>{''.join(figures)}<p>{escape(b)}</p>
+      <small>Further evidence · M. E. Quick, <a href="https://rchs.org.uk/wp-content/uploads/2023/09/Railway-Passenger-Stations.pdf#page={number}">Railway Passenger Stations in Great Britain, p. {number}</a>
+      · Railway &amp; Canal Historical Society, edition 5.05</small></div>"""
 
 
 def profile_page(c, key, url, narrative, gallery, sources, *, extra='', footer='', survey=''):
@@ -66,7 +87,8 @@ def profile_page(c, key, url, narrative, gallery, sources, *, extra='', footer='
       <h1>{escape(p['name'])}</h1><small>{escape(' · '.join(info))}</small>
       <nav class="jump"><a class="map" href="../../../?region={region}&amp;station={key}">Locate on the atlas ↗</a>
       <a href="#timeline">Timeline</a><a href="#history">History</a>
-      <a href="#photos">Photos</a>{compare}<a href="#sources">Sources</a></nav>
+      <a href="#archive">Archive</a><a href="#photos">Photos</a>{compare}<a href="#sources">Sources</a></nav>
+      {archive_feature(c.profiles[key])}
       {timeline(key, site, url, c.events, region)}
       <div id="history">{narrative}</div><div id="photos">{gallery}</div>
       {survey}{extra}{sources}<footer>{footer}<a href="#">Back to top ↑</a></footer></article>"""
@@ -74,6 +96,7 @@ def profile_page(c, key, url, narrative, gallery, sources, *, extra='', footer='
 
 
 def build(c, target):
+    unpack(c.folder, target, ('survey', 'modern', 'details'))
     sites, routes = c.sites, c.routes
     out = target / 'stations'
     out.mkdir()
@@ -106,7 +129,7 @@ def build(c, target):
             right = neighbour(stops[j+1]) if j+1 < len(stops) else ''
             lines.append(f'''<section class="{r['period']}"><b>{escape(r['name'])}</b>
             <div class="line"><span>{left}</span><strong>{name(key)}</strong><span>{right}</span></div></section>''')
-        pictures = photo_rows(profile)
+        pictures = photo_rows(profile, detail=False)
         count = len(pictures)
         years = ' → '.join(str(pic[0]) for pic in pictures)
         preview = pictures[-1][1]
@@ -127,6 +150,7 @@ def build(c, target):
         html = profile_page(c, key, source(key, p['name']),
                             f'<p>{escape(story)} {lead}</p>' + narrative + note,
                             picture, bibliography, extra=extra,
+                            survey=f'<div id="survey"><h2>Then and now</h2>{maps(sites[key], target)}</div>',
                             footer=f'<a href="../{slug}.html">{title} →</a>')
         (out / (key+'.html')).write_text(html, encoding='utf8')
     directory = f'''<script>

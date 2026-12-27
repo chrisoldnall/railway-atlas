@@ -25,6 +25,23 @@
       "author": "Kevin Waterhouse",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Merseyrail_Aintree_Station_-_geograph.org.uk_-_8429083.jpg"
+    },
+    {
+      "year": "2009",
+      "path": "details/aintree.webp",
+      "caption": "The platforms at Aintree on the Ormskirk route.",
+      "author": "Adambro",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aintree_railway_station_building_AB1.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The racecourse and the public house",
+    "paragraphs": [
+      "For a passenger arriving in 1951, Aintree alone had become an ambiguous instruction. On 20 August the Ormskirk line station gained the name Sefton Arms. The other railway across the road acquired Central in the same period. The pub had become a useful landmark in the railway timetable.",
+      "The older station had extra-long platforms to cope with race meetings. When it reverted to Aintree on 6 May 1968, ordinary passenger trains had already disappeared from its rival across the road."
+    ],
+    "page": 46
+  }
 }

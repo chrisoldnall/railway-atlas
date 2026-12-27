@@ -25,6 +25,23 @@
       "author": "Rept0n1x",
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Southport_Lord_Street_railway_station_(disused)_-_DSC06375.JPG"
+    },
+    {
+      "year": "2009",
+      "path": "details/southport-lord-street.webp",
+      "caption": "The clock tower at the former Lord Street terminus.",
+      "author": "Gerald England",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lord_Street_Station_-_geograph.org.uk_-_1395160.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "When Lord Street came back to life",
+    "paragraphs": [
+      "The inland terminus had two endings. The first came on New Year’s Day 1917 when the service was suspended. The clock tower and booking hall remained in place while the ordinary timetable went silent. Special trains for Aintree races broke the interruption in March 1919.",
+      "The full service returned on 1 April. When passenger trains finally finished in January 1952, the road transport business found a new use for the station. The clock tower in the photographs is the easiest feature to carry from one era to the other."
+    ],
+    "page": 425
+  }
 }

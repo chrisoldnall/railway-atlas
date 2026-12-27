@@ -25,6 +25,23 @@
       "author": "Richard Hoare",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Liverpool_Central_station_-_geograph.org.uk_-_7659511.jpg"
+    },
+    {
+      "year": "1899",
+      "path": "details/liverpool-central-high-level.webp",
+      "caption": "The Cheshire Lines and neighbouring railways in a map published in May 1899.",
+      "author": "The Railway Magazine",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Cheshire_Lines_map_1899.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The Sunday that confused the record",
+    "paragraphs": [
+      "Ask when Central opened and two dates recur. The March 1874 timetable came into force on the first of the month, a Sunday. The Midland Railway’s notice gives Monday 2 March for the station itself. A difference of one day can tell us how the travelling public first met a new building.",
+      "The same problem returns at the other end of its life. The last Gateacre train ran on Saturday 15 April 1972. The formal closure date was Monday the 17th. Both belong in the story of that final weekend."
+    ],
+    "page": 285
+  }
 }

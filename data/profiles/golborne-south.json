@@ -16,5 +16,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Railway_Behind_Church_Street_-_geograph.org.uk_-_2816598.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Finding Golborne in the fare tables",
+    "paragraphs": [
+      "Quick found Golborne among the stopping places by the opening of the North Union route in October 1838. Its early appearance as Golborne Gate places a landmark in the name. The suffix South came much later, when there were two stations to distinguish.",
+      "The record is less tidy at the other end. Quick gives 6 February 1961 for passenger closure. Other lists give a different day. A ticket for goods traffic could be later still, because the railway continued to handle freight after passengers had lost their trains."
+    ],
+    "page": 213
+  }
 }

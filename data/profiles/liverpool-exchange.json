@@ -25,6 +25,23 @@
       "author": "Arthur C Harris",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Exchange_Station_-_geograph.org.uk_-_8163277.jpg"
+    },
+    {
+      "year": "1967",
+      "path": "details/liverpool-exchange.webp",
+      "caption": "Liverpool Exchange No. 2 signal box on 21 January 1967.",
+      "author": "Alan Murray-Rust",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Exchange_No.2_Signalbox_%E2%80%93_1967_-_geograph.org.uk_-_6724382.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two names in the same newspaper",
+    "paragraphs": [
+      "On 14 May 1850 a Liverpool reader could find the new station described by its relationship to the Exchange in a company notice and by Tithebarn Street in the timetable in the very same newspaper. A modern search under only one name misses part of the opening story.",
+      "The final change was more decisive. Exchange closed on Saturday 30 April 1977. On Monday passengers from the northern lines could reach the reconstructed Central below ground. The signal box photographed in 1967 belonged to a railway approach that would lose its trains within a decade."
+    ],
+    "page": 285
+  }
 }

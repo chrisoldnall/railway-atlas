@@ -23,6 +23,23 @@
       "author": "DS Pugh",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Arrival_into_platform_2_at_Patricroft_-_geograph.org.uk_-_8400812.jpg"
+    },
+    {
+      "year": "2014",
+      "path": "details/patricroft.webp",
+      "caption": "Arriva Trains Wales unit 175108 at Patricroft.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Arriva_Trains_Wales,_Class_175,_175108,_Patricroft_railway_station_(geograph_4004213).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A place in the first stopping service",
+    "paragraphs": [
+      "The ceremonial opening of the Liverpool and Manchester is an easy date to find. Establishing exactly when an ordinary passenger could expect to get off at Patricroft takes more care. Quick distinguishes the start of traffic on the line in September 1830 from a January 1831 entry for the stop.",
+      "The early service was only the beginning of the district’s railway life. By the time of the locomotive shed, a passenger arriving at the platforms shared the site with crews preparing engines for journeys starting elsewhere."
+    ],
+    "page": 359
+  }
 }

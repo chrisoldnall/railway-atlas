@@ -25,6 +25,23 @@
       "author": "The Basingstoker",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:General_Railway_Pictures_2019_174.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/ormskirk.webp",
+      "caption": "A view along the interchange at Ormskirk, with Liverpool to the left and Preston to the right.",
+      "author": "Peter Beaven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_left_-_Preston_right_-_geograph.org.uk_-_2823502.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "One platform, two ends of the railway",
+    "paragraphs": [
+      "On 2 April 1849 a passenger arriving from Liverpool had reached the new railway’s destination. Through working towards Preston later gave Ormskirk a very different place in the timetable. Today the two directions meet along a platform where passengers walk from one train to the other.",
+      "The photograph looking along the interchange makes the arrangement particularly clear. The same length of platform can serve two trains which will leave in opposite directions without either needing to pass the other."
+    ],
+    "page": 351
+  }
 }

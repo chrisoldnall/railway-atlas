@@ -4,7 +4,7 @@
   "heading": "A terminus beside the docks",
   "history": [
     "On 1 June 1864 the Garston and Liverpool Railway began carrying passengers to Sefton Street. A dockside terminus made good sense for goods wagons but left passengers some distance from the commercial centre. The Cheshire Lines Committee took its passenger trains through to Ranelagh Street in March 1874. [clc station]",
-    "The dock connection continued to matter for goods long after passengers left. When a station called Brunswick finally opened again on 26 March 1998, it was on the route that had bypassed the old passenger terminus. The new platforms occupy a short open stretch between tunnels, with a footbridge linking the two sides. [station]"
+    "The dock connection continued to matter for goods long after passengers left. When a station called Brunswick finally opened again in March 1998, it was on the route that had bypassed the old passenger terminus. The new platforms occupy a short open stretch between tunnels, with a footbridge linking the two sides. [station]"
   ],
   "label": "A train in the open · 22 June 2024",
   "guide": "Quackdave77 recorded unit 507001 on working 2U41 from Southport to Hunts Cross. The photograph shows how briefly the railway emerges here. The modern platforms let passengers board a through train for Central where a Victorian traveller would have reached the end of the journey. [photo station]",
@@ -25,6 +25,23 @@
       "author": "Quackdave77",
       "licence": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:507001_at_Brunswick_2024-06-22.jpg"
+    },
+    {
+      "year": "2015",
+      "path": "details/brunswick.webp",
+      "caption": "Caryl Street crossing the railway at Brunswick.",
+      "author": "Mike Pennington",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bridge_carrying_Caryl_Street_over_the_railway_at_Brunswick_Station_-_geograph.org.uk_-_4710095.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Three Brunswicks in the records",
+    "paragraphs": [
+      "The original passenger terminus at Brunswick gave way to Central in 1874. There was also a Brunswick Dock stop on the elevated railway, with its own life from 1893 to 1956. Quick lists that dock station separately from the more recent stop on the Northern Line.",
+      "The distinction matters when looking through photographs. An elevated structure, a fan of sidings and the modern open cutting can all carry a Brunswick caption. The bridge over the present tracks provides a useful way of identifying the railway used today."
+    ],
+    "page": 285
+  }
 }

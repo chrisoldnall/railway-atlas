@@ -26,5 +26,13 @@
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Waterloo_railway_station_2.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The station crossed South Road",
+    "paragraphs": [
+      "The first Waterloo terminus stood north of South Road, with buildings in Windsor Road. When trains began running on to Liverpool in October 1850 they crossed the road on the level. Traffic on rail and road now had to take turns.",
+      "On 24 July 1881 the station moved to the south side and an overbridge replaced the crossing. Passengers entered from the bridge. A walk over South Road today therefore takes you from one chapter of the station’s history to another."
+    ],
+    "page": 473
+  }
 }

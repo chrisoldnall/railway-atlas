@@ -25,6 +25,23 @@
       "author": "Southsea_Matt",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:507008,_Kirkby,_December_5th_2022_-_55007894751.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/kirkby.webp",
+      "caption": "The ticket office at Kirkby before the interchange moved east.",
+      "author": "Rept0n1x",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirkby_railway_station_-_ticket_office.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The train to the factory",
+    "paragraphs": [
+      "A branch from Kirkby once carried passengers to a Royal Ordnance Factory halt. It opened on 9 December 1940 on government land, with the government paying for the facility. Quick records use at least as late as 1943. The halt belonged to the working railway without appearing as an ordinary public destination.",
+      "The distinction matters when reading the old track layout. The branch represents a daily journey made by workers, quite different from the transfer between Liverpool and Wigan trains for which Kirkby later became familiar."
+    ],
+    "page": 269
+  }
 }

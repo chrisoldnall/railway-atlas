@@ -4,7 +4,7 @@
   "heading": "The station that became a terminus twice over",
   "history": [
     "On 1 April 1874 the Cheshire Lines Committee opened Garston on the new route into Central. The station and the nearby railway depot did different jobs. Passengers waited on the platforms while drivers based at Garston learnt several kinds of traction, including the diesel units used on the local service. [clc dixon]",
-    "The April 1972 closure initially left the platforms without passengers. British Rail reopened them on 2 January 1978 as the end of the electrified line. They became through platforms again in 1983. The last closure came in June 2006, when passengers gained a new interchange with main-line trains at South Parkway. Historic England records the old station as probably demolished by 2009. [south park garston]"
+    "The April 1972 closure initially left the platforms without passengers. British Rail reopened them in January 1978 as the end of the electrified line. They became through platforms again in 1983. The last closure came in June 2006, when passengers gained a new interchange with main-line trains at South Parkway. Historic England records the old station as probably demolished by 2009. [south park garston]"
   ],
   "label": "A change of driver · winter 1971",
   "guide": "The 07:05 from Gateacre reached Garston at 07:15. A night-shift driver had covered a missing colleague’s turn. Rod Dixon walked over from the depot and took his place in the cab for the run into Central. [dixon]",
@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:507025_Garston.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Which Garston is on the ticket?",
+    "paragraphs": [
+      "An old Garston ticket needs a second look. The London and North Western had a Church Road station in the district from 1881. The Cheshire Lines stop shown here had already been open for seven years. Church Road lost its service in 1939, decades before this Garston became an electric terminus.",
+      "The suffixes changed again after reopening. Quick records Lancashire in 1978 and Merseyside in the May 1984 timetable. On a small piece of card those words can narrow a journey down to a particular period."
+    ],
+    "page": 203
+  }
 }

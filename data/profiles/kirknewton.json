@@ -2,7 +2,7 @@
   "source": "Kirknewton_railway_station",
   "heading": "Why the sign said Midcalder",
   "history": [
-    "The Caledonian Railway opened Kirknewton in February 1848 and changed the name to Midcalder and Kirknewton that April. By about 1855 the shorter Midcalder had taken over. The station carried the name of a settlement several miles from the platforms.",
+    "The Caledonian Railway opened Kirknewton in February 1848 and changed the name to Midcalder and Kirknewton that April. Midcalder soon appeared on its own. The station carried the name of a settlement several miles from the platforms.",
     "British Rail restored Kirknewton in 1982. The level crossing in the 1978 photograph is especially helpful here. It fixes the location of Midcalder on the same stretch of railway as the modern station."
   ],
   "guide": "Follow the line west towards Midcalder Junction. The Shotts route branches away there while trains for Carlisle continue towards Carstairs.",
@@ -23,6 +23,23 @@
       "author": "Jim Smillie",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Kirknewton_Station_-_geograph.org.uk_-_7886853.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/kirknewton.webp",
+      "caption": "The platforms at Kirknewton.",
+      "author": "Alan Reid",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirknewton_Railway_Station_(geograph_5960238).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A name that travelled faster than the signs",
+    "paragraphs": [
+      "Kirknewton became Midcalder and Kirknewton within weeks of opening. Quick found the shorter Midcalder in Bradshaw as early as 1849. Other chronologies put the change later. A timetable gives us a firm example of the word in use, even when it cannot date the repainting of a sign.",
+      "The 1978 photograph provides a much later check. The crossing fixes the railway in the landscape, and the caption preserves the name passengers were still using four years before Kirknewton returned."
+    ],
+    "page": 270
+  }
 }

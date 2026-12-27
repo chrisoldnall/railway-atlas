@@ -25,6 +25,23 @@
       "author": "N Chadwick",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Central_Station_-_geograph.org.uk_-_8230554.jpg"
+    },
+    {
+      "year": "2023",
+      "path": "details/liverpool-central.webp",
+      "caption": "The street entrance to Liverpool Central.",
+      "author": "Richard Hoare",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Liverpool_Central_station_-_geograph.org.uk_-_7659511.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A terminus that changed direction",
+    "paragraphs": [
+      "Until July 1975 passengers arrived below Ranelagh Street from the Wirral. The old underground station then closed for the Loop works. When the platforms reopened on 2 May 1977, the trains terminating here were coming from the north of Liverpool instead.",
+      "For eight months a passenger could ride into the reconstructed Central from the northern suburbs but could go no further south by train. The January 1978 opening to Garston completed the transformation into a through route. Three quite different stations had occupied almost the same underground space."
+    ],
+    "page": 285
+  }
 }

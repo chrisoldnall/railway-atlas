@@ -2,8 +2,8 @@
   "source": "Oxenholme_Lake_District_railway_station",
   "heading": "Why Kendal needed a junction",
   "history": [
-    "The Lancaster and Carlisle Railway took a course east of Kendal on its way to the climb over Shap. When the Windermere branch opened through Kendal in 1847, passengers for the town changed at a station called Kendal Junction that July.",
-    "The name Oxenholme came into use around 1860. British Rail added Lake District in 1988, making the purpose of the interchange clear to visitors reading a long-distance timetable."
+    "The Lancaster and Carlisle Railway took a course east of Kendal on its way to the climb over Shap. When the Windermere branch opened through Kendal in 1847, passengers for the town changed at a station called Kendal Junction on the main line.",
+    "The name Oxenholme gradually displaced Kendal Junction. British Rail added Lake District in stages in the late 1980s, making the purpose of the interchange clear to visitors reading a long-distance timetable."
   ],
   "guide": "Look for the branch peeling away towards Kendal at the north end. A passenger arriving from Edinburgh reverses geographical direction for part of the trip into the lakes.",
   "collection": "anglo-scottish",
@@ -23,6 +23,23 @@
       "author": "Roy Hughes",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Oxenholme_Lake_District_station_-_geograph.org.uk_-_7846475.jpg"
+    },
+    {
+      "year": "2013",
+      "path": "details/oxenholme-lake-district.webp",
+      "caption": "A survey benchmark on the masonry by the entrance at Oxenholme.",
+      "author": "Roger Templeman",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Benchmark_at_entrance_to_Oxenholme_Station_-_geograph.org.uk_-_3644654.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A junction waiting for its branch",
+    "paragraphs": [
+      "The name Kendal Junction made a promise. Quick traces the stop to the main-line opening on 22 September 1846, before a passenger could actually change here for the new branch. The early tables even disagree over what to call the place. The main-line company used Kendal Junction while the branch tables favoured Oxenholme.",
+      "A similar thing happened much later. Lake District appeared in the branch table and index in May 1987 ahead of its use in the main table. The branch twice helped determine how the wider world knew this small place."
+    ],
+    "page": 353
+  }
 }

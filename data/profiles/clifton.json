@@ -2,7 +2,7 @@
   "source": "Clifton_railway_station_(Greater_Manchester)",
   "heading": "Where the Bury trains turned off",
   "history": [
-    "The route towards Bury opened in 1846 and the East Lancashire Railway opened Clifton Junction in June 1847. The four platforms served trains on two alignments, with the Bury line leaving the older Bolton railway to cross the Irwell valley.",
+    "The route towards Bury opened in 1846 and the East Lancashire Railway opened Clifton Junction in 1847. The four platforms served trains on two alignments, with the Bury line leaving the older Bolton railway to cross the Irwell valley.",
     "The loss of the Bury service left the Bolton pair in use. British Rail dropped Junction from the name on 6 May 1974. The sparse service in later years makes the scale of the former interchange particularly striking."
   ],
   "guide": "Trace the diverging line towards the viaduct across the valley. The old survey explains the space beside the platforms in the later photographs.",
@@ -23,6 +23,23 @@
       "author": "Gorillawill98",
       "licence": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Clifton_railway_station,_Greater_Manchester,_November_2023.jpg"
+    },
+    {
+      "year": "1939",
+      "path": "details/clifton.webp",
+      "caption": "Clifton Junction and its industrial surroundings in a German aerial reconnaissance dossier.",
+      "author": "Germany. Luftwaffe",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Target_Dossier_for_Manchester-Clifton_Junction,_Lancashire,_England_-_DPLA_-_37b6bc6d96a18adf7751725d6e2eba6e_(page_2).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A station in the May timetable",
+    "paragraphs": [
+      "The timing of the first regular calls at Clifton is surprisingly difficult to pin down. Quick found the junction in Bradshaw for May 1847 and a notice in the Bolton Chronicle on 8 May. Other accounts put the opening in June. The printed evidence places the station in public view by May.",
+      "The aerial record gives a different kind of evidence. Follow the two alignments away from one another. The space required by the Bury route helps explain why the surviving pair of platforms seems so small within the railway land."
+    ],
+    "page": 137
+  }
 }

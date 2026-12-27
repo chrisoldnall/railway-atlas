@@ -23,6 +23,23 @@
       "author": "Gerald England",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Lostock_Station_-_geograph.org.uk_-_7757317.jpg"
+    },
+    {
+      "year": "2011",
+      "path": "details/lostock.webp",
+      "caption": "The diverging tracks at Lostock Junction.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lostock_Junction_-_geograph.org.uk_-_2225401.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "What the indicator said in Manchester",
+    "paragraphs": [
+      "There is good evidence that a passenger waiting in Manchester in 1988 would have seen Lostock Parkway. Quick records the longer name both in the first timetable and on a platform indicator. That small detail is especially useful because the new platforms occupied only one arm of an older junction.",
+      "Read the map from Bolton towards the fork. The old name Junction explained a choice of routes. The replacement name told people how to get to the station, even though only trains towards Chorley could now stop there."
+    ],
+    "page": 298
+  }
 }

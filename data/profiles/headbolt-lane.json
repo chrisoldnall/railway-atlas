@@ -25,6 +25,23 @@
       "author": "Foulger Rail Photos",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:777140_at_Headbolt_Lane_190324_%2853598633955%29.jpg"
+    },
+    {
+      "year": "2024",
+      "path": "details/headbolt-lane.webp",
+      "caption": "The fence separating the two parts of Headbolt Lane.",
+      "author": "Phil Richards from London, UK",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:24.02.24_Headbolt_Lane_777152_(53583859145).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two ways of taking a railway beyond Kirkby",
+    "paragraphs": [
+      "In 1940 a special branch carried workers to the Royal Ordnance Factory. More than eighty years later Headbolt Lane extended the public electric service along the existing route towards Wigan. Both developments brought trains to people east of the older station, for very different reasons.",
+      "The modern boundary is unusually visible. The fence separates the two passenger operations. Someone travelling through from Liverpool changes trains here, while the batteries on the Merseyrail units allow them to reach the buffers beyond the end of the conductor rail."
+    ],
+    "page": 269
+  }
 }

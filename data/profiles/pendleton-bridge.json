@@ -2,7 +2,7 @@
   "source": "Pendleton_Bridge_railway_station",
   "heading": "The two Pendletons",
   "history": [
-    "The Manchester and Bolton Railway opened Pendleton Bridge in September 1843. Passengers approached from Station Street near Broughton Road. The Manchester, Bolton and Bury Canal ran immediately behind the southbound platform, squeezing the station into a narrow strip of land.",
+    "The Manchester and Bolton Railway served Pendleton Bridge by 1839. Passengers approached from Station Street near Broughton Road. The Manchester, Bolton and Bury Canal ran immediately behind the southbound platform, squeezing the station into a narrow strip of land.",
     "The station later appeared as Pendleton and closed on 5 December 1966. A second station at Broad Street continued to serve the district. Both have appeared under the shorter name in photographic collections."
   ],
   "guide": "The 1977 photograph shows Broad Street, eleven years after the station mapped here closed. To identify Pendleton Bridge on the survey, follow the canal beside the Bolton tracks.",
@@ -16,5 +16,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Pendleton_station_-_exterior_view_-_geograph.org.uk_-_1011858.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two entries in the same column",
+    "paragraphs": [
+      "An October 1839 Bradshaw already lists Pendleton Bridge. Quick traces the early service back to 1838, followed by a gap around 1841–42. This helps explain why opening dates in the literature vary. The stop had more than one beginning.",
+      "Broad Street opened in June 1887 and was also known as Pendleton New. In May 1968, after the canal-side station closed, the surviving station became plain Pendleton. That sequence is the key to identifying the entrance photographed in 1977."
+    ],
+    "page": 360
+  }
 }

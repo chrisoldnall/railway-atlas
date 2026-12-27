@@ -25,6 +25,23 @@
       "author": "Foulger Rail Photos",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:777032_at_St_Michaels_210324_(53602664845).jpg"
+    },
+    {
+      "year": "2013",
+      "path": "details/st-michaels.webp",
+      "caption": "Merseyrail unit 508141 at St Michaels.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Merseyrail_Class_508,_508141,_St._Michaels_railway_station_(geograph_3787342).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The missing years in the timetable",
+    "paragraphs": [
+      "A passenger returning here in January 1978 after six years away would have recognised the cutting. The change lay beyond the next bend. Before closure a journey north ended at the surface platforms on Ranelagh Street. The electric train now ran beneath the city and could carry the passenger through to the northern suburbs.",
+      "Quick traces the interruption through two Liverpool Echo notices. One announced the April 1972 withdrawal and the other recorded the return of trains in January 1978. The same place had acquired a different railway on the far side of the tunnel."
+    ],
+    "page": 401
+  }
 }

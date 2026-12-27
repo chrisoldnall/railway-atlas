@@ -25,6 +25,23 @@
       "author": "Hassocks5489",
       "licence": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Hightown_Railway_Station,_Alt_Road,_Hightown_(September_2021)_(1).JPG"
+    },
+    {
+      "year": "1948",
+      "path": "details/hightown.webp",
+      "caption": "The steps and timberwork of Hightown signal box, August 1948.",
+      "author": "Frederick W Craven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hightown_signal_box_-_geograph.org.uk_-_2875273.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A station the board nearly gave up",
+    "paragraphs": [
+      "Less than four months after opening, Hightown was already in trouble. The railway board discussed closing it and Birkdale on 13 November 1848 because the takings were poor. Both survived. Hightown subsequently advertised a wider catchment through the addition of Ince to its name.",
+      "A century after that first summer, Frederick Craven photographed the signal box. The timber steps and narrow elevated cabin are a reminder of the people who managed passing trains at a place the railway once considered giving up."
+    ],
+    "page": 242
+  }
 }

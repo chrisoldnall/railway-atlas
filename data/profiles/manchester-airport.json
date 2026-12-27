@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Manchester_Airport_railway_station_-_geograph.org.uk_-_4622023.jpg"
+    },
+    {
+      "year": "2013",
+      "path": "details/manchester-airport.webp",
+      "caption": "Construction of the Metrolink stop at the airport, a year before trams arrived.",
+      "author": "David Dixon",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Metrolink_Construction_at_Manchester_Airport_Station_-_geograph.org.uk_-_3735998.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A late start on a Sunday",
+    "paragraphs": [
+      "The first date in the airport station’s public history comes with an unusually useful qualification. Quick places the opening late on the evening of Sunday 16 May 1993. A researcher starting with the first full weekday timetable would already have missed the beginning.",
+      "Compare the station’s two early platform ends with the later interchange. Each arrival occupied a road until the train was ready to go back out. Adding a platform allowed another train to come in while one was still standing at the buffers."
+    ],
+    "page": 305
+  }
 }

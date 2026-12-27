@@ -24,5 +24,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Salford_Crescent_railway_station,_Greater_Manchester_-_geograph.org.uk_-_8381955.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The platform that lasted eighteen months",
+    "paragraphs": [
+      "In April 1988, while signalling work was under way, the railway put up a temporary platform at Salford for northbound trains on the former London and North Western route. A station notice recorded its closure on 2 October 1989.",
+      "It is a useful warning when reading photographs of the Windsor Link works. A platform visible during the reconstruction could have a very short life. The permanent island at the Crescent and the temporary arrangements elsewhere in Salford answered different needs during the same changeover."
+    ],
+    "page": 402
+  }
 }

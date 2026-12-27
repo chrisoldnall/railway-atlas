@@ -25,6 +25,23 @@
       "author": "Alex Noble",
       "licence": "CC0",
       "url": "https://commons.wikimedia.org/wiki/File:20221119_Merseyrail_507013_Freshfield.jpg"
+    },
+    {
+      "year": "2012",
+      "path": "details/freshfield.webp",
+      "caption": "Platform buildings at Freshfield.",
+      "author": "El Pollock",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Platform_buildings,_Freshfield_Railway_Station_(geograph_2993666).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Two Thursdays in the Southport Visiter",
+    "paragraphs": [
+      "The timetable printed in the Southport Visiter on 30 March 1854 contains no Freshfield. In the issue of 6 April the station is there. Quick also found it in the April Bradshaw. Those two local papers narrow the change to the space of a week.",
+      "It is an unusually clear way of watching a new stop enter everyday life. A passenger relying on last week’s paper would have been working from a railway map already out of date."
+    ],
+    "page": 199
+  }
 }

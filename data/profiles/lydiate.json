@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Trans-Pennine_Trail_-_geograph.org.uk_-_829849.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A spring reopening in two acts",
+    "paragraphs": [
+      "On New Year’s Day 1917 Lydiate disappeared from ordinary passenger service. Two years later it was the racing calendar that brought the railway back into use. Special trains ran in March ahead of the public reopening on 1 April 1919.",
+      "A surviving building record can tell us what occupied the site. The timetable tells us when an ordinary member of the public could use it. At Lydiate there was a brief interval in which the railway was working again but the local service had still to return."
+    ],
+    "page": 301
+  }
 }

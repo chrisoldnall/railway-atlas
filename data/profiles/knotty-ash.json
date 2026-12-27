@@ -17,6 +17,23 @@
       "author": "Bungle",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Knotty_Ash_railway_station_-_Southbound_from_down_platform_-_August_2026.jpg"
+    },
+    {
+      "year": "1918",
+      "path": "details/knotty-ash.webp",
+      "caption": "A newspaper seller meets American soldiers on a troop train at Knotty Ash depot in August 1918. The archive identifies the depot, not the public station platform.",
+      "author": "American official photographer",
+      "licence": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:American_First_World_War_Official_Exchange_Collection_HU107002.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A newspaper at the carriage window",
+    "paragraphs": [
+      "In August 1918 an American official photographer caught a small exchange beside a troop train. A girl was selling newspapers to soldiers bound for Southampton. The archive locates the scene at Knotty Ash depot. It does not establish that this was the platform used by ordinary passengers.",
+      "The public station had already changed its name from Old Swan and Knotty Ash to Knotty Ash and Stanley in November 1888. The wartime caption introduces yet another local railway destination and a journey that would be difficult to find in a public timetable."
+    ],
+    "page": 272
+  }
 }

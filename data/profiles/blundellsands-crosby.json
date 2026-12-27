@@ -25,6 +25,23 @@
       "author": "David Dixon",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Blundellsands_and_Crosby_Railway_Station_-_geograph.org.uk_-_4951363.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/blundellsands-crosby.webp",
+      "caption": "The subway connecting the platforms at Blundellsands & Crosby.",
+      "author": "Jonathan Thacker",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Subway_at_Blundellsands_Station_-_geograph.org.uk_-_6001459.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A second life for Southport’s first station",
+    "paragraphs": [
+      "The railway reused materials from Southport Eastbank Street when it moved Crosby in 1852. The first seaside terminus had been superseded the previous summer. Parts of one redundant station could now help the company put another beside the new Blundellsands Road crossing.",
+      "The next move is harder to date. In January 1865 the new platforms were reported unfinished. By November the company was ordering a further name change. The three pins let you follow the moves without pretending we know the precise day passengers crossed the road."
+    ],
+    "page": 90
+  }
 }

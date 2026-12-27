@@ -23,6 +23,23 @@
       "author": "Tilman2007",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:1196969_Citadel_Station,_Court_Square_Carlisle_20240527_0333.jpg"
+    },
+    {
+      "year": "1973",
+      "path": "details/carlisle.webp",
+      "caption": "Carlisle’s approaches, photographed by Geoff Charles on his journey to cover the Welsh Black cattle sale in Perth.",
+      "author": "Geoff Charles",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Annual_Welsh_Black_Cattle_Society_Sale_at_Perth,_Scotland_October_1973_(1568531).jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Nine days in September",
+    "paragraphs": [
+      "When did Citadel receive its first passengers? Accounts of the Lancaster and Carlisle Railway put its use of the station as early as 1 September 1847. Other evidence places the start alongside the opening of the Caledonian line on the 10th. Michael Quick keeps both readings in his chronology.",
+      "Those nine days matter because two companies were bringing different sections of railway into use. The date a southbound passenger could start here and the date a traveller could continue north across the border need not have been the same."
+    ],
+    "page": 120
+  }
 }

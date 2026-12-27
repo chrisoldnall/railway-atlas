@@ -26,5 +26,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Walton_Railway_Station_-_geograph.org.uk_-_4710874.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The junction that vanished from the name",
+    "paragraphs": [
+      "By 1853 Bradshaw was using Walton Junction. The Lancashire and Yorkshire company timetable retained it in 1899. Only on 7 May 1973 did the railway shorten the name to Walton. In May 1984 the timetable acquired another qualifier, Merseyside.",
+      "The two additions do different jobs. Junction describes what the railway did here. Merseyside tells a reader of a national timetable which Walton to choose. Neither change required the passenger entrance to move."
+    ],
+    "page": 469
+  }
 }

@@ -23,6 +23,23 @@
       "author": "Tilman2007",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:1326905_Penrith_Station_Penrith_20240527_0023.jpg"
+    },
+    {
+      "year": "1988",
+      "path": "details/penrith-north-lakes.webp",
+      "caption": "A train beneath the wires at Penrith.",
+      "author": "The Carlisle Kid",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Train_at_Penrith_-_1988_-_geograph.org.uk_-_4118740.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A lake on the departure board",
+    "paragraphs": [
+      "In 1904 someone at a booking office could buy a ticket bearing the name of a lake the train would never reach. Penrith advertised its usefulness for Ullswater for seventy years. The wording disappeared on 6 May 1974.",
+      "When the lakes returned to the name, the map got there first. Quick found a North Lakes variant on a map accompanying the June 2002 timetable. The new name appeared in the timetable itself in May 2003. A collector dating a ticket and a map could quite reasonably arrive at different answers."
+    ],
+    "page": 362
+  }
 }

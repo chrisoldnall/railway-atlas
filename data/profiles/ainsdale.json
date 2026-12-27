@@ -25,6 +25,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Ainsdale_railway_station,_Lancashire_(geograph_6605634).jpg"
+    },
+    {
+      "year": "2025",
+      "path": "details/ainsdale.webp",
+      "caption": "The new buildings at Ainsdale seen from the car park.",
+      "author": "Stephen Craven",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ainsdale_station_new_buildings,_car_park_side_-_geograph.org.uk_-_8168337.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A choice of railway for a day at the beach",
+    "paragraphs": [
+      "Ainsdale was already more than fifty years old when the rival inland company opened Seaside for Ainsdale in June 1901. The names in the two timetables now offered a choice between the long-established coastal stop and a new approach to the shore.",
+      "The coastal railway gained electric trains three years later. Compare the route on the survey with the station buildings seen from the car park. The approach to the train has changed substantially, while the older alignment still carries passengers through the village."
+    ],
+    "page": 46
+  }
 }

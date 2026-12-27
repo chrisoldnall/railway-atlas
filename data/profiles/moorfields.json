@@ -1,10 +1,10 @@
 {
   "year": "1977",
-  "summary": "The two railways arrived in stages. Northern Line trains came first, then Wirral trains began using the deeper platform in October. A pedestrian passage lets passengers change between the cross-city Link and the one-way Loop.",
+  "summary": "The two railways arrived in stages. Northern Line trains came first. Wirral trains followed on a deeper platform. A pedestrian passage lets passengers change between the cross-city Link and the one-way Loop.",
   "heading": "A station built in two stages",
   "history": [
     "British Rail had to keep passengers moving while it replaced Exchange. Northern trains descended towards a pair of underground platforms instead of climbing into the old terminus. In the first months of operation a passenger could use Moorfields without being able to catch a Wirral train there. [exchange link]",
-    "The deep platform opened on 30 October 1977. Wirral trains run round a one-way circuit, so one platform serves the Loop here. A pedestrian passage connects the levels. Decades later Network Rail refurbished the three platforms in stages, finishing with platform 2 in July 2016. [station moor]"
+    "The station account dates the deep platform to October 1977, while Quick gives May 1978. Wirral trains run round a one-way circuit, so one platform serves the Loop here. A pedestrian passage connects the levels. Decades later Network Rail refurbished the three platforms in stages, finishing with platform 2 in July 2016. [station moor]"
   ],
   "label": "First departure · 3 May 1977",
   "guide": "At 06:07 a train left Moorfields for Southport. The recorded first departure came just four days after the farewell special at Exchange. Peter Whatley’s photograph shows the other half of the new station later that year. [exchange photo]",
@@ -25,6 +25,23 @@
       "author": "El Pollock",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Moorfields_railway_station,_Liverpool_(geograph_3786941).jpg"
+    },
+    {
+      "year": "2009",
+      "path": "details/moorfields.webp",
+      "caption": "Platform 1 on the Northern Line at Moorfields.",
+      "author": "John Bradley",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Moorfields_Platform_1.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A change of level, and a question of dates",
+    "paragraphs": [
+      "The new low-level platforms received Northern Line passengers on 2 May 1977. The date for the deeper platform is less straightforward. The station account gives October 1977, while Quick’s register places the deep-level opening in May 1978. The two dates should remain visible until contemporary notices settle the point.",
+      "The distinction between levels is still easy to experience. A passenger leaving a train from the northern suburbs follows a pedestrian passage to a single platform where Wirral trains circulate in one direction around the city."
+    ],
+    "page": 286
+  }
 }

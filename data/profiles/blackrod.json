@@ -2,7 +2,7 @@
   "source": "Blackrod_railway_station",
   "heading": "A branch for Horwich",
   "history": [
-    "The Bolton and Preston Railway opened Horwich Road in February 1841. The name described the way to the town from the main line. A branch eventually took trains into Horwich itself, where the Lancashire and Yorkshire Railway established its locomotive works. The main-line stop became Blackrod in 1888.",
+    "The line reached the district in February 1841. Some accounts call the first stop Horwich Road. The name described the way to the town from the main line. A branch eventually took trains into Horwich itself, where the Lancashire and Yorkshire Railway established its locomotive works. The main-line stop became Blackrod in 1888.",
     "Passenger services into Horwich ended in 1965. The connection survived for works traffic and was lifted after 1988. A separate station at Horwich Parkway later served the developing area to the south."
   ],
   "guide": "On 16 April 1962 locomotive 44692 passed here with the 17.03 from Manchester Victoria. Its first stop was Blackpool South and it reached Blackpool Central at 18.05.",
@@ -23,6 +23,23 @@
       "author": "Nigel Thompson",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Blackrod_railway_station,_Lancashire_(geograph_5975243).jpg"
+    },
+    {
+      "year": "2008",
+      "path": "details/blackrod.webp",
+      "caption": "The platform at Blackrod before electrification.",
+      "author": "Paypwip",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Blackrod_Station_Platform.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "A fare for an unfinished station",
+    "paragraphs": [
+      "In February 1841 the Bolton Chronicle printed a fare for Horwich and Blackrod. The inspection report said the station was unfinished and a company letter dated 1 February said it would not yet be used. A passenger could know the price of a journey before being certain of making it.",
+      "Later changes are easier to follow. Horwich Junction appeared in 1870, Blackrod and Horwich Junction in 1873 and the much shorter Blackrod in April 1888. Each longer version preserves the importance of the route into Horwich."
+    ],
+    "page": 87
+  }
 }

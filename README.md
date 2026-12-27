@@ -37,6 +37,12 @@ GROUP BY p.id ORDER BY photographs DESC, p.name LIMIT 10;
 
 See [database.py](database.py) for the tables and [catalogue.py](catalogue.py) for validation. Images and survey tiles stay with their original publisher so existing links remain stable.
 
+## Archive stories and photography
+
+Each illustrated profile has a feature with a heading, two paragraphs and a page reference into [M. E. Quick’s chronology, edition 5.05](https://rchs.org.uk/wp-content/uploads/2023/09/Railway-Passenger-Stations.pdf). Where dates differ, preserve the distinction between contemporary evidence and later accounts. See the [RCHS publication page](https://rchs.org.uk/railway-passenger-stations-in-great-britain-a-chronology/) for revisions.
+
+A photo tagged `"role": "detail"` illustrates the feature. Untagged photographs retain their original comparison order. The directory filters refer to the comparison set. The numbered details, survey and modern archives unpack into the collection folder on build. The OS and modern images use matching two-by-two tile windows at zoom 16 centred on the nearest tile corner. A survey may predate the station or show the site after closure.
+
 ## Station timelines
 
 The shared profile template uses [events.json](data/events.json). Add at least two milestones for each illustrated station, in reading order. Keep approximate dates as text and use the station name recorded for the period where known. Explain the change in the note and provide the evidence in the station bibliography. A change of name can keep the same location.

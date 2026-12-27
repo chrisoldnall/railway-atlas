@@ -24,5 +24,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Railway_bridge_over_Spendmore_Lane_-_geograph.org.uk_-_4218675.jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "The miner’s ticket",
+    "paragraphs": [
+      "Alongside Coppull in the station register is another entry, Coppull Hall. Its evidence includes a collier’s ticket from Wigan bearing the name of the Pearson Knowles Coal and Iron Company. Quick tentatively identifies the destination with Chisnall Hall colliery. The precise identification remains open.",
+      "That ticket belongs to a different sort of railway geography from the public stop on Station Road. The mine and the passenger station could both be destinations for a journey called Coppull, but the two names cannot safely be plotted on the same platform."
+    ],
+    "page": 144
+  }
 }

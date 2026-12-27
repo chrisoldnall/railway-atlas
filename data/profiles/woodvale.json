@@ -18,5 +18,13 @@
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Former_railway_line_to_Southport,_now_the_Coastal_Road_(geograph_6605163).jpg"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "What the newspaper called the new stop",
+    "paragraphs": [
+      "The Manchester Courier reported the new Southport line in September 1884. Quick found different parts of the opening name in reports on the 2nd and the 6th. His register gives Woodville and Ainsdale, a reminder that the familiar Woodvale name came later.",
+      "A handbill gives 1 May 1898 for the change. Three years afterwards the company opened a separate stop explicitly advertising the seaside at Ainsdale. The earlier name helps explain the territory Woodvale had once been expected to serve."
+    ],
+    "page": 495
+  }
 }

@@ -23,6 +23,23 @@
       "author": "DS Pugh",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Platforms_from_the_steps_at_Eccles_railway_station_-_geograph.org.uk_-_8399590.jpg"
+    },
+    {
+      "year": "2026",
+      "path": "details/eccles.webp",
+      "caption": "A train alongside platform 2 at Eccles.",
+      "author": "DS Pugh",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eccles_platform_2_-_geograph.org.uk_-_8399587.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Finding a stop in the first railway timetables",
+    "paragraphs": [
+      "The Liverpool and Manchester opened to ordinary traffic in September 1830. In the chronology for Eccles the date of the line is followed by a separate reference to January 1831. With early intermediate stops there is a real difference between knowing when trains began passing and finding a record of a passenger being able to join one.",
+      "Imagine the two journeys represented here. An early traveller wanted a stopping train along the new railway. Nearly two centuries later a passenger from Scotland could watch the same place go past on the approach to Manchester."
+    ],
+    "page": 178
+  }
 }

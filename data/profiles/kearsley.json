@@ -23,6 +23,23 @@
       "author": "Gerald England",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Kearsley_Station_-_geograph.org.uk_-_7293443.jpg"
+    },
+    {
+      "year": "2018",
+      "path": "details/kearsley.webp",
+      "caption": "A Northern Class 156 on the Manchester side at Kearsley.",
+      "author": "Zack Hallam",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:KSLPlatform.jpg",
+      "role": "detail"
     }
-  ]
+  ],
+  "feature": {
+    "heading": "Which side of the river?",
+    "paragraphs": [
+      "Ringley and Stoneclough both appear in early accounts. Quick found the wording settled on Stoneclough in an 1848 timetable. The railway eventually gave both Kearsley and Stoneclough a place on the signs in February 1894. That compromise lasted less than nine years.",
+      "From New Year’s Day 1903 the single word Kearsley was enough for railway purposes. Find the road crossing on the survey and follow it away from the platforms. The names make more sense once you see the different approaches to one small station."
+    ],
+    "page": 261
+  }
 }
