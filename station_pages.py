@@ -28,7 +28,7 @@ def page(title, body):
     return f'''<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {assets}<title>{escape(title)} · Railway Atlas</title><link rel="stylesheet" href="../../../stations.css?v=9">
-<header><a href="../../../?region=liverpool">← Railway Atlas</a><a href="../">History</a></header>
+<header><a href="../../../?region=liverpool">← Railway Atlas</a><a href="../">History</a><a href="../../../stations.html?region=liverpool">Stations</a></header>
 <main>{body}</main>
 <dialog><button autofocus>Close ×</button><img alt=""><div></div></dialog>
 <script>
@@ -100,7 +100,7 @@ def build(folder, target, sites, routes):
         lead, narrative, bibliography = history(key, sites, pictures, essays[key], source)
         picture = render(folder, key, pictures)
         note = f'<p>{escape(p["note"])}</p>' if p['note'] else ''
-        body = f'''<a href="./">← All stations</a><article><small>{STATUS[status]} · Key year {year}</small>
+        body = f'''<a href="../../../stations.html?region=liverpool">← Liverpool stations</a><article><small>{STATUS[status]} · Key year {year}</small>
         <h1>{name(key)}</h1><p>{escape(story)} {lead}</p>
         <a class="map" href="../../../?region=liverpool&amp;station={key}">Locate on the atlas ↗</a>
         {timeline(key, sites[key], source(key,p['name']))}
@@ -109,34 +109,13 @@ def build(folder, target, sites, routes):
         {''.join(lines)}{bibliography}<footer><a href="../{slug}.html">{title} →</a>
         <a href="#">Back to top ↑</a></footer></article>'''
         (out / (key+'.html')).write_text(page(p['name'], body), encoding='utf8')
-    options = ''.join(f'<option value="{k}">{escape(r["properties"]["name"])}</option>' for k,r in routes.items())
-    directory = f'''<small>Liverpool &amp; Merseyside</small><h1>Station stories</h1>
+    directory = f'''<script>
+    const target=new URL("../../../stations.html",location.href);
+    target.search=location.search;
+    target.searchParams.set("region","liverpool");
+    location.replace(target);
+    </script><small>Liverpool &amp; Merseyside</small><h1>Station stories</h1>
     <p>Explore the stations that shaped the railway. Select a station to enlarge the photographs, read its history and locate it on the map. Dates refer to the photographs.</p>
     <a href="../1911.html">Watch the 1911 trains</a> · <a href="blundellsands-crosby.html#timeline">Trace Crosby’s three sites</a>
-    <form onsubmit="return false"><input type="search" aria-label="Find a station" placeholder="Find a station">
-    <select aria-label="Route"><option value="">All routes</option>{options}</select>
-    <select aria-label="Status"><option value="">All stations</option><option value="open">Open</option>
-    <option value="closed">Closed</option><option value="remains">Remains recorded</option>
-    <option value="demolished">Demolished</option><option value="unknown">Remains unconfirmed</option></select>
-    <select aria-label="Photographs"><option value="">All photographs</option><option value="2">Compare two dates</option><option value="archive">Compare with pre-1990</option><option value="1">Single views</option></select>
-    <button type="reset">Reset</button></form><output>{len(cards)} stations</output>
-    <div class="cards">{''.join(cards)}</div>
-    <script>
-    const form=document.querySelector('form'),[search,route,statusField,photos]=form.elements;
-    const normal=s=>s.toLowerCase().replace(/&|\\band\\b|[^a-z0-9]/g,'');
-    function update(){{
-      let count=0;
-      for(const a of document.querySelectorAll('.cards a')){{
-        const state=a.dataset.state, filter=statusField.value;
-        a.hidden=!((!photos.value||photos.value===a.dataset.count||(photos.value==="archive"&&a.dataset.count==="2"&&Number(a.dataset.earliest)<1990)) && normal(a.textContent).includes(normal(search.value)) &&
-          (!route.value||a.dataset.lines.split(' ').includes(route.value)) &&
-          (!filter||filter===state||(filter==='closed'&&state!=='open')));
-        if(!a.hidden)count++;
-      }}
-      document.querySelector('output').textContent=count?count+(count===1?' station':' stations'):'No matches. Try another name or reset the filters.';
-    }}
-    const initial=new URLSearchParams(location.search).get('photos');
-    if(['archive','1','2'].includes(initial))photos.value=initial;
-    form.oninput=update;form.onreset=()=>setTimeout(update);window.onpageshow=update;
-    </script>'''
+    <div class="cards">{''.join(cards)}</div>'''
     (out / 'index.html').write_text(page('Station stories',directory), encoding='utf8')

@@ -132,7 +132,7 @@ async function start() {
     if (region.id === "liverpool") {
       el("directory").hidden = false;
       document.querySelectorAll(".replay-link").forEach(a=>a.hidden=false);
-      el("directory").href = base + "stations/";
+      el("directory").href = "stations.html?region="+region.id;
     }
     for (const id of ["story", "mobileStory"]) {
       el(id).hidden = false;
@@ -466,5 +466,6 @@ async function start() {
 if (document.getElementById("region"))
   start().catch((error) => {
     console.error(error);
-    el("message").textContent = "Map unavailable. Refresh to retry.";
+    const message=el("message") || document.body.appendChild(text("p",""));
+    message.textContent = "Map unavailable. Refresh to retry.";
   });

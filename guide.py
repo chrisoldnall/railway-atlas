@@ -91,7 +91,7 @@ def build(folder):
         (folder/f'{slug}.html').write_text(f'''<!doctype html>
 <html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Railway Atlas</title><link rel="stylesheet" href="../../vendor/leaflet.css"><link rel="stylesheet" href="../../guide.css?v=5">
-<header><a href="../../?region=liverpool">← Railway Atlas</a><a href="stations/">Stations</a><a href="explorer.html">Explorer ↗</a></header>
+<header><a href="../../?region=liverpool">← Railway Atlas</a><a href="../../stations.html?region=liverpool">Stations</a><a href="explorer.html">Explorer ↗</a></header>
 <main><nav aria-label="Chapters">{nav}</nav>
 <article data-chapter="{i}"><aside>Liverpool &amp; Merseyside &nbsp; / &nbsp; Chapter 0{i+1}</aside>
 <h1>{title}</h1><p class="intro">{intro}</p>

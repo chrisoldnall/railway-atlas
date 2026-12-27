@@ -116,7 +116,7 @@ async function preview(node, r) {
 }
 async function home() {
   el("home").innerHTML =
-    `<nav><b>Railway Atlas</b><small>Britain by rail</small></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
+    `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">Stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
  <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
   for (const r of await read("regions.json?v=10")) {
     const a = document.createElement("a");
@@ -145,23 +145,34 @@ async function corridor(r) {
     ll: L.GeoJSON.coordsToLatLng(f.geometry.coordinates),
   }));
   document.title = r.name + " · Railway Atlas";
-  document.body.innerHTML = `<header><a class="brand" href="./">← Railway Atlas</a><select id="switch" aria-label="Collection">${regions.map((item) => `<option value="${item.id}" ${item.id === r.id ? "selected" : ""}>${item.name}</option>`).join("")}</select><button id="info">Sources</button></header>
- <div class="journey"><div class="panel">
+  document.body.innerHTML = `<header><a class="brand" href="./">← Railway Atlas</a><select id="switch" aria-label="Collection">${regions.map((item) => `<option value="${item.id}" ${item.id === r.id ? "selected" : ""}>${item.name}</option>`).join("")}</select><a href="stations.html?region=anglo-scottish" id="directory">Stations</a><button id="info">Sources</button></header>
+ <div class="journey"><div class="panel" id="routePanel"><button id="hidePanel">Done ×</button>
  <div class="eyebrow">Intercity corridor · December 2026</div><h1>${r.name}</h1>
  <select id="section" aria-label="Journey section">${r.sections.map(([n], i) => `<option value="${i}">${n}</option>`).join("")}</select>
  <div class="tabs"><button id="today">08:12 service</button><button id="past">Route history</button></div>
  <div id="reader"></div></div>
- <div class="plot"><div id="routeMap" aria-label="Interactive railway map"></div><button id="reset">Fit section</button><div id="legend"></div></div></div>
+ <div class="plot"><div id="routeMap" aria-label="Interactive railway map"></div><button id="reset">Fit section</button><div id="legend"></div>
+ <div id="player" hidden>
+ <div><b>2014 · Via Wigan</b><output id="kilometres"></output></div>
+ <input id="distance" aria-label="Distance along the historic route in kilometres" type="range" min="0" step="any" value="0">
+ <div><button id="play">Play</button><select id="speed" aria-label="Playback speed"><option value="2">Slow</option><option value="8" selected>Normal</option><option value="20">Fast</option></select><label><input type="checkbox" id="follow"> Follow</label></div>
+ <small>Distance replay · no timetable timings</small></div>
+ <nav id="routeDock"><button id="routesButton" aria-controls="routePanel" aria-expanded="false">Routes</button><button id="oldRoute">▶︎ 2014 via Wigan</button><a href="${root}preston.html">History</a></nav></div></div>
  <dialog id="credits"><button id="dismiss">Close ×</button><h2>How to read the map</h2>
+ <p>The 2014 replay follows the <a href="https://www.orr.gov.uk/sites/default/files/om/s22-ftpe-15th-sa-agreement.pdf#page=32">Scottish route via Wigan</a> using modern track geometry. Playback is at a constant map distance per second. The replay does not simulate station stops or timetable times. Crosses mark former stations. <a href="?region=anglo-scottish&amp;view=history">Compare the approaches</a>.</p>
  <p>The example is the weekday 08:12 from Edinburgh in the <a href="https://www.tpexpress.co.uk/-/media/PDFs/Dec-26-TT/Drafts/DEC-26-Anglo-Scot.pdf">December 2026 Anglo-Scottish timetable</a>. Times are scheduled, with arrival shown where both times are available. Haymarket is pick-up only and Bolton is set-down only. Other journeys can differ.</p>
  <p>Lines follow connected railway geometry from OpenStreetMap via OpenFreeMap. Parallel tracks are generalised. Pins are approximate and the map does not identify individual platforms or verify a particular train’s path. Historical routes use modern track positions.</p>
  <p>The comparison covers the section between Preston and Manchester. The orange route remains in use by other trains. Diamonds mark selected places passed along the line.</p>
  <p><a href="https://github.com/chrisoldnall/railway-atlas#edinburgh-to-manchester-airport">Mapping notes</a> · <a href="${root}routes.geojson">Route GeoJSON</a> · <a href="${root}stations.geojson">Points GeoJSON</a> · <a href="https://www.tpexpress.co.uk/travel-updates/timetables">Latest timetables</a></p></dialog>`;
   el("switch").onchange = (e) =>
     (location.search = "?region=" + e.target.value);
-  el("info").onclick = () => el("credits").showModal();
+  el("info").onclick = () => {
+    pause();
+    el("credits").showModal();
+  };
   el("dismiss").onclick = () => el("credits").close();
   const q = new URLSearchParams(location.search);
+  let playingRoute = false;
   let past = q.get("view") === "history",
     part = past
       ? 5
@@ -175,6 +186,7 @@ async function corridor(r) {
     maxZoom: 17,
     zoomControl: false,
   });
+  map.fitBounds(main, {animate:false});
   L.control.zoom({ position: "topright" }).addTo(map);
   map.attributionControl
     .setPrefix(false)
@@ -202,11 +214,17 @@ async function corridor(r) {
     map.fitBounds(extent, {
       animate: false,
       paddingTopLeft: [38, map.getSize().x < 600 ? 45 : 74],
-      paddingBottomRight: [46, map.getSize().x < 600 ? 56 : 70],
+      paddingBottomRight: [46, playingRoute ? 238 : 128],
       maxZoom: 14,
     });
   }
   function focus(i) {
+    if (document.querySelector(".journey").classList.contains("expanded")) {
+      sheet(false);
+      requestAnimationFrame(() => requestAnimationFrame(() => focus(i)));
+      return;
+    }
+    pause();
     const p = places[i];
     map.setView(p.ll, Math.max(13, map.getZoom()), { animate: false });
     L.popup()
@@ -215,15 +233,32 @@ async function corridor(r) {
         "<b>" +
           p.name +
           "</b><br>" +
-          (past ? "Route history" : p.time || "Passing point"),
+          (playingRoute
+            ? "2014 route"
+            : past
+              ? "Route history"
+              : p.time || "Passing point") +
+          (p.kind === "landmark"
+            ? ""
+            : '<br><a href="stations.html?region=anglo-scottish&q=' +
+              encodeURIComponent(p.name) +
+              '">Station directory →</a>') +
+          ([13, 18].includes(i)
+            ? '<br><a href="' +
+              root +
+              "preston.html#" +
+              (i === 13 ? "Bolton" : "Wigan") +
+              '">Historical map →</a>'
+            : ""),
       )
       .openOn(map);
   }
   function dots() {
     markers.clearLayers();
-    if (past)
+    if (past || playingRoute)
       for (const [id, name, y, x, , , via, years] of lancashire.slice(0, 6)) {
-        if (mode !== "both" && mode !== via) continue;
+        if (playingRoute ? via !== "wigan" : mode !== "both" && mode !== via)
+          continue;
         const pin = L.marker([y, x], {
           title: name + " · closed",
           icon: L.divIcon({
@@ -256,7 +291,7 @@ async function corridor(r) {
         (!past && part === 0 && !call && map.getZoom() < 8.5)
       )
         continue;
-      const colour = i >= 18 ? amber : teal;
+      const colour = playingRoute || i >= 18 ? amber : teal;
       const pin = call
         ? L.circleMarker(p.ll, {
             radius: 5,
@@ -309,7 +344,125 @@ async function corridor(r) {
         interactive: false,
       }).addTo(layers);
   }
+  const join = main.reduce(
+    (best, p, i) =>
+      p.distanceTo(old.at(-1)) < main[best].distanceTo(old.at(-1)) ? i : best,
+    0,
+  );
+  const historic = [
+    ...main.slice(0, places[10].index),
+    ...old,
+    ...main.slice(join),
+  ];
+  const km = [0];
+  for (let j = 1; j < historic.length; j++)
+    km.push(km[j - 1] + historic[j - 1].distanceTo(historic[j]) / 1000);
+  const token = L.circleMarker(historic[0], {
+    radius: 8,
+    weight: 3,
+    color: "#fff",
+    fillColor: "#b34714",
+    fillOpacity: 1,
+    interactive: false,
+  });
+  const scrub = el("distance");
+  scrub.max = km.at(-1);
+  let frame = 0,
+    last = 0;
+  function position(distance) {
+    const d = Math.min(km.at(-1), distance);
+    scrub.value = d;
+    const j = Math.max(
+        1,
+        km.findIndex((v) => v >= d),
+      ),
+      a = historic[j - 1],
+      b = historic[j];
+    const t = (d - km[j - 1]) / (km[j] - km[j - 1] || 1);
+    token
+      .setLatLng([a.lat + t * (b.lat - a.lat), a.lng + t * (b.lng - a.lng)])
+      .bringToFront();
+    el("kilometres").textContent =
+      Math.round(d) + " / " + Math.round(km.at(-1)) + " km";
+    if (el("follow").checked)
+      map.panInside(token.getLatLng(), {
+        paddingTopLeft: [50, 70],
+        paddingBottomRight: [50, 160],
+        animate: false,
+      });
+  }
+  function pause() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    el("play").textContent = "Play";
+  }
+  function advance(now) {
+    const d =
+      Number(scrub.value) +
+      (Math.min(100, now - last) * Number(el("speed").value)) / 1000;
+    last = now;
+    position(d);
+    if (d >= km.at(-1)) pause();
+    else frame = requestAnimationFrame(advance);
+  }
+  function play() {
+    if (frame) return pause();
+    if (+scrub.value >= km.at(-1) - 0.01) position(0);
+    el("play").textContent = "Pause";
+    last = performance.now();
+    frame = requestAnimationFrame(advance);
+  }
+  el("play").onclick = play;
+  scrub.oninput = () => {
+    pause();
+    position(+scrub.value);
+  };
+  el("follow").onchange = () => {
+    if (el("follow").checked)
+      map.setView(token.getLatLng(), 11, { animate: false });
+    else fit();
+  };
+  function sheet(open) {
+    document.querySelector(".journey").classList.toggle("expanded", open);
+    el("routesButton").setAttribute("aria-expanded", open);
+    el("routesButton").textContent = open ? "Close routes" : "Routes";
+    if (open) {
+      pause();
+      el("follow").checked = false;
+    }
+  }
+  el("routesButton").onclick = () =>
+    sheet(!document.querySelector(".journey").classList.contains("expanded"));
+  el("hidePanel").onclick = () => sheet(false);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") sheet(false);
+  });
+  function replay() {
+    sheet(false);
+    past = false;
+    part = 0;
+    playingRoute = true;
+    render();
+    position(0);
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) play();
+  }
+  el("oldRoute").onclick = () => {
+    if (playingRoute) {
+      playingRoute = false;
+      render();
+    } else replay();
+  };
+
   function render() {
+    pause();
+    token.remove();
+    el("follow").checked = false;
+    el("player").hidden = !playingRoute;
+    el("legend").hidden = playingRoute;
+    el("oldRoute").textContent = playingRoute
+      ? "Today’s route"
+      : "▶︎ 2014 via Wigan";
+    el("oldRoute").setAttribute("aria-pressed", playingRoute);
     layers.clearLayers();
     el("section").value = part;
     el("today").setAttribute("aria-pressed", !past);
@@ -318,7 +471,28 @@ async function corridor(r) {
       active = main.slice(places[a].index, places[b].index + 1);
     extent = past && mode !== "bolton" ? active.concat(old) : active;
     selected = Array.from({ length: b - a + 1 }, (_, j) => a + j);
-    if (past) {
+    if (playingRoute) {
+      selected = selected
+        .filter((i) => i <= 10 || i >= 15)
+        .concat([18, 19, 20]);
+      extent = historic;
+      line(historic, amber);
+      token.addTo(map);
+      el("reader").innerHTML =
+        '<p>Edinburgh to Manchester Airport via Wigan North Western and Eccles. Points along the route include places passed without stopping.</p><button id="compare" class="compare">Compare both alignments →</button><div class="stops">' +
+        [0, 1, 4, 5, 6, 8, 9, 10, 18, 19, 20, 15, 16, 17]
+          .map(
+            (i) =>
+              '<button class="via" data-point="' +
+              i +
+              '">' +
+              places[i].name +
+              "</button>",
+          )
+          .join("") +
+        "</div>";
+      el("compare").onclick = showHistory;
+    } else if (past) {
       if (mode === "wigan")
         selected = selected.filter((i) => i === 10 || i >= 15);
       if (mode !== "bolton") selected.push(18, 19, 20);
@@ -370,7 +544,11 @@ async function corridor(r) {
       "",
       "?region=" +
         r.id +
-        (past ? "&view=history&via=" + mode : "&section=" + part),
+        (playingRoute
+          ? "&view=2014"
+          : past
+            ? "&view=history&via=" + mode
+            : "&section=" + part),
     );
     el("reader").scrollTop = 0;
     fit();
@@ -378,6 +556,8 @@ async function corridor(r) {
     dots();
   }
   function showHistory() {
+    playingRoute = false;
+    sheet(true);
     past = true;
     part = 5;
     mode = "both";
@@ -385,19 +565,47 @@ async function corridor(r) {
   }
   el("section").onchange = (e) => {
     part = Number(e.target.value);
+    playingRoute = false;
+    sheet(false);
     past = false;
     render();
   };
   el("past").onclick = showHistory;
   el("today").onclick = () => {
+    playingRoute = false;
+    sheet(false);
     past = false;
     render();
   };
-  el("reset").onclick = fit;
+  el("reset").onclick = () => {
+    el("follow").checked = false;
+    fit();
+  };
   if (past && ["wigan", "bolton"].includes(q.get("via"))) mode = q.get("via");
-  render();
+  const initial = places.findIndex((p) => p.id === q.get("station"));
+  if (initial >= 18) {
+    past = true;
+    part = 5;
+    mode = "wigan";
+  }
+  if (q.get("view") === "2014") replay();
+  else render();
+  if (past && initial < 0) sheet(true);
   map.on("moveend", dots).on("zoomend", background);
-  new ResizeObserver(fit).observe(el("routeMap"));
+  let first = true;
+  new ResizeObserver(() => {
+    if (first) {
+      first = false;
+      if (initial >= 0) {
+        focus(initial);
+        history.replaceState(
+          null,
+          "",
+          "?region=" + r.id + "&station=" + places[initial].id,
+        );
+      }
+    } else fit();
+  }).observe(el("routeMap"));
   sea(map).catch(console.warn);
 }
 function historyText(mode) {

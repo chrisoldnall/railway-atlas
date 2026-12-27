@@ -910,3 +910,151 @@ body:has(#home) {
     padding: 7px;
   }
 }
+.allStations {
+  font-weight: 600;
+  text-decoration: none;
+}
+.journey {
+  display: block;
+  position: relative;
+}
+.journey .plot {
+  height: 100%;
+  width: 100%;
+}
+.journey .panel {
+  display: none;
+}
+.journey.expanded {
+  display: grid;
+}
+.journey.expanded .panel {
+  display: flex;
+  position: relative;
+}
+#hidePanel {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 13px;
+  color: #006954;
+  font-weight: bold;
+}
+#routeDock,
+#player {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100% - 12px);
+  white-space: nowrap;
+}
+#routeDock a,
+#routeDock button,
+#player button,
+#player select {
+  font: 600 14px system-ui;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 11px;
+  border-radius: 10px;
+}
+#routeDock #oldRoute,
+#player button {
+  background: #006954;
+  color: white;
+}
+#routeDock #oldRoute[aria-pressed="true"] {
+  background: #a74718;
+}
+#player {
+  display: block;
+  bottom: 88px;
+  border-radius: 14px;
+  padding: 12px 16px;
+  width: 348px;
+  font-size: 14px;
+}
+#player div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#player small {
+  display: block;
+  margin-top: 5px;
+  color: #47645e;
+}
+#distance {
+  width: 100%;
+  accent-color: #a74718;
+  display: block;
+  margin: 6px 0;
+}
+#player button,
+#player select {
+  padding: 6px 12px;
+}
+#player select {
+  background: #e4eee9;
+}
+#legend {
+  bottom: 88px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  white-space: nowrap;
+  padding: 6px 10px;
+}
+#routeMap .leaflet-control-attribution {
+  font-size: 10px;
+}
+@media (max-width: 760px) {
+  .journey.expanded {
+    grid-template-rows: 49% 51%;
+  }
+  .expanded .panel {
+    padding-top: 9px;
+  }
+  #section {
+    width: calc(100% - 68px);
+  }
+  .expanded #hidePanel {
+    top: 13px;
+  }
+  #routeDock button,
+  #routeDock a {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+  .expanded #routeDock,
+  .expanded #player {
+    display: none;
+  }
+  .expanded #legend {
+    bottom: 22px;
+  }
+  #switch {
+    display: none;
+  }
+  .journey:not(.expanded) #legend {
+    bottom: 82px;
+  }
+}
+@media (max-height: 500px) {
+  #legend {
+    display: none;
+  }
+  #player {
+    width: 240px;
+    left: 10px;
+    transform: none;
+  }
+}

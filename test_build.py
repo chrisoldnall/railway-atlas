@@ -123,3 +123,21 @@ class CorridorTests(unittest.TestCase):
         for name in photos | {s+'.webp' for s in ('Coppull','Golborne','Standish','Lostock','Agecroft','Pendleton','Bolton','Wigan')}:
             data = (folder/'media'/name).read_bytes()
             self.assertEqual(data[8:12],b'WEBP')
+
+    def test_shared_directory(self):
+        import directory
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            datasets = [region(ROOT/'regions'/k) for k in ('liverpool','anglo-scottish')]
+            directory.build(out, datasets, ROOT)
+            rows = json.loads((out/'directory.json').read_text())['records']
+            self.assertEqual(sum(r['region']=='liverpool' for r in rows), 52)
+            corridor = {r['name']:r for r in rows if r['region']=='anglo-scottish'}
+            self.assertNotIn('Shap Summit', corridor)
+            self.assertEqual(set(corridor['Preston']['routes']), {'bolton','wigan'})
+            self.assertEqual(corridor['Eccles']['routes'], ['wigan'])
+            self.assertEqual(corridor['Chorley']['routes'], ['bolton'])
+            self.assertTrue(corridor['Haymarket']['link'].startswith('./?region='))

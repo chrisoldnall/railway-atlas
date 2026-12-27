@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stations · Railway Atlas</title>
+    <link rel="stylesheet" href="stations.css?v=12" />
+    <style>
+      form {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+      input {
+        grid-column: span 2;
+      }
+      select {
+        width: 100%;
+        text-overflow: ellipsis;
+      }
+      .cards {
+        grid-template-columns: repeat(auto-fill, minmax(min(255px, 100%), 1fr));
+      }
+      .cards a[hidden] {
+        display: none;
+      }
+      .cards a {
+        padding: 0;
+        overflow: hidden;
+      }
+      .cards img {
+        border-radius: 0;
+        margin: 0;
+        width: 100%;
+        display: block;
+      }
+      .cards .summary {
+        display: block;
+        padding: 17px;
+      }
+      .cards .summary small:last-child {
+        margin: 12px 0 0;
+      }
+      .cards .service {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 156px;
+        background: #e3eee9;
+        font: 30px Georgia;
+        color: #10574d;
+      }
+      @media (max-width: 650px) {
+        form {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        #regionFilter {
+          grid-column: span 2;
+        }
+        input {
+          grid-row: 1;
+        }
+        select {
+          font-size: 14px;
+          padding: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="./">← Railway Atlas</a><a id="back" href="./">Collections</a>
+    </header>
+    <main>
+      <small id="scope"></small>
+      <h1>Stations</h1>
+      <div id="shortcuts"></div>
+      <form onsubmit="return false;">
+        <select id="regionFilter" aria-label="Collection">
+          <option value="">All collections</option>
+        </select>
+        <input
+          id="search"
+          type="search"
+          aria-label="Find a station"
+          placeholder="Find a station"
+        />
+        <select id="route" aria-label="Route"></select>
+        <select id="status" aria-label="Status">
+          <option value="">All stations</option>
+          <option value="open">Open</option>
+          <option value="closed">Closed</option>
+          <option value="remains">Remains recorded</option>
+          <option value="demolished">Demolished</option>
+          <option value="unknown">Remains unconfirmed</option>
+        </select>
+        <select id="photos" aria-label="Photographs">
+          <option value="">All photographs</option>
+          <option value="2">Compare two dates</option>
+          <option value="archive">Compare with pre-1990</option>
+          <option value="1">Single views</option>
+          <option value="os">Historic OS maps</option>
+        </select>
+        <button type="reset">Clear all filters</button>
+      </form>
+      <output aria-live="polite">Loading stations…</output>
+      <div class="cards"></div>
+    </main>
+    <script src="lancashire.js"></script>
+    <script src="directory.js"></script>
+  </body>
+</html>

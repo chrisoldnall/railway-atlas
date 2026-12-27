@@ -93,6 +93,8 @@ def build(root=ROOT):
                 import replay
                 replay.build(target, sites, routes)
         catalogue.append(meta)
+    import directory
+    directory.build(out, datasets, root)
     (out / 'regions.json').write_text(json.dumps(catalogue, indent=2))
     print(f'Built {len(catalogue)} region(s) in {out}')
     return catalogue
