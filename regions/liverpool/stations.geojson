@@ -30,7 +30,8 @@
         "name": "St Michaels",
         "status": "open",
         "note": "",
-        "id": "st-michaels"
+        "id": "st-michaels",
+        "crs": "STM"
       }
     },
     {
@@ -46,7 +47,8 @@
         "name": "Aigburth",
         "status": "open",
         "note": "",
-        "id": "aigburth"
+        "id": "aigburth",
+        "crs": "AIG"
       }
     },
     {
@@ -62,7 +64,8 @@
         "name": "Cressington",
         "status": "open",
         "note": "",
-        "id": "cressington"
+        "id": "cressington",
+        "crs": "CSG"
       }
     },
     {
@@ -94,7 +97,8 @@
         "name": "Hunts Cross",
         "status": "open",
         "note": "",
-        "id": "hunts-cross"
+        "id": "hunts-cross",
+        "crs": "HNX"
       }
     },
     {
@@ -302,7 +306,8 @@
         "name": "Liverpool South Parkway",
         "status": "open",
         "note": "",
-        "id": "liverpool-south-parkway"
+        "id": "liverpool-south-parkway",
+        "crs": "LPY"
       }
     },
     {
@@ -318,7 +323,8 @@
         "name": "Brunswick",
         "status": "open",
         "note": "",
-        "id": "brunswick"
+        "id": "brunswick",
+        "crs": "BRW"
       }
     },
     {
@@ -334,7 +340,8 @@
         "name": "Liverpool Central",
         "status": "open",
         "note": "",
-        "id": "liverpool-central"
+        "id": "liverpool-central",
+        "crs": "LVC"
       }
     },
     {
@@ -350,7 +357,8 @@
         "name": "Moorfields",
         "status": "open",
         "note": "The Northern Line platforms opened in 1977 beside the former Exchange terminus.",
-        "id": "moorfields"
+        "id": "moorfields",
+        "crs": "MRF"
       }
     },
     {
@@ -366,7 +374,8 @@
         "name": "Sandhills",
         "status": "open",
         "note": "",
-        "id": "sandhills"
+        "id": "sandhills",
+        "crs": "SDL"
       }
     },
     {
@@ -382,7 +391,8 @@
         "name": "Bank Hall",
         "status": "open",
         "note": "",
-        "id": "bank-hall"
+        "id": "bank-hall",
+        "crs": "BAH"
       }
     },
     {
@@ -398,7 +408,8 @@
         "name": "Bootle Oriel Road",
         "status": "open",
         "note": "",
-        "id": "bootle-oriel-road"
+        "id": "bootle-oriel-road",
+        "crs": "BOT"
       }
     },
     {
@@ -414,7 +425,8 @@
         "name": "Bootle New Strand",
         "status": "open",
         "note": "",
-        "id": "bootle-new-strand"
+        "id": "bootle-new-strand",
+        "crs": "BNW"
       }
     },
     {
@@ -430,7 +442,8 @@
         "name": "Seaforth & Litherland",
         "status": "open",
         "note": "",
-        "id": "seaforth-litherland"
+        "id": "seaforth-litherland",
+        "crs": "SFL"
       }
     },
     {
@@ -446,7 +459,8 @@
         "name": "Waterloo",
         "status": "open",
         "note": "",
-        "id": "waterloo"
+        "id": "waterloo",
+        "crs": "WLO"
       }
     },
     {
@@ -462,7 +476,8 @@
         "name": "Blundellsands & Crosby",
         "status": "open",
         "note": "",
-        "id": "blundellsands-crosby"
+        "id": "blundellsands-crosby",
+        "crs": "BLN"
       }
     },
     {
@@ -478,7 +493,8 @@
         "name": "Hall Road",
         "status": "open",
         "note": "",
-        "id": "hall-road"
+        "id": "hall-road",
+        "crs": "HLR"
       }
     },
     {
@@ -494,7 +510,8 @@
         "name": "Hightown",
         "status": "open",
         "note": "",
-        "id": "hightown"
+        "id": "hightown",
+        "crs": "HTO"
       }
     },
     {
@@ -510,7 +527,8 @@
         "name": "Formby",
         "status": "open",
         "note": "",
-        "id": "formby"
+        "id": "formby",
+        "crs": "FBY"
       }
     },
     {
@@ -526,7 +544,8 @@
         "name": "Freshfield",
         "status": "open",
         "note": "",
-        "id": "freshfield"
+        "id": "freshfield",
+        "crs": "FRE"
       }
     },
     {
@@ -542,7 +561,8 @@
         "name": "Ainsdale",
         "status": "open",
         "note": "",
-        "id": "ainsdale"
+        "id": "ainsdale",
+        "crs": "ANS"
       }
     },
     {
@@ -558,7 +578,8 @@
         "name": "Hillside",
         "status": "open",
         "note": "",
-        "id": "hillside"
+        "id": "hillside",
+        "crs": "HIL"
       }
     },
     {
@@ -574,7 +595,8 @@
         "name": "Birkdale",
         "status": "open",
         "note": "",
-        "id": "birkdale"
+        "id": "birkdale",
+        "crs": "BDL"
       }
     },
     {
@@ -590,7 +612,8 @@
         "name": "Southport",
         "status": "open",
         "note": "",
-        "id": "southport"
+        "id": "southport",
+        "crs": "SOP"
       }
     },
     {
@@ -606,7 +629,8 @@
         "name": "Kirkdale",
         "status": "open",
         "note": "",
-        "id": "kirkdale"
+        "id": "kirkdale",
+        "crs": "KKD"
       }
     },
     {
@@ -622,7 +646,8 @@
         "name": "Walton",
         "status": "open",
         "note": "",
-        "id": "walton"
+        "id": "walton",
+        "crs": "WAO"
       }
     },
     {
@@ -638,7 +663,8 @@
         "name": "Orrell Park",
         "status": "open",
         "note": "",
-        "id": "orrell-park"
+        "id": "orrell-park",
+        "crs": "OPK"
       }
     },
     {
@@ -654,7 +680,8 @@
         "name": "Aintree",
         "status": "open",
         "note": "",
-        "id": "aintree"
+        "id": "aintree",
+        "crs": "AIN"
       }
     },
     {
@@ -670,7 +697,8 @@
         "name": "Old Roan",
         "status": "open",
         "note": "",
-        "id": "old-roan"
+        "id": "old-roan",
+        "crs": "ORN"
       }
     },
     {
@@ -686,7 +714,8 @@
         "name": "Maghull",
         "status": "open",
         "note": "",
-        "id": "maghull"
+        "id": "maghull",
+        "crs": "MAG"
       }
     },
     {
@@ -702,7 +731,8 @@
         "name": "Maghull North",
         "status": "open",
         "note": "",
-        "id": "maghull-north"
+        "id": "maghull-north",
+        "crs": "MNS"
       }
     },
     {
@@ -718,7 +748,8 @@
         "name": "Town Green",
         "status": "open",
         "note": "",
-        "id": "town-green"
+        "id": "town-green",
+        "crs": "TWN"
       }
     },
     {
@@ -734,7 +765,8 @@
         "name": "Aughton Park",
         "status": "open",
         "note": "",
-        "id": "aughton-park"
+        "id": "aughton-park",
+        "crs": "AUG"
       }
     },
     {
@@ -750,7 +782,8 @@
         "name": "Ormskirk",
         "status": "open",
         "note": "",
-        "id": "ormskirk"
+        "id": "ormskirk",
+        "crs": "OMS"
       }
     },
     {
@@ -766,7 +799,8 @@
         "name": "Rice Lane",
         "status": "open",
         "note": "",
-        "id": "rice-lane"
+        "id": "rice-lane",
+        "crs": "RIL"
       }
     },
     {
@@ -782,7 +816,8 @@
         "name": "Fazakerley",
         "status": "open",
         "note": "",
-        "id": "fazakerley"
+        "id": "fazakerley",
+        "crs": "FAZ"
       }
     },
     {
@@ -798,7 +833,8 @@
         "name": "Kirkby",
         "status": "open",
         "note": "",
-        "id": "kirkby"
+        "id": "kirkby",
+        "crs": "KIR"
       }
     },
     {
@@ -814,7 +850,8 @@
         "name": "Headbolt Lane",
         "status": "open",
         "note": "",
-        "id": "headbolt-lane"
+        "id": "headbolt-lane",
+        "crs": "HBL"
       }
     },
     {

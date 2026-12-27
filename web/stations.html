@@ -54,15 +54,49 @@
         form {
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
-        #regionFilter {
-          grid-column: span 2;
-        }
+
         input {
           grid-row: 1;
         }
         select {
           font-size: 14px;
           padding: 10px;
+        }
+      }
+      #maps {
+        display: flex;
+        gap: 6px;
+        margin: 0 0 16px;
+        flex-wrap: wrap;
+      }
+      #maps button {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background: white;
+        color: #103138;
+        font-weight: 600;
+        font-size: 15px;
+      }
+      #maps button[aria-pressed="true"] {
+        background: #103138;
+        color: white;
+      }
+      #maps b {
+        background: #deede6;
+        color: #103138;
+        border-radius: 1em;
+        padding: 2px 9px;
+        font: 600 13px system-ui;
+      }
+      #shortcuts {
+        font: 14px system-ui;
+      }
+      @media (max-width: 660px) {
+        #maps button {
+          width: 100%;
+          padding: 9px 12px;
         }
       }
     </style>
@@ -74,20 +108,18 @@
     <main>
       <small id="scope"></small>
       <h1>Stations</h1>
+      <nav id="maps" aria-label="Filter stations by map"></nav>
       <div id="shortcuts"></div>
       <form onsubmit="return false;">
-        <select id="regionFilter" aria-label="Collection">
-          <option value="">All collections</option>
-        </select>
         <input
           id="search"
           type="search"
           aria-label="Find a station"
-          placeholder="Find a station"
+          placeholder="Station name or code"
         />
         <select id="route" aria-label="Route"></select>
         <select id="status" aria-label="Status">
-          <option value="">All stations</option>
+          <option value="">Any status</option>
           <option value="open">Open</option>
           <option value="closed">Closed</option>
           <option value="remains">Remains recorded</option>
@@ -105,8 +137,23 @@
       </form>
       <output aria-live="polite">Loading stations…</output>
       <div class="cards"></div>
+      <footer>
+        <small
+          >Additional station data ©
+          <a href="https://github.com/davwheat/uk-railway-stations">davwheat</a
+          >,
+          <a href="https://github.com/trainline-eu/stations#licence"
+            >Trainline EU and contributors</a
+          >
+          including OpenStreetMap.
+          <a href="regions/anglo-scottish/stations.geojson">Corridor data</a> ·
+          <a href="regions/liverpool/stations.geojson">Liverpool data</a> ·
+          <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a
+          >.</small
+        >
+      </footer>
     </main>
-    <script src="lancashire.js"></script>
-    <script src="directory.js"></script>
+
+    <script src="directory.js?v=14"></script>
   </body>
 </html>

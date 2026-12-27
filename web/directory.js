@@ -1,14 +1,34 @@
 async function directory() {
-  const { records, collections } = await (await fetch("directory.json")).json();
+  const { records, collections } = await (
+    await fetch("directory.json?v=14")
+  ).json();
   const form = document.querySelector("form"),
-    [region, search, route, status, photos] = form.elements;
+    [search, route, status, photos] = form.elements;
   const params = new URLSearchParams(location.search);
-  for (const [key, c] of Object.entries(collections))
-    region.add(new Option(c.name, key));
+  const scope = document.getElementById("maps");
+  let region = Object.hasOwn(collections, params.get("region"))
+    ? params.get("region")
+    : "";
+  for (const [id, title] of [
+    ["", "All stations"],
+    ...Object.entries(collections).map(([k, v]) => [k, v.name]),
+  ]) {
+    const button = document.createElement("button");
+    button.dataset.region = id;
+    button.textContent = title;
+    const count = document.createElement("b");
+    count.textContent = records.filter((r) => !id || r.region === id).length;
+    button.append(count);
+    button.onclick = () => {
+      region = id;
+      form.reset();
+    };
+    scope.append(button);
+  }
   function options() {
     route.replaceChildren(new Option("All routes", ""));
     for (const [key, c] of Object.entries(collections)) {
-      if (region.value && key !== region.value) continue;
+      if (region && key !== region) continue;
       const group = document.createElement("optgroup");
       group.label = c.name;
       for (const [id, name] of Object.entries(c.routes))
@@ -21,41 +41,13 @@ async function directory() {
     if (v && (!input.options || [...input.options].some((o) => o.value === v)))
       input.value = v;
   }
-  restore(region, "region");
+
   options();
   restore(search, "q");
   restore(route, "route");
   restore(status, "status");
   restore(photos, "photos");
-  const corridor = "anglo-scottish",
-    root = "regions/" + corridor + "/";
-  if (collections[corridor])
-    for (const [id, name, , , , , via, period] of lancashire) {
-      let record = records.find(
-        (r) =>
-          r.region === corridor &&
-          r.name ===
-            (id === "Bolton"
-              ? "Bolton"
-              : id === "Wigan"
-                ? "Wigan North Western"
-                : name),
-      );
-      if (!record) {
-        record = {
-          name,
-          state: "closed",
-          region: corridor,
-          routes: [via],
-          period,
-          years: [],
-          link: root + "preston.html#" + id,
-        };
-        records.push(record);
-      }
-      record.os = true;
-      record.image = root + "media/" + id + ".webp";
-    }
+  const corridor = "anglo-scottish";
   const normal = (s) => s.toLowerCase().replace(/&|\band\b|[^a-z0-9]/g, "");
   for (const r of records.sort((a, b) => a.name.localeCompare(b.name))) {
     const a = document.createElement("a");
@@ -74,36 +66,38 @@ async function directory() {
       (r.image
         ? '<img loading="lazy" alt="" src="' + r.image + '">'
         : '<span class="service">' +
-          (r.time || collections[r.region].routes[r.routes[0]]) +
+          (r.crs || r.time || collections[r.region].routes[r.routes[0]]) +
           "</span>") +
       '<span class="summary"><small></small><span></span><small></small></span>';
     const block = a.lastChild;
-    block.firstChild.textContent = label + " · " + collections[r.region].name;
+    block.firstChild.textContent =
+      label + (r.crs ? " · " + r.crs : "") + " · " + collections[r.region].name;
     block.children[1].textContent = r.name;
     block.lastChild.textContent = detail;
     document.querySelector(".cards").append(a);
     r.card = a;
   }
   function update() {
-    const c = collections[region.value],
+    for (const button of scope.children)
+      button.setAttribute("aria-pressed", button.dataset.region === region);
+    const c = collections[region],
       back = document.getElementById("back");
-    document.getElementById("scope").textContent = c
-      ? c.name
-      : "All collections";
+    document.getElementById("scope").textContent = c ? c.name : "Railway Atlas";
     document.getElementById("shortcuts").innerHTML =
-      region.value === "liverpool"
+      region === "liverpool"
         ? '<a href="regions/liverpool/1911.html">1911 timetable</a> · <a href="regions/liverpool/stations/blundellsands-crosby.html#timeline">Crosby timeline</a>'
-        : region.value === corridor
+        : region === corridor
           ? '<a href="./?region=anglo-scottish&view=2014">2014 via Wigan</a> · <a href="regions/anglo-scottish/preston.html">Route history</a>'
           : "";
-    back.href = c ? "./?region=" + region.value : "./";
+    back.href = c ? "./?region=" + region : "./";
     back.textContent = c ? "View map →" : "Collections";
     let count = 0;
     for (const r of records) {
       const f = photos.value;
       const visible =
-        (!region.value || r.region === region.value) &&
-        normal(r.name).includes(normal(search.value)) &&
+        (!region || r.region === region) &&
+        (normal(r.name).includes(normal(search.value)) ||
+          r.crs.toLowerCase() === search.value.trim().toLowerCase()) &&
         (!route.value ||
           r.routes.some((id) => r.region + "/" + id === route.value)) &&
         (!status.value ||
@@ -122,7 +116,7 @@ async function directory() {
     const url = new URL(location.href);
     url.search = "";
     for (const [k, v] of Object.entries({
-      region: region.value,
+      region: region,
       q: search.value,
       route: route.value,
       status: status.value,
@@ -131,9 +125,9 @@ async function directory() {
       if (v) url.searchParams.set(k, v);
     history.replaceState(null, "", url);
   }
-  form.oninput = (e) => {
-    if (e.target === region) options();
-    update();
+  form.oninput = update;
+  form.querySelector("button").onclick = () => {
+    region = "";
   };
   form.onreset = () =>
     setTimeout(() => {

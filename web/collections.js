@@ -116,7 +116,7 @@ async function preview(node, r) {
 }
 async function home() {
   el("home").innerHTML =
-    `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">Stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
+    `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">All stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
  <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
   for (const r of await read("regions.json?v=10")) {
     const a = document.createElement("a");
@@ -136,7 +136,7 @@ async function corridor(r) {
   const root = "regions/" + r.id + "/";
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
-    read(root + "stations.geojson"),
+    read(root + "stations.geojson?v=14"),
     read("regions.json?v=10"),
   ]);
   const [main, old] = tracks.features.map(coords);
@@ -246,7 +246,10 @@ async function corridor(r) {
             ? "2014 route"
             : past
               ? "Route history"
-              : p.time || "Passing point") +
+              : p.time ||
+                (p.kind === "station"
+                  ? "Passed by the 08:12"
+                  : "Passing point")) +
           (p.kind === "landmark"
             ? ""
             : '<br><a href="stations.html?region=anglo-scottish&q=' +
@@ -265,10 +268,18 @@ async function corridor(r) {
   function dots() {
     markers.clearLayers();
     if ((past || playingRoute) && (part === 5 || map.getZoom() >= 9))
-      for (const [id, name, y, x, , , via, years] of lancashire.slice(0, 6)) {
+      for (const {
+        archive: id,
+        name,
+        ll,
+        via,
+        period: years,
+        kind,
+      } of places) {
+        if (kind !== "former") continue;
         if (playingRoute ? via !== "wigan" : mode !== "both" && mode !== via)
           continue;
-        const pin = L.marker([y, x], {
+        const pin = L.marker(ll, {
           title: name + " · closed",
           icon: L.divIcon({
             className: "former",
@@ -300,7 +311,7 @@ async function corridor(r) {
         (part === 0 && !call && map.getZoom() < 8.5 && i !== 18)
       )
         continue;
-      const colour = playingRoute || i >= 18 ? amber : teal;
+      const colour = playingRoute || p.via === "wigan" ? amber : teal;
       const pin = call
         ? L.circleMarker(p.ll, {
             radius: 5,
@@ -322,7 +333,7 @@ async function corridor(r) {
         .replace(" North Lakes", "")
         .replace("Edinburgh Waverley", "Edinburgh");
       const w = name.length * 7.3 + 20;
-      for (const sign of i >= 18 || pt.x + w > map.getSize().x
+      for (const sign of p.via === "wigan" || pt.x + w > map.getSize().x
         ? [-1, 1]
         : [1, -1]) {
         const a = pt.x + (sign === 1 ? 8 : -w),
@@ -511,6 +522,17 @@ async function corridor(r) {
         }).addTo(layers);
       line(active, teal);
     }
+    places.forEach((p, i) => {
+      if (!p.intermediate) return;
+      if (p.via === "wigan") {
+        if (view !== "bolton") selected.push(i);
+      } else if (
+        (view !== "wigan" || p.shared) &&
+        p.index >= places[a].index &&
+        p.index <= places[b].index
+      )
+        selected.push(i);
+    });
     const jump = el("jump");
     jump.replaceChildren(new Option("Find a station or landmark…", ""));
     for (const i of selected
@@ -585,7 +607,7 @@ async function corridor(r) {
   };
   if (past && ["wigan", "bolton"].includes(q.get("via"))) mode = q.get("via");
   const initial = places.findIndex((p) => p.id === q.get("station"));
-  if (initial >= 18) {
+  if (places[initial]?.via === "wigan") {
     past = true;
     part = 5;
     mode = "wigan";

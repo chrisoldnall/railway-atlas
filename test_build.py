@@ -141,3 +141,14 @@ class CorridorTests(unittest.TestCase):
             self.assertEqual(corridor['Eccles']['routes'], ['wigan'])
             self.assertEqual(corridor['Chorley']['routes'], ['bolton'])
             self.assertTrue(corridor['Haymarket']['link'].startswith('./?region='))
+            self.assertEqual(len(rows), 99)
+            self.assertEqual(len(corridor), 47)
+            self.assertEqual(sum(r['state']!='open' for r in corridor.values()), 6)
+            self.assertEqual(corridor['Patricroft']['routes'], ['wigan'])
+            self.assertEqual(corridor['Slateford']['crs'], 'SLA')
+            self.assertEqual(corridor['Deansgate']['routes'], ['bolton','wigan'])
+            self.assertEqual(len({r['link'] for r in rows}), len(rows))
+            for row in rows:
+                self.assertTrue(row['routes'])
+                if row['state']=='open':
+                    self.assertRegex(row['crs'], r'^[A-Z]{3}$')
