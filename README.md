@@ -48,3 +48,13 @@ The intended deployment is [Railway Atlas](https://chrisoldnall.github.io/railwa
 - [8D Association](https://8dassociation.org/), [Class 507 Preservation Society](https://www.class507.org.uk/railway200/merseyrail-underground/) and [Merseyrail](https://www.merseyrail.org/).
 
 Third-party materials retain their own terms. No blanket licence is applied.
+
+## Edinburgh to Manchester Airport
+
+[Open the journey](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish) or [compare approaches to Manchester](https://chrisoldnall.github.io/railway-atlas/?region=anglo-scottish&view=history). This first corridor has a dedicated reader in web/collections.js. The section ranges in region.json index the ordered points in stations.geojson. Each point indexes its own route geometry. Keep those references aligned if editing. The Wigan line begins at Preston and hands back to the main route near Deansgate. The historical flag describes the Scottish service using that route, not a closed railway.
+
+The calls and timings follow the [December 2026 weekday timetable](https://www.tpexpress.co.uk/-/media/PDFs/Dec-26-TT/Drafts/DEC-26-Anglo-Scot.pdf), 08:12 from Edinburgh. Additional landmarks have no time. The selector shows dated service examples rather than a complete history of each track.
+
+Geometry and regional cartography are derived from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL via [OpenFreeMap](https://openfreemap.org/) snapshot 20261220_080001_pt. The railway trace follows connected rail features from zoom 12, with zoom 14 detail at Edinburgh, Carstairs, Lowton and Manchester. Short joins between nearby vertices bridge tile boundaries and parallel tracks. Generalisation and snapping introduce uncertainty, especially at junctions. The trace is for corridor interpretation, not individual running lines. The base64 file holds gzipped JSON of simplified zoom 8 paths in tile units relative to tile 126/82, extent 4096. The build decodes it to land.bin. Street detail uses online OSM tiles at zoom 12 and above.
+
+Further sources include the [Shap summit gradient post](https://www.lakesguides.co.uk/html/lgaz/lk10326.htm), [Beattock Summit](https://www.railscot.co.uk/locations/B/Beattock_Summit/) and the linked records in the Preston to Manchester history.

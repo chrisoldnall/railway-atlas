@@ -88,3 +88,28 @@ class ExpansionTests(unittest.TestCase):
             (folder / 'stations.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=stations[:1])))
             with self.assertRaisesRegex(ValueError, 'station references'):
                 build(root)
+
+
+class CorridorTests(unittest.TestCase):
+    def test_anglo_scottish(self):
+        import gzip
+        import base64
+        import json
+        folder = ROOT / 'regions' / 'anglo-scottish'
+        meta, sites, tracks = region(folder)
+        self.assertEqual(meta['type'], 'corridor')
+        self.assertEqual(len(meta['sections']), 7)
+        self.assertEqual(len([s for s in sites.values() if s['properties']['time']]), 12)
+        for route in tracks.values():
+            path = route['geometry']['coordinates']
+            indices = []
+            for key in route['properties']['stops']:
+                point = sites[key]
+                index = point['properties']['index'] if key != 'preston' or route['properties']['id']=='bolton' else 0
+                indices.append(index)
+                x,y = point['geometry']['coordinates']
+                u,v = path[index]
+                self.assertLess(abs(x-u)+abs(y-v), 0.0001)
+            self.assertEqual(indices, sorted(set(indices)))
+        data = json.loads(gzip.decompress(base64.b64decode((folder/'land.b64').read_bytes())))
+        self.assertTrue(data['ocean'] and data['motorway'])

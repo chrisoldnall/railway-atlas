@@ -114,11 +114,12 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=3");
+  const regions = await read("regions.json?v=10");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
-    ) || regions[0];
+    ) || regions.find(r=>r.id==="liverpool") || regions[0];
+  if(region.type==="corridor") return corridor(region);
   for (const item of regions) el("region").add(new Option(item.name, item.id));
   el("region").value = region.id;
   el("region").onchange = (e) =>

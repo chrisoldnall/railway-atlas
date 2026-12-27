@@ -6,11 +6,11 @@
     <meta name="theme-color" content="#102f36" />
     <title>Railway Atlas</title>
     <link rel="stylesheet" href="vendor/leaflet.css" />
-    <link rel="stylesheet" href="style.css?v=9" />
+    <link rel="stylesheet" href="style.css?v=10" />
   </head>
   <body>
     <header>
-      <div class="brand">
+      <a class="brand" href="./" aria-label="Railway Atlas home">
         <svg
           width="36"
           height="34"
@@ -25,7 +25,7 @@
           <circle cx="5" cy="5" r="3" fill="#95e5c0" />
           <circle cx="30" cy="5" r="3" fill="#ffaf72" /></svg
         >Railway Atlas
-      </div>
+      </a>
       <select id="region" aria-label="Region"></select>
       <a id="directory" hidden>Stations</a><button id="info">About</button>
     </header>
@@ -131,6 +131,11 @@
       <a id="linefile">Routes</a> · <a id="pointfile">Stations</a>
     </dialog>
     <script src="vendor/leaflet.js"></script>
-    <script src="atlas.js?v=9"></script>
+    <script>
+      const requested = new URLSearchParams(location.search).get("region");
+      if(!requested) document.body.innerHTML='<div id="home"></div>';
+    </script>
+    <script src="atlas.js?v=10"></script>
+    <script src="collections.js?v=10"></script>
   </body>
 </html>

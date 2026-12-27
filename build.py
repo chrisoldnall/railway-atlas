@@ -1,5 +1,6 @@
 """Discover regional datasets and build a static Railway Atlas."""
 import json
+import base64
 import math
 from pathlib import Path
 import re
@@ -73,6 +74,8 @@ def build(root=ROOT):
         target.mkdir(parents=True)
         for filename in ['stations.geojson', 'routes.geojson']:
             shutil.copyfile(folder / filename, target / filename)
+        if (folder / 'land.b64').exists():
+            (target / 'land.bin').write_bytes(base64.b64decode((folder / 'land.b64').read_bytes()))
         if meta.get('story'):
             shutil.copytree(folder / 'story', target, dirs_exist_ok=True)
             if meta['id'] == 'liverpool':

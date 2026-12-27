@@ -1,0 +1,14 @@
+{
+ "name":"Edinburgh to Manchester Airport",
+ "type":"corridor",
+ "description":"Follow the 08:12 from Waverley over Beattock and Shap, then compare the two approaches to Manchester.",
+ "sections":[
+ ["Whole journey",0,17],
+ ["Waverley to Carstairs",0,2],
+ ["Carstairs to Carlisle",2,5],
+ ["Carlisle to Oxenholme",5,8],
+ ["Oxenholme to Preston",8,10],
+ ["Preston to Manchester",10,16],
+ ["Piccadilly to the airport",16,17]
+ ]
+}
