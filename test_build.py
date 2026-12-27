@@ -19,6 +19,8 @@ class AtlasTests(unittest.TestCase):
                 page = (profiles / (key + ".html")).read_text()
                 self.assertIn(f'station={key}"', page)
                 self.assertIn('class="line"', page)
+                self.assertIn('class="enlarge"', page)
+                self.assertIn('https://commons.wikimedia.org/wiki/File:', page)
 
     def test_projection(self):
         x, y = project((-2.911926, 53.428724))
