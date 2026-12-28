@@ -10,7 +10,7 @@ def build(out, db):
         meta, sites, routes = c.meta, c.sites, c.routes
         names = {k: r['properties']['name'] for k, r in routes.items()}
         names.update(c.config.get('labels', {}))
-        collections[region] = dict(name=meta['name'], subtitle=meta.get('subtitle',''), routes=names,
+        collections[region] = dict(name=meta['name'], category=meta['category'], subtitle=meta.get('subtitle',''), routes=names,
                                    views={i: meta['sections'][i][0] for i in meta.get('overview', []) if i})
         for key, site in sites.items():
             p = site['properties']

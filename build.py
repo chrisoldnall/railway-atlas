@@ -67,6 +67,12 @@ def build(root=ROOT):
         shutil.copytree(root / 'web', stage)
         for key, c in db.collections.items():
             publish_collection(c, stage / 'regions' / key)
+        template = stage / 'index.html'
+        if template.exists():
+            for category in ('lines', 'regions', 'routes'):
+                (stage / (category + '.html')).write_text(template.read_text()
+                    .replace('<title>Railway Atlas', '<title>' + category.title() + ' · Railway Atlas')
+                    .replace('<html lang="en-GB">', f'<html lang="en-GB" data-page="{category}">'))
         directory.build(stage, db)
         navigator.build(stage)
         (stage / 'regions.json').write_text(json.dumps(metadata, indent=2))

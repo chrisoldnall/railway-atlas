@@ -2543,6 +2543,614 @@
           51.532395
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "london-euston",
+        "name": "London Euston",
+        "status": "open",
+        "crs": "EUS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.134191,
+          51.528853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wembley-central",
+        "name": "Wembley Central",
+        "status": "open",
+        "crs": "WMB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.296675,
+          51.552328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "harrow-and-wealdstone",
+        "name": "Harrow & Wealdstone",
+        "status": "open",
+        "crs": "HRW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.334875,
+          51.592218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bushey",
+        "name": "Bushey",
+        "status": "open",
+        "crs": "BSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.385007,
+          51.645531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watford-junction",
+        "name": "Watford Junction",
+        "status": "open",
+        "crs": "WFJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.396111,
+          51.663945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kings-langley",
+        "name": "Kings Langley",
+        "status": "open",
+        "crs": "KGL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.438411,
+          51.70631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "apsley",
+        "name": "Apsley",
+        "status": "open",
+        "crs": "APS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.462989,
+          51.732365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hemel-hempstead",
+        "name": "Hemel Hempstead",
+        "status": "open",
+        "crs": "HML"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.490762,
+          51.742062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "berkhamsted",
+        "name": "Berkhamsted",
+        "status": "open",
+        "crs": "BKM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.562498,
+          51.763638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tring",
+        "name": "Tring",
+        "status": "open",
+        "crs": "TRI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.622253,
+          51.800327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cheddington",
+        "name": "Cheddington",
+        "status": "open",
+        "crs": "CED"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.662168,
+          51.857908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "leighton-buzzard",
+        "name": "Leighton Buzzard",
+        "status": "open",
+        "crs": "LBZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.676874,
+          51.916046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bletchley",
+        "name": "Bletchley",
+        "status": "open",
+        "crs": "BLY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.736368,
+          51.995339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "milton-keynes-central",
+        "name": "Milton Keynes Central",
+        "status": "open",
+        "crs": "MKC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.774826,
+          52.034201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wolverton",
+        "name": "Wolverton",
+        "status": "open",
+        "crs": "WOL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.80476,
+          52.065978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rugby",
+        "name": "Rugby",
+        "status": "open",
+        "crs": "RUG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.250274,
+          52.379035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nuneaton",
+        "name": "Nuneaton",
+        "status": "open",
+        "crs": "NUN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.464184,
+          52.526761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "atherstone",
+        "name": "Atherstone",
+        "status": "open",
+        "crs": "ATH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.552366,
+          52.57852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "polesworth",
+        "name": "Polesworth",
+        "status": "open",
+        "crs": "PSW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.610705,
+          52.625835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tamworth",
+        "name": "Tamworth",
+        "status": "open",
+        "crs": "TAM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.687083,
+          52.63737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lichfield-trent-valley",
+        "name": "Lichfield Trent Valley",
+        "status": "open",
+        "crs": "LTV"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.800014,
+          52.6869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rugeley-trent-valley",
+        "name": "Rugeley Trent Valley",
+        "status": "open",
+        "crs": "RGL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.930309,
+          52.769451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "stafford",
+        "name": "Stafford",
+        "status": "open",
+        "crs": "STA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.122626,
+          52.803581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "crewe",
+        "name": "Crewe",
+        "status": "open",
+        "crs": "CRE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.432636,
+          53.088963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "winsford",
+        "name": "Winsford",
+        "status": "open",
+        "crs": "WSF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.494669,
+          53.190505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hartford",
+        "name": "Hartford",
+        "status": "open",
+        "crs": "HTF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.553978,
+          53.241721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "acton-bridge",
+        "name": "Acton Bridge",
+        "status": "open",
+        "crs": "ACB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.602689,
+          53.265961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "warrington-bank-quay",
+        "name": "Warrington Bank Quay",
+        "status": "open",
+        "crs": "WBQ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.603178,
+          53.385937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "carstairs",
+        "name": "Carstairs",
+        "status": "open",
+        "crs": "CRS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.669369,
+          55.691366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "carluke",
+        "name": "Carluke",
+        "status": "open",
+        "crs": "CLU"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.848934,
+          55.731117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wishaw",
+        "name": "Wishaw",
+        "status": "open",
+        "crs": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.926309,
+          55.772201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shieldmuir",
+        "name": "Shieldmuir",
+        "status": "open",
+        "crs": "SDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.957851,
+          55.777435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "motherwell",
+        "name": "Motherwell",
+        "status": "open",
+        "crs": "MTH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.995234,
+          55.791927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "uddingston",
+        "name": "Uddingston",
+        "status": "open",
+        "crs": "UDD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.086266,
+          55.823669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "newton",
+        "name": "Newton",
+        "status": "open",
+        "crs": "NTN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.133577,
+          55.818841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cambuslang",
+        "name": "Cambuslang",
+        "status": "open",
+        "crs": "CBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.173018,
+          55.819453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rutherglen",
+        "name": "Rutherglen",
+        "status": "open",
+        "crs": "RUT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.212766,
+          55.830448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "glasgow-central",
+        "name": "Glasgow Central",
+        "status": "open",
+        "crs": "GLC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2585,
+          55.858
+        ]
+      }
     }
   ]
 }

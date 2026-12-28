@@ -960,14 +960,53 @@ body:has(#home) {
 
 .endpoints { color:#265559; font-size:15px; margin:4px 0 10px }
 .railSections,.railSteps { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 }
-.railSections button,.railSteps button { background:#f7e7ec;color:#831538;padding:9px 12px;border-radius:18px;font-size:13px;font-weight:600 }
+.railSections button,.railSteps button { background:color-mix(in srgb,var(--rail) 10%,white);color:var(--rail);padding:9px 12px;border-radius:18px;font-size:13px;font-weight:600 }
 #key:has(.railStops) { display:block; color:#456066 }
-.railStops { border-left:3px solid #a62049; margin-left:6px }
+.railStops { border-left:3px solid var(--rail); margin-left:6px }
 .railStops button { width:100%; position:relative; padding:10px 8px 10px 16px; display:flex; text-align:left; justify-content:space-between; font-size:15px }
-.railStops button::before { content:""; position:absolute; left:-7px; top:15px; width:7px; height:7px; background:white; border:2px solid #a62049; border-radius:50% }
+.railStops button::before { content:""; position:absolute; left:-7px; top:15px; width:7px; height:7px; background:white; border:2px solid var(--rail); border-radius:50% }
 .railStops small { color:#657a7c }
-.railStops button:hover,.railSections button:hover,.railSteps button:hover { background:#f5d8e1 }
+.railStops button:hover,.railSections button:hover,.railSteps button:hover { background:color-mix(in srgb,var(--rail) 18%,white) }
 
 #journeyViews { display:flex; align-items:center; gap:6px; max-width:calc(100% - 24px); padding:4px }
 #overview { min-width:0; max-width:min(310px, 61vw); font-weight:600; font-size:13px; padding:8px; border-radius:7px; color:#075a4e; background:#e1f2eb; cursor:pointer }
 #reset { flex:none; padding:8px; color:#185049 }
+
+/* Network overview and collection shelves */
+#home .atlasLogo { color:var(--ink);text-decoration:none;white-space:nowrap }
+.pageLinks { display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-left:auto }
+.pageLinks a { font:600 14px system-ui;text-decoration:none;color:var(--ink);padding:9px 13px;border-radius:22px }
+.pageLinks a:hover {background:#daeae1}
+.pageLinks a[aria-current] {background:#123c3e;color:white}
+.shelfLead {font:20px Georgia;color:#48635f;margin:-10px 0 30px}
+#home.network {position:relative;display:flex;flex-direction:column;height:100dvh;max-width:none;padding:0}
+#home.network nav {padding:15px 3vw;background:#fffef9}
+#networkMap {flex:1;background:#ebf0e7;isolation:isolate;position:relative;min-height:0}
+#networkPanel,#toggleLayers {position:absolute;top:90px;left:20px;z-index:2;background:#fffef9;box-shadow:0 5px 26px #15393522,0 0 0 1px #123e3620;border-radius:19px}
+#networkPanel {width:304px;padding:20px;max-height:calc(100% - 112px);overflow:auto}
+#home .netHeading {display:flex;align-items:center;justify-content:space-between}
+#home .netHeading h1 {font:normal 29px Georgia;letter-spacing:-1px;margin:0}
+#netFit,#toggleLayers {background:#e1f0e9;color:#075b51;border-radius:15px;padding:8px 12px;font-size:13px}
+#netCount {margin:5px 0;color:#546b66;font-size:13px}
+.netCategory {display:block;margin:19px 0 6px;font:700 12px system-ui;text-decoration:none;text-transform:uppercase;letter-spacing:1.2px}
+.netRow,.netOption {display:flex;align-items:center;gap:10px;min-height:38px}
+.netRow a,.netPopup a {text-decoration:none;font-weight:550;font-size:14px}
+.netRow a {color:#13383b;flex:1}
+.netRow a:hover,.netCategory:hover,.netPopup a:hover {text-decoration:underline}
+.netRow button {font-size:19px;color:#476661;width:32px;height:34px}
+.netRow input,.netOption input {appearance:auto;width:17px;height:17px;margin:0;accent-color:#086b5d;flex:none;cursor:pointer}
+.netOption {font-size:14px;cursor:pointer}
+#groups {border-bottom:1px solid #d4e1dc;padding-bottom:14px;margin-bottom:10px}
+.netPopup {display:grid;gap:6px}
+.netPopup strong {font:22px Georgia}
+.netPopup small {color:#42645f}
+#toggleLayers {display:none}
+@media(max-width:790px){
+ #home nav {flex-wrap:wrap;row-gap:12px}
+ #home.network nav {padding:10px 4vw}
+ #home .pageLinks {order:3;width:100%;justify-content:space-between;gap:0}
+ .pageLinks a {font-size:clamp(11px,3.45vw,14px);padding:8px 1.7vw}
+ #home.network #networkPanel {display:none;top:150px;left:12px;max-height:calc(100% - 164px);width:min(323px,94vw)}
+ #home.network #networkPanel.opened {display:block}
+ #toggleLayers {display:block;top:108px;left:12px;background:#fffef9}
+}

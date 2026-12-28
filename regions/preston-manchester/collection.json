@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "local-bolton",
+    "local-wigan"
+  ],
+  "places": [
+    {
+      "id": "preston"
+    },
+    {
+      "id": "chorley"
+    },
+    {
+      "id": "bolton"
+    },
+    {
+      "id": "manchester-oxford-road"
+    },
+    {
+      "id": "manchester-piccadilly"
+    },
+    {
+      "id": "manchester-airport"
+    },
+    {
+      "id": "wigan-north-western"
+    },
+    {
+      "id": "eccles"
+    },
+    {
+      "id": "leyland"
+    },
+    {
+      "id": "euxton-balshaw-lane"
+    },
+    {
+      "id": "buckshaw-parkway"
+    },
+    {
+      "id": "adlington-lancashire"
+    },
+    {
+      "id": "blackrod"
+    },
+    {
+      "id": "horwich-parkway"
+    },
+    {
+      "id": "lostock"
+    },
+    {
+      "id": "moses-gate"
+    },
+    {
+      "id": "farnworth"
+    },
+    {
+      "id": "kearsley"
+    },
+    {
+      "id": "clifton"
+    },
+    {
+      "id": "patricroft"
+    },
+    {
+      "id": "salford-crescent"
+    },
+    {
+      "id": "deansgate"
+    },
+    {
+      "id": "ardwick"
+    },
+    {
+      "id": "mauldeth-road"
+    },
+    {
+      "id": "burnage"
+    },
+    {
+      "id": "east-didsbury"
+    },
+    {
+      "id": "gatley"
+    },
+    {
+      "id": "heald-green"
+    },
+    {
+      "id": "coppull"
+    },
+    {
+      "id": "standish"
+    },
+    {
+      "id": "golborne-south"
+    },
+    {
+      "id": "lostock-lane"
+    },
+    {
+      "id": "agecroft-bridge"
+    },
+    {
+      "id": "pendleton-bridge"
+    }
+  ]
+}

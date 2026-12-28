@@ -1,6 +1,6 @@
 async function directory() {
   const { records, collections } = await (
-    await fetch("directory.json?v=22")
+    await fetch("directory.json?v=23")
   ).json();
   const form = document.querySelector("form"),
     [search, route, status, photos] = form.elements;
@@ -88,11 +88,13 @@ async function directory() {
     document.getElementById("shortcuts").innerHTML =
       region === "liverpool"
         ? '<a href="regions/liverpool/1911.html">1911 timetable</a> · <a href="regions/liverpool/stations/blundellsands-crosby.html#timeline">Crosby timeline</a>'
+        : region === "preston-manchester"
+          ? '<a href="regions/anglo-scottish/preston.html">Regional history</a> · <a href="./?region=anglo-scottish">Through service</a>'
         : region === corridor
           ? '<a href="./?region=anglo-scottish&view=2014">2014 via Wigan</a> · <a href="regions/anglo-scottish/preston.html">Route history</a>'
           : "";
     back.href = c ? "./?region=" + region : "./";
-    back.textContent = c ? "View map →" : "Collections";
+    back.textContent = c ? "View map →" : "Network";
     const seen = new Set();
     for (const r of records) {
       const f = photos.value;

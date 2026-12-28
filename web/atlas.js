@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=12");
+  const regions = await read("regions.json?v=13");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
@@ -126,20 +126,21 @@ async function start() {
     (location.search = "?region=" + e.target.value);
   const mainline = region.type === "mainline";
   const base = "regions/" + region.id + "/";
+  if (mainline) document.documentElement.style.setProperty("--rail",region.colour);
   document.querySelector("h1").textContent = region.name;
   document.title = region.name + " · Railway Atlas";
   el("description").textContent = region.description || "";
   el("directory").hidden = false;
   el("directory").href = "stations.html?region=" + region.id;
-  if (region.story) {
+  if (region.story || region.guide) {
     if (region.id === "liverpool") {
       document.querySelectorAll(".replay-link").forEach(a=>a.hidden=false);
     }
     for (const id of ["story", "mobileStory"]) {
       el(id).hidden = false;
-      el(id).href = base;
+      el(id).href = base + (region.guide || "");
     }
-    el("story").querySelector("strong").textContent = region.story;
+    el("story").querySelector("strong").textContent = region.story || region.guideTitle;
   }
   el("linefile").href = base + "routes.geojson";
   el("pointfile").href = base + "stations.geojson";
@@ -220,11 +221,14 @@ async function start() {
     map.setMinZoom(Math.floor(map.getZoom()));
     map.setMaxZoom(19);
     map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a>');
-    sea(map, base).catch(console.warn);
+    sea(map, "regions/east-coast/").catch(console.warn);
     const detail = () => layerMode(map.getZoom() >= 8);
     map.on("zoomend", detail);
     detail();
-  } else layerMode(true);
+  } else {
+    layerMode(true);
+    if (region.guide) sea(map, "regions/anglo-scottish/").catch(console.warn);
+  }
   el("street").onclick = () => {
     layerMode(true);
     updateLabels();
@@ -488,7 +492,7 @@ async function start() {
       for (const {p,marker} of markers) {
         const major = priority.includes(p.id);
         marker.setStyle({radius: major ? 6 : 4, weight: major || map.getZoom() >= 9 ? 2 : 0,
-          fillColor: major || map.getZoom() >= 9 ? "#871738" : region.colour});
+          fillColor: region.colour});
         if (!major) marker.setRadius(map.getZoom() >= 9 ? 5 : 2);
       }
     }

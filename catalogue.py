@@ -85,6 +85,31 @@ class Catalogue:
             type='FeatureCollection', features=[read(path) for path in lines]))
         if list(self.routes) != [path.stem for path in lines]:
             raise ValueError('Route filenames must match route IDs')
+        # A path can combine new surveyed coordinates with sections already
+        # held in the atlas. Endpoints are inclusive, including reversed legs.
+        for path in sorted((data / 'paths').glob('*.json')):
+            props = read(path)
+            points = []
+            for part in props.pop('parts'):
+                if isinstance(part, list):
+                    leg = part
+                else:
+                    line = self.routes[part['route']]['geometry']['coordinates']
+                    a, b = part['start'], part['end']
+                    if not (0 <= a < len(line) and 0 <= b < len(line)):
+                        raise ValueError(f'{path}: section outside source route')
+                    leg = line[min(a,b):max(a,b)+1]
+                    if a > b:
+                        leg.reverse()
+                if not leg or (points and math.dist(points[-1], leg[0]) > .04):
+                    raise ValueError(f'{path}: discontinuous section')
+                points.extend(leg)
+            if path.stem in self.routes:
+                raise ValueError(f'{path}: duplicate route')
+            feature = dict(type='Feature', properties=dict(props, id=path.stem),
+                           geometry=dict(type='LineString', coordinates=points))
+            self.routes.update(features(path, 'LineString',
+                                        dict(type='FeatureCollection', features=[feature])))
         self.profiles = {}
         for path in sorted((data / 'profiles').glob('*.json')):
             p = read(path)
@@ -129,6 +154,8 @@ class Catalogue:
 
     def resolve(self, folder):
         meta = read(folder / 'region.json')
+        if meta.setdefault("category", "regions") not in ("lines", "regions", "routes"):
+            raise ValueError(f'{folder}: invalid atlas category')
         config = read(folder / 'collection.json')
         if not valid_id(folder.name) or not meta['name'].strip() or config['schema'] != 1:
             raise ValueError(f'Invalid collection {folder}')
@@ -159,6 +186,7 @@ class Catalogue:
         profiles = {k: self.profiles[k] for k in sites if k in self.profiles}
         meta = dict(meta, id=folder.name, stations=len(sites), routes=len(routes))
         events = {k: self.events[k] for k in sites if k in self.events}
+        meta["hasProfiles"] = any(p["collection"] == folder.name for p in profiles.values())
         tables = {k: self.timetables[k] for k in config.get('timetables', [])}
         c = Collection(folder, meta, sites, routes, config, profiles, events, tables)
         if c.renderer not in ('mersey', 'corridor', 'map'):

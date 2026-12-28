@@ -1,0 +1,37 @@
+{
+  "name": "Via Wigan \u00b7 2014",
+  "period": "historic",
+  "stops": [
+    "preston",
+    "leyland",
+    "euxton-balshaw-lane",
+    "coppull",
+    "standish",
+    "wigan-north-western",
+    "golborne-south",
+    "patricroft",
+    "eccles",
+    "deansgate",
+    "manchester-oxford-road",
+    "manchester-piccadilly",
+    "ardwick",
+    "mauldeth-road",
+    "burnage",
+    "east-didsbury",
+    "gatley",
+    "heald-green",
+    "manchester-airport"
+  ],
+  "parts": [
+    {
+      "route": "wigan",
+      "start": 0,
+      "end": 130
+    },
+    {
+      "route": "bolton",
+      "start": 1591,
+      "end": 1665
+    }
+  ]
+}

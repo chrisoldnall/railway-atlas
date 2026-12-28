@@ -79,7 +79,7 @@ async function preview(node, r) {
   fit();
   new ResizeObserver(fit).observe(node);
   if (r.type === "mainline") {
-    await sea(map, base);
+    await sea(map, "regions/east-coast/");
   } else if (rail) await sea(map);
   else if (r.basemap)
     (await basemap(base + "assets/", r.basemap)).layer.addTo(map);
@@ -89,7 +89,11 @@ async function preview(node, r) {
       color: line.properties.period === "current" ? r.colour || teal : amber,
       interactive: false,
     }).addTo(map);
-  const names = r.type === "mainline"
+  const names = r.id === "west-coast"
+    ? [[55.858,-4.258,"Glasgow"],[54.89,-2.933,"Carlisle"],[53.756,-2.708,"Preston"],[51.529,-.134,"London","left"]]
+    : r.id === "preston-manchester"
+    ? [[53.756,-2.708,"Preston"],[53.543,-2.633,"Wigan","left"],[53.57,-2.43,"Bolton"],[53.365,-2.273,"Airport"]]
+    : r.type === "mainline"
     ? [[55.952,-3.189,"Edinburgh"],[54.968,-1.616,"Newcastle"],
        [53.958,-1.093,"York","left"],[51.532,-.123,"London","left"]]
     : rail
@@ -120,15 +124,19 @@ async function preview(node, r) {
     );
 }
 async function home() {
-  el("home").innerHTML =
-    `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">All stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
- <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
-  for (const r of await read("regions.json?v=12")) {
+  const page = document.documentElement.dataset.page;
+  const collections = await read("regions.json?v=13");
+  if (!page) return network(collections.sort((a,b)=>a.category.localeCompare(b.category)));
+  const [title, description] = shelves[page];
+  el("home").innerHTML = atlasNav(page) +
+    `<h1>${title}</h1><p class="shelfLead">${description}</p><div id="shelf"></div>
+    <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
+  for (const r of collections.filter(r=>r.category===page)) {
     const a = document.createElement("a");
     a.className = "collection";
-    a.href = "?region=" + r.id;
+    a.href = "./?region=" + r.id;
     const rail = ["corridor","mainline"].includes(r.type);
-    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${r.overview ? "Through service" : rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
+    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${r.overview ? "Through service" : rail ? "Main line" : "Regional network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
     const card = document.createElement("div");
     card.style.cssText = "display:flex;flex-direction:column;gap:12px";
     a.style.flex = "auto";
@@ -145,6 +153,11 @@ async function home() {
       }
       card.append(links);
     }
+    if (r.guide) {
+      const guide = text("a",r.guideTitle+" →");
+      guide.href = "regions/"+r.id+"/"+r.guide;
+      card.append(guide);
+    }
     el("shelf").append(card);
     preview(a.firstChild, r).catch(console.warn);
   }
@@ -158,7 +171,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=12"),
+    read("regions.json?v=13"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({

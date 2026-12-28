@@ -11,7 +11,7 @@ CREATE TABLE places (
     id TEXT PRIMARY KEY, name TEXT, status TEXT, crs TEXT, lon REAL, lat REAL,
     properties TEXT NOT NULL
 );
-CREATE TABLE collections (id TEXT PRIMARY KEY, name TEXT, renderer TEXT);
+CREATE TABLE collections (id TEXT PRIMARY KEY, name TEXT, renderer TEXT, category TEXT);
 CREATE TABLE routes (id TEXT PRIMARY KEY, name TEXT, period TEXT, geometry TEXT);
 CREATE TABLE stops (
     route TEXT REFERENCES routes, position INTEGER, place TEXT REFERENCES places,
@@ -61,7 +61,7 @@ def export(db, path):
             conn.executemany('INSERT INTO stops VALUES (?,?,?)',
                              [(key, i, stop) for i, stop in enumerate(p['stops'])])
         for key, c in db.collections.items():
-            conn.execute('INSERT INTO collections VALUES (?,?,?)', (key, c.meta['name'], c.renderer))
+            conn.execute('INSERT INTO collections VALUES (?,?,?,?)', (key, c.meta['name'], c.renderer, c.meta['category']))
             conn.executemany('INSERT INTO collection_routes VALUES (?,?,?)',
                              [(key, i, rid) for i, rid in enumerate(c.routes)])
             for i, entry in enumerate(c.config['places']):

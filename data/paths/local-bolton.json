@@ -1,0 +1,40 @@
+{
+  "name": "Via Bolton",
+  "period": "current",
+  "stops": [
+    "preston",
+    "leyland",
+    "buckshaw-parkway",
+    "chorley",
+    "adlington-lancashire",
+    "blackrod",
+    "horwich-parkway",
+    "lostock-lane",
+    "lostock",
+    "bolton",
+    "moses-gate",
+    "farnworth",
+    "kearsley",
+    "clifton",
+    "agecroft-bridge",
+    "pendleton-bridge",
+    "salford-crescent",
+    "deansgate",
+    "manchester-oxford-road",
+    "manchester-piccadilly",
+    "ardwick",
+    "mauldeth-road",
+    "burnage",
+    "east-didsbury",
+    "gatley",
+    "heald-green",
+    "manchester-airport"
+  ],
+  "parts": [
+    {
+      "route": "bolton",
+      "start": 1371,
+      "end": 1665
+    }
+  ]
+}

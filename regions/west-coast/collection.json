@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "wcml"
+  ],
+  "places": [
+    {
+      "id": "london-euston"
+    },
+    {
+      "id": "wembley-central"
+    },
+    {
+      "id": "harrow-and-wealdstone"
+    },
+    {
+      "id": "bushey"
+    },
+    {
+      "id": "watford-junction"
+    },
+    {
+      "id": "kings-langley"
+    },
+    {
+      "id": "apsley"
+    },
+    {
+      "id": "hemel-hempstead"
+    },
+    {
+      "id": "berkhamsted"
+    },
+    {
+      "id": "tring"
+    },
+    {
+      "id": "cheddington"
+    },
+    {
+      "id": "leighton-buzzard"
+    },
+    {
+      "id": "bletchley"
+    },
+    {
+      "id": "milton-keynes-central"
+    },
+    {
+      "id": "wolverton"
+    },
+    {
+      "id": "rugby"
+    },
+    {
+      "id": "nuneaton"
+    },
+    {
+      "id": "atherstone"
+    },
+    {
+      "id": "polesworth"
+    },
+    {
+      "id": "tamworth"
+    },
+    {
+      "id": "lichfield-trent-valley"
+    },
+    {
+      "id": "rugeley-trent-valley"
+    },
+    {
+      "id": "stafford"
+    },
+    {
+      "id": "crewe"
+    },
+    {
+      "id": "winsford"
+    },
+    {
+      "id": "hartford"
+    },
+    {
+      "id": "acton-bridge"
+    },
+    {
+      "id": "warrington-bank-quay"
+    },
+    {
+      "id": "wigan-north-western"
+    },
+    {
+      "id": "euxton-balshaw-lane"
+    },
+    {
+      "id": "leyland"
+    },
+    {
+      "id": "preston"
+    },
+    {
+      "id": "lancaster"
+    },
+    {
+      "id": "carnforth"
+    },
+    {
+      "id": "oxenholme-lake-district"
+    },
+    {
+      "id": "penrith-north-lakes"
+    },
+    {
+      "id": "carlisle"
+    },
+    {
+      "id": "lockerbie"
+    },
+    {
+      "id": "carstairs"
+    },
+    {
+      "id": "carluke"
+    },
+    {
+      "id": "wishaw"
+    },
+    {
+      "id": "shieldmuir"
+    },
+    {
+      "id": "motherwell"
+    },
+    {
+      "id": "uddingston"
+    },
+    {
+      "id": "newton"
+    },
+    {
+      "id": "cambuslang"
+    },
+    {
+      "id": "rutherglen"
+    },
+    {
+      "id": "glasgow-central"
+    }
+  ]
+}

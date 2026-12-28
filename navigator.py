@@ -14,6 +14,8 @@ def build(stage):
         entries.append([title, kind, path, region, keywords, image])
 
     add('Railway Atlas', 'Map', './', '', 'home collections')
+    for page in ('lines', 'regions', 'routes'):
+        add(page.title(), 'Map', page + '.html', '', 'collections network')
     add('All stations', 'Station', 'stations.html', '', 'directory')
     for key, info in directory['collections'].items():
         add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])
@@ -49,7 +51,11 @@ def build(stage):
                     '1911': 'replay timetable trains', 'explorer': 'interactive map',
                     'preston': 'Wigan Bolton', 'link': 'Moorfields Exchange',
                 }.get(file.stem, ''))
+    indexed = set()
     for row in directory['records']:
+        if row['id'] in indexed:
+            continue
+        indexed.add(row['id'])
         key = row['region']
         routes = directory['collections'][key]['routes']
         tags = [row['crs'], row['state'], *(routes.get(r, r) for r in row['routes'])]
