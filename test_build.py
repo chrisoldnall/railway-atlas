@@ -112,7 +112,11 @@ class CorridorTests(unittest.TestCase):
         c = DB.collections['anglo-scottish']
         meta, sites, tracks = c.meta, c.sites, c.routes
         self.assertEqual(meta['type'], 'corridor')
-        self.assertEqual(len(meta['sections']), 7)
+        whole, north, south, trunk = [meta['sections'][i][1:] for i in meta['overview']]
+        self.assertEqual(whole, [north[0], south[1]])
+        self.assertEqual(north[1], south[0])
+        self.assertEqual(list(sites)[north[1]], 'preston')
+        self.assertEqual([list(sites)[i] for i in trunk], ['carstairs-junction', 'euxton-junction'])
         self.assertEqual(len([s for s in sites.values() if s['properties']['time']]), 12)
         for route in tracks.values():
             path = route['geometry']['coordinates']

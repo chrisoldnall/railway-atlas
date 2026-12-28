@@ -717,7 +717,7 @@ body:has(#home) {
   height: 10px;
   border: 1px solid white;
 }
-#reset,
+#journeyViews,
 #legend {
   position: absolute;
   left: 12px;
@@ -766,7 +766,7 @@ body:has(#home) {
   gap: 10px;
 }
 @media (max-width: 760px) {
-  #reset {
+  #journeyViews {
     top: 6px;
     left: 6px;
     font-size: 11px;
@@ -967,3 +967,7 @@ body:has(#home) {
 .railStops button::before { content:""; position:absolute; left:-7px; top:15px; width:7px; height:7px; background:white; border:2px solid #a62049; border-radius:50% }
 .railStops small { color:#657a7c }
 .railStops button:hover,.railSections button:hover,.railSteps button:hover { background:#f5d8e1 }
+
+#journeyViews { display:flex; align-items:center; gap:6px; max-width:calc(100% - 24px); padding:4px }
+#overview { min-width:0; max-width:min(310px, 61vw); font-weight:600; font-size:13px; padding:8px; border-radius:7px; color:#075a4e; background:#e1f2eb; cursor:pointer }
+#reset { flex:none; padding:8px; color:#185049 }

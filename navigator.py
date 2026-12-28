@@ -17,6 +17,8 @@ def build(stage):
     add('All stations', 'Station', 'stations.html', '', 'directory')
     for key, info in directory['collections'].items():
         add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])
+        for section, title in info['views'].items():
+            add(title, 'Map', f'?region={key}&section={section}', key, 'journey section')
     for file in sorted(stage.rglob('*.html')):
         path = file.relative_to(stage)
         html = file.read_text()

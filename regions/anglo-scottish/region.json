@@ -1,9 +1,10 @@
 {
  "story":"Preston to Manchester",
- "name":"West Coast Main Line",
- "subtitle":"Edinburgh Waverley → Manchester Airport",
+ "name":"Edinburgh to Manchester Airport",
+ "subtitle":"West Coast Main Line via Preston and Bolton",
  "type":"corridor",
- "description":"Follow the 08:12 from Waverley over Beattock and Shap, then compare the two approaches to Manchester.",
+ "description":"Follow the 08:12 from Waverley or explore either side of Preston. Compare today’s route via Bolton with the 2014 run via Wigan.",
+ "overview":[0,7,8,9],
  "sections":[
  ["Whole journey",0,17],
  ["Waverley to Carstairs",0,2],
@@ -11,6 +12,9 @@
  ["Carlisle to Oxenholme",5,8],
  ["Oxenholme to Preston",8,10],
  ["Preston to Manchester",10,16],
- ["Piccadilly to the airport",16,17]
+ ["Piccadilly to the airport",16,17],
+ ["Edinburgh to Preston",0,10],
+ ["Preston to Manchester Airport",10,17],
+ ["West Coast Main Line · Carstairs to Euxton",2,11]
  ]
 }

@@ -123,12 +123,12 @@ async function home() {
   el("home").innerHTML =
     `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">All stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
  <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
-  for (const r of await read("regions.json?v=11")) {
+  for (const r of await read("regions.json?v=12")) {
     const a = document.createElement("a");
     a.className = "collection";
     a.href = "?region=" + r.id;
     const rail = ["corridor","mainline"].includes(r.type);
-    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
+    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${r.overview ? "Through service" : rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
     const card = document.createElement("div");
     card.style.cssText = "display:flex;flex-direction:column;gap:12px";
     a.style.flex = "auto";
@@ -158,7 +158,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=11"),
+    read("regions.json?v=12"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({
@@ -176,7 +176,11 @@ async function corridor(r) {
  <label><span class="swatch old" style="--c:#ba4c16"></span>Via Wigan · 2014<input id="wigan" type="checkbox"></label></div>
  <select id="section" aria-label="Journey section">${r.sections.map(([n], i) => `<option value="${i}">${n}</option>`).join("")}</select>
  <select id="jump" aria-label="Find a station or landmark"></select></div>
- <div class="plot"><div id="routeMap" aria-label="Interactive railway map"></div><button id="reset">Fit section</button><div id="legend"></div>
+ <div class="plot"><div id="routeMap" aria-label="Interactive railway map"></div><div id="journeyViews">
+ <select id="overview" aria-label="View full journey or section">
+ ${r.overview.map(i => `<option value="${i}">${r.sections[i][0]}</option>`).join("")}
+ <option hidden value="">Detailed section</option></select>
+ <button id="reset">Fit section</button></div><div id="legend"></div>
  <div id="player" hidden>
  <div><b>2014 · Via Wigan</b><output id="kilometres"></output></div>
  <input id="distance" aria-label="Distance along the historic route in kilometres" type="range" min="0" step="any" value="0">
@@ -184,6 +188,7 @@ async function corridor(r) {
  <small>Distance replay · no timetable timings</small></div>
  <nav id="routeDock"><button id="routesButton" aria-controls="routePanel" aria-expanded="false">Routes</button><button id="oldRoute">▶︎ 2014 via Wigan</button><a href="${root}preston.html">History</a></nav></div></div>
  <dialog id="credits"><button id="dismiss">Close ×</button><h2>How to read the map</h2>
+ <p>Preston divides the journey into two convenient parts. From Edinburgh the train joins the Glasgow–London trunk at <a href="https://www.networkrailmediacentre.co.uk/news/carstairs-station-to-reopen-following-successful-delivery-of-enhancement-programme">Carstairs Junction</a>. It continues through Preston to <a href="https://www.railscot.co.uk/locations/E/Euxton_Junction/4.html">Euxton Junction</a>, where the Bolton route branches off. The 2014 service continued through Wigan.</p>
  <p>The 2014 replay follows the <a href="https://www.orr.gov.uk/sites/default/files/om/s22-ftpe-15th-sa-agreement.pdf#page=32">Scottish route via Wigan</a> using modern track geometry. Playback is at a constant map distance per second. The replay does not simulate station stops or timetable times. Crosses mark former stations. <a href="?region=anglo-scottish&amp;view=history">Compare the approaches</a>.</p>
  <p>The example is the weekday 08:12 from Edinburgh in the <a href="https://www.tpexpress.co.uk/-/media/PDFs/Dec-26-TT/Drafts/DEC-26-Anglo-Scot.pdf">December 2026 Anglo-Scottish timetable</a>. Times are scheduled, with arrival shown where both times are available. Haymarket is pick-up only and Bolton is set-down only. Other journeys can differ.</p>
  <p>Lines follow connected railway geometry from OpenStreetMap via OpenFreeMap. Parallel tracks are generalised. Pins are approximate and the map does not identify individual platforms or verify a particular train’s path. Historical routes use modern track positions.</p>
@@ -197,15 +202,14 @@ async function corridor(r) {
   };
   el("dismiss").onclick = () => el("credits").close();
   const q = new URLSearchParams(location.search);
+  const full = 0, approaches = 5, airport = 8;
+  const comparable = [full, approaches, airport];
+  const requestedPart = Number(q.get("section") ?? -1);
   let playingRoute = false;
   let past = q.get("view") === "history",
     part = past
-      ? q.get("section") === "0"
-        ? 0
-        : 5
-      : r.sections[q.get("section")]
-        ? Number(q.get("section"))
-        : 0,
+      ? comparable.includes(requestedPart) ? requestedPart : approaches
+      : r.sections[requestedPart] ? requestedPart : full,
     mode = "both";
   const map = L.map("routeMap", {
     zoomSnap: 0.25,
@@ -240,7 +244,7 @@ async function corridor(r) {
     map.invalidateSize();
     map.fitBounds(extent, {
       animate: false,
-      paddingTopLeft: [38, map.getSize().x < 600 ? 45 : 74],
+      paddingTopLeft: [38, map.getSize().x < 600 ? 64 : 74],
       paddingBottomRight: [
         46,
         el("routeDock").offsetWidth === 0 ? 58 : playingRoute ? 238 : 128,
@@ -286,7 +290,7 @@ async function corridor(r) {
   }
   function dots() {
     markers.clearLayers();
-    if ((past || playingRoute) && (part === 5 || map.getZoom() >= 9))
+    if ((past || playingRoute) && (part === approaches || part === airport || map.getZoom() >= 9))
       for (const {
         id: stationId,
         name,
@@ -504,6 +508,8 @@ async function corridor(r) {
     el("oldRoute").setAttribute("aria-pressed", playingRoute);
     layers.clearLayers();
     el("section").value = part;
+    el("overview").value = r.overview.includes(part) ? String(part) : "";
+    el("overview").title = r.sections[part][0];
     const view = playingRoute ? "wigan" : past ? mode : "bolton";
     for (const button of el("routePanel").querySelectorAll("[data-mode]"))
       button.setAttribute("aria-pressed", button.dataset.mode === view);
@@ -579,7 +585,7 @@ async function corridor(r) {
         (playingRoute
           ? "&view=2014"
           : past
-            ? "&view=history&via=" + mode + (part === 0 ? "&section=0" : "")
+            ? "&view=history&via=" + mode + "&section=" + part
             : "&section=" + part),
     );
 
@@ -591,7 +597,7 @@ async function corridor(r) {
     playingRoute = false;
     mode = next;
     past = mode !== "bolton";
-    if (past && part !== 5) part = 5;
+    if (past && !comparable.includes(part)) part = approaches;
     render();
   }
   for (const button of el("routePanel").querySelectorAll("[data-mode]"))
@@ -610,14 +616,15 @@ async function corridor(r) {
   el("jump").onchange = (e) => {
     if (e.target.value !== "") focus(Number(e.target.value));
   };
-  el("section").onchange = (e) => {
+  el("overview").onchange = el("section").onchange = (e) => {
     part = Number(e.target.value);
     if (playingRoute) {
       mode = "wigan";
       past = true;
     }
     playingRoute = false;
-    if (part !== 0 && part !== 5) past = false;
+    if (!comparable.includes(part)) past = false;
+    if (e.target === el("overview")) sheet(false);
     render();
   };
   el("reset").onclick = () => {
@@ -633,7 +640,7 @@ async function corridor(r) {
   }
   if (q.get("view") === "2014") replay();
   else render();
-  if (past && initial < 0) sheet(true);
+  if (past && initial < 0 && !q.has("section")) sheet(true);
   map.on("moveend", dots).on("zoomend", background);
   let first = true;
   new ResizeObserver(() => {

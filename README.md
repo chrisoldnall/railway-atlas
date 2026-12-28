@@ -5,7 +5,7 @@ An interactive atlas of railway history and current networks. Liverpool and Mers
 ## Mapped services
 
 - Merseyrail Northern Line covers Liverpool and Merseyside, including former routes.
-- West Coast Main Line follows the Edinburgh Waverley to Manchester Airport service, including its approaches to Manchester.
+- Edinburgh to Manchester Airport is a through service. Its two journey sections meet at Preston. The West Coast Main Line view isolates the Carstairs–Euxton stretch used by the Bolton service.
 - East Coast Main Line follows Edinburgh Waverley to London King’s Cross via Newcastle and York. The 53 station locations include local services. This is a corridor map, with no implied stopping pattern or timetable.
 
 The [East Coast centreline](data/routes/ecml.geojson) is a generalised tracing of rail features from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) (20 December 2026 tiles, zoom 10). The extraction joined intersecting lines, bridged small gaps, routed between stations in order and simplified the resulting path. It cannot identify individual tracks or platforms. The overview uses ocean polygons from zoom 6. The [station catalogue](data/places.geojson) incorporates [davwheat’s UK railway stations](https://github.com/davwheat/uk-railway-stations) and the shared Edinburgh record. These derived data are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
