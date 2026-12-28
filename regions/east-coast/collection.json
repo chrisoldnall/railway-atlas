@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "ecml"
+  ],
+  "places": [
+    {
+      "id": "edinburgh-waverley"
+    },
+    {
+      "id": "musselburgh"
+    },
+    {
+      "id": "wallyford"
+    },
+    {
+      "id": "prestonpans"
+    },
+    {
+      "id": "longniddry"
+    },
+    {
+      "id": "drem"
+    },
+    {
+      "id": "east-linton"
+    },
+    {
+      "id": "dunbar"
+    },
+    {
+      "id": "reston"
+    },
+    {
+      "id": "berwick-upon-tweed"
+    },
+    {
+      "id": "chathill"
+    },
+    {
+      "id": "alnmouth"
+    },
+    {
+      "id": "acklington"
+    },
+    {
+      "id": "widdrington"
+    },
+    {
+      "id": "pegswood"
+    },
+    {
+      "id": "morpeth"
+    },
+    {
+      "id": "cramlington"
+    },
+    {
+      "id": "manors"
+    },
+    {
+      "id": "newcastle"
+    },
+    {
+      "id": "chester-le-street"
+    },
+    {
+      "id": "durham"
+    },
+    {
+      "id": "darlington"
+    },
+    {
+      "id": "northallerton"
+    },
+    {
+      "id": "thirsk"
+    },
+    {
+      "id": "york"
+    },
+    {
+      "id": "doncaster"
+    },
+    {
+      "id": "retford"
+    },
+    {
+      "id": "newark-north-gate"
+    },
+    {
+      "id": "grantham"
+    },
+    {
+      "id": "peterborough"
+    },
+    {
+      "id": "huntingdon"
+    },
+    {
+      "id": "st-neots"
+    },
+    {
+      "id": "sandy"
+    },
+    {
+      "id": "biggleswade"
+    },
+    {
+      "id": "arlesey"
+    },
+    {
+      "id": "hitchin"
+    },
+    {
+      "id": "stevenage"
+    },
+    {
+      "id": "knebworth"
+    },
+    {
+      "id": "welwyn-north"
+    },
+    {
+      "id": "welwyn-garden-city"
+    },
+    {
+      "id": "hatfield"
+    },
+    {
+      "id": "welham-green"
+    },
+    {
+      "id": "brookmans-park"
+    },
+    {
+      "id": "potters-bar"
+    },
+    {
+      "id": "hadley-wood"
+    },
+    {
+      "id": "new-barnet"
+    },
+    {
+      "id": "oakleigh-park"
+    },
+    {
+      "id": "new-southgate"
+    },
+    {
+      "id": "alexandra-palace"
+    },
+    {
+      "id": "hornsey"
+    },
+    {
+      "id": "harringay"
+    },
+    {
+      "id": "finsbury-park"
+    },
+    {
+      "id": "london-kings-cross"
+    }
+  ]
+}

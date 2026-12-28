@@ -9,8 +9,8 @@ function label(layer, name, direction = "right") {
     opacity: 1,
   });
 }
-async function sea(map) {
-  const data = await read("regions/anglo-scottish/land.bin", true);
+async function sea(map, folder = "regions/anglo-scottish/") {
+  const data = await read(folder + "land.bin", true);
   const paths = {};
   for (const [key, rows] of Object.entries(data)) {
     const path = (paths[key] = new Path2D());
@@ -40,7 +40,7 @@ async function sea(map) {
         lake: "#badbe7",
       })) {
         ctx.fillStyle = c;
-        ctx.fill(paths[key], "evenodd");
+        if (paths[key]) ctx.fill(paths[key], "evenodd");
       }
       for (const [key, c, w] of [
         ["river", "#badbe7", 1.5],
@@ -50,7 +50,7 @@ async function sea(map) {
       ]) {
         ctx.strokeStyle = c;
         ctx.lineWidth = (w * 16) / Math.sqrt(s);
-        ctx.stroke(paths[key]);
+        if (paths[key]) ctx.stroke(paths[key]);
       }
       return canvas;
     },
@@ -78,16 +78,21 @@ async function preview(node, r) {
       .fitBounds(lines.flatMap(coords), { padding: [26, 24], animate: false });
   fit();
   new ResizeObserver(fit).observe(node);
-  if (rail) await sea(map);
+  if (r.type === "mainline") {
+    await sea(map, base);
+  } else if (rail) await sea(map);
   else if (r.basemap)
     (await basemap(base + "assets/", r.basemap)).layer.addTo(map);
   for (const line of lines)
     L.polyline(coords(line), {
       weight: 3,
-      color: line.properties.period === "current" ? teal : amber,
+      color: line.properties.period === "current" ? r.colour || teal : amber,
       interactive: false,
     }).addTo(map);
-  const names = rail
+  const names = r.type === "mainline"
+    ? [[55.952,-3.189,"Edinburgh"],[54.968,-1.616,"Newcastle"],
+       [53.958,-1.093,"York","left"],[51.532,-.123,"London","left"]]
+    : rail
     ? [
         [55.952, -3.189, "Edinburgh"],
         [54.89, -2.93, "Carlisle"],
@@ -118,12 +123,12 @@ async function home() {
   el("home").innerHTML =
     `<nav><b>Railway Atlas</b><a class="allStations" href="stations.html">All stations ↗</a></nav><h1>One railway, <em>many histories.</em></h1><div id="shelf"></div>
  <footer>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://github.com/chrisoldnall/railway-atlas">Project &amp; data ↗</a></footer>`;
-  for (const r of await read("regions.json?v=10")) {
+  for (const r of await read("regions.json?v=11")) {
     const a = document.createElement("a");
     a.className = "collection";
     a.href = "?region=" + r.id;
-    const rail = r.type === "corridor";
-    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
+    const rail = ["corridor","mainline"].includes(r.type);
+    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${rail ? "Intercity corridor" : "City network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
     const card = document.createElement("div");
     card.style.cssText = "display:flex;flex-direction:column;gap:12px";
     a.style.flex = "auto";
@@ -153,7 +158,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=10"),
+    read("regions.json?v=11"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({

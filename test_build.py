@@ -138,6 +138,20 @@ class CorridorTests(unittest.TestCase):
             data = (folder/'media'/name).read_bytes()
             self.assertEqual(data[8:12],b'WEBP')
 
+    def test_east_coast(self):
+        from math import dist
+        c = DB.collections["east-coast"]
+        track = c.routes["ecml"]
+        self.assertEqual(list(c.sites), track["properties"]["stops"])
+        self.assertEqual(len(c.sites), 53)
+        self.assertEqual(list(c.sites)[-1], "london-kings-cross")
+        self.assertEqual(c.sites["edinburgh-waverley"]["properties"]["profileCollection"], "anglo-scottish")
+        points = track["geometry"]["coordinates"]
+        self.assertGreater(len(points), 900)
+        indices = [min(range(len(points)), key=lambda i: dist(points[i], f["geometry"]["coordinates"]))
+                   for f in c.sites.values()]
+        self.assertEqual(indices, sorted(set(indices)))
+
     def test_atlas_navigator(self):
         import directory, navigator, railway_guides, json, tempfile
         from pathlib import Path
@@ -151,7 +165,7 @@ class CorridorTests(unittest.TestCase):
             navigator.build(stage)
             names, entries = json.loads((stage / 'navigator.json').read_text())
             self.assertEqual(set(names), set(DB.collections))
-            self.assertEqual(sum(row[1] == 'Station' and bool(row[3]) for row in entries), 99)
+            self.assertEqual(sum(row[1] == 'Station' and bool(row[3]) for row in entries), 152)
             sections = [row[2].split('#') for row in entries if '#' in row[2]]
             self.assertTrue(sections)
             for path, anchor in sections:
@@ -177,13 +191,13 @@ class CorridorTests(unittest.TestCase):
             for record in corridor.values():
                 self.assertTrue(record['link'].startswith('regions/anglo-scottish/stations/'))
                 self.assertTrue(record['image'] and record['os'])
-            self.assertEqual(len(rows), 99)
+            self.assertEqual(len(rows), 152)
             self.assertEqual(len(corridor), 47)
             self.assertEqual(sum(r['state']!='open' for r in corridor.values()), 6)
             self.assertEqual(corridor['Patricroft']['routes'], ['wigan'])
             self.assertEqual(corridor['Slateford']['crs'], 'SLA')
             self.assertEqual(corridor['Deansgate']['routes'], ['bolton','wigan'])
-            self.assertEqual(len({r['link'] for r in rows}), len(rows))
+            self.assertEqual(len({r["id"] for r in rows}), 151)
             for row in rows:
                 self.assertTrue(row['routes'])
                 if row['state']=='open':
@@ -204,7 +218,7 @@ class MigrationTests(unittest.TestCase):
             database.export(DB, root / 'atlas.sqlite')
             with closing(sqlite3.connect(root / 'atlas.sqlite')) as conn:
                 self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
-                for table, count in [('places', 105), ('profiles', 99), ('routes', 8),
+                for table, count in [('places', 157), ('profiles', 99), ('routes', 9),
                                      ('events', sum(len(v) for v in DB.events.values())), ('photos', 261)]:
                     self.assertEqual(conn.execute(f'SELECT count(*) FROM {table}').fetchone()[0], count)
             for name, c in DB.collections.items():

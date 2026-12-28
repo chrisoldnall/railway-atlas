@@ -16,7 +16,7 @@ def build(stage):
     add('Railway Atlas', 'Map', './', '', 'home collections')
     add('All stations', 'Station', 'stations.html', '', 'directory')
     for key, info in directory['collections'].items():
-        add(info['name'], 'Map', '?region=' + key, key, 'network route')
+        add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])
     for file in sorted(stage.rglob('*.html')):
         path = file.relative_to(stage)
         html = file.read_text()

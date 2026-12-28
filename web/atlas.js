@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=10");
+  const regions = await read("regions.json?v=11");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
@@ -124,6 +124,7 @@ async function start() {
   el("region").value = region.id;
   el("region").onchange = (e) =>
     (location.search = "?region=" + e.target.value);
+  const mainline = region.type === "mainline";
   const base = "regions/" + region.id + "/";
   document.querySelector("h1").textContent = region.name;
   document.title = region.name + " · Railway Atlas";
@@ -215,6 +216,14 @@ async function start() {
         console.warn(error);
         layerMode(true);
       });
+  } else if (mainline) {
+    map.setMinZoom(Math.floor(map.getZoom()));
+    map.setMaxZoom(19);
+    map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a>');
+    sea(map, base).catch(console.warn);
+    const detail = () => layerMode(map.getZoom() >= 8);
+    map.on("zoomend", detail);
+    detail();
   } else layerMode(true);
   el("street").onclick = () => {
     layerMode(true);
@@ -240,7 +249,7 @@ async function start() {
   for (const f of lines.features) {
     const p = f.properties,
       old = p.period === "historic",
-      color = old ? namedColours[p.id] || "#c14e14" : "#075bc5";
+      color = old ? namedColours[p.id] || "#c14e14" : region.colour || "#075bc5";
     const line = L.geoJSON(f, {
       style: { weight: old ? 5 : 4, color, dashArray: old ? "9 7" : null },
     }).bindTooltip(text("span", p.name));
@@ -274,7 +283,7 @@ async function start() {
       ll = L.latLng([...f.geometry.coordinates].reverse());
     const marker = L.circleMarker(ll, {
       pane: "stations",
-      radius: 6,
+      radius: mainline ? 4 : 6,
       color: "white",
       weight: 2,
       fillOpacity: 1,
@@ -291,6 +300,21 @@ async function start() {
       "&q=" +
       encodeURIComponent(p.name);
     popup.append(document.createElement("br"), link);
+    if (mainline) {
+      const index = points.features.indexOf(f);
+      popup.firstChild.after(text("small", " " + p.crs + " · "));
+      const steps = text("div", "");
+      steps.className = "railSteps";
+      for (const offset of [-1, 1]) {
+        const next = points.features[index + offset];
+        if (!next) continue;
+        const button = text("button", offset < 0 ? "← Previous" : "Next →");
+        button.title = next.properties.name;
+        button.onclick = () => locate(next.properties.id);
+        steps.append(button);
+      }
+      popup.append(steps);
+    }
     if (region.id === "liverpool" || p.profileCollection) {
       const profile = text("a", "Read station history →");
       profile.href = "regions/" + (p.profileCollection || region.id) + "/stations/" + p.id + ".html";
@@ -304,7 +328,7 @@ async function start() {
     });
     markers.push({ marker, ll, p });
   }
-  const priority = spec?.priority || [];
+  const priority = region.priority || spec?.priority || [];
   const rank = (m) =>
     priority.includes(m.p.id) ? priority.indexOf(m.p.id) : 100;
   markers.sort((a, b) => rank(a) - rank(b));
@@ -319,7 +343,7 @@ async function start() {
       [0, h - 76, 165, h],
       [0, h - 22, w, h],
     ];
-    const visible = markers.filter((m) => map.hasLayer(m.marker));
+    const visible = markers.filter(m => map.hasLayer(m.marker) && (!mainline || zoom >= 8 || priority.includes(m.p.id)));
     for (const { ll } of visible) {
       const { x, y } = map.latLngToContainerPoint(ll);
       taken.push([x - 5, y - 5, x + 5, y + 5]);
@@ -328,7 +352,7 @@ async function start() {
       const { x, y } = map.latLngToContainerPoint(ll),
         width = name.length * 7.4 + 12;
       if (x < 0 || x > w || y < 0 || y > h) return;
-      for (const [dx, dy] of isStation
+      for (const [dx, dy] of mainline && zoom < 8 && name === "Edinburgh Waverley" ? [[-width / 2 - 8,0],[0,-20],[width / 2 + 8,0]] : isStation
         ? [
             [width / 2 + 7, 0],
             [-width / 2 - 7, 0],
@@ -412,9 +436,69 @@ async function start() {
     b.onclick = () => filter(b.dataset.period);
   map.on("moveend resize", updateLabels);
   renderRoutes();
+  function locate(id) {
+    const stop = markers.find(m => m.p.id === id);
+    if (!stop) return;
+    panel(false);
+    map.setView(stop.ll, 13, {animate:false});
+    stop.marker.openPopup();
+    const url = new URL(location.href);
+    url.searchParams.set("station", id);
+    history.replaceState(null, "", url);
+  }
+  if (mainline) {
+    el("period").hidden = true;
+    el("count").textContent = region.subtitle;
+    el("routes").hidden = true;
+    el("routes").previousElementSibling.textContent = "Explore by section";
+    const choices = text("div", "");
+    choices.className = "railSections";
+    el("routes").after(choices);
+    const stations = points.features;
+    const list = text("div", "");
+    list.className = "railStops";
+    el("key").replaceChildren(list);
+    el("key").previousElementSibling.textContent = "Stations along the line";
+    list.before(text("p", "Includes local stations. Calling patterns vary by train."));
+    for (const [name, first, last] of region.sections) {
+      const b = text("button", name);
+      b.onclick = () => {
+        panel(false);
+        map.closePopup();
+        map.fitBounds(stations.slice(first,last+1).map(f => [...f.geometry.coordinates].reverse()),
+          {paddingTopLeft:[40,95],paddingBottomRight:[40,65],animate:false});
+        const url = new URL(location.href);
+        url.searchParams.delete("station");
+        history.replaceState(null,"",url);
+      };
+      choices.append(b);
+    }
+    for (const {properties:p} of stations) {
+      const b = text("button",p.name);
+      b.append(text("small",p.crs));
+      b.onclick = () => locate(p.id);
+      list.append(b);
+    }
+    el("open").textContent = "Sections & stations";
+    el("description").textContent += " This is a generalised route centreline. Station markers show approximate locations.";
+    const credit = text("a","Station data © davwheat · ODbL");
+    credit.href = "https://github.com/davwheat/uk-railway-stations";
+    el("description").append(document.createElement("br"),credit);
+    function scaleStops() {
+      for (const {p,marker} of markers) {
+        const major = priority.includes(p.id);
+        marker.setStyle({radius: major ? 6 : 4, weight: major || map.getZoom() >= 9 ? 2 : 0,
+          fillColor: major || map.getZoom() >= 9 ? "#871738" : region.colour});
+        if (!major) marker.setRadius(map.getZoom() >= 9 ? 5 : 2);
+      }
+    }
+    map.on("zoomend",scaleStops);
+    scaleStops();
+  }
   const selected = new URLSearchParams(location.search).get("station");
   const target = markers.find((m) => m.p.id === selected);
-  if (target) {
+  if (target && mainline) locate(selected);
+  else if (target) {
     map.setView(target.ll, 16, { animate: false });
     target.marker.openPopup();
   }
@@ -427,7 +511,7 @@ async function start() {
     const q = search.value.toLowerCase().trim();
     results.replaceChildren();
     const matches = markers
-      .filter((m) => m.p.name.toLowerCase().includes(q))
+      .filter((m) => m.p.name.toLowerCase().replaceAll("’", "'").includes(q.replaceAll("’", "'")) || m.p.crs?.toLowerCase() === q)
       .slice(0, 15);
     for (const { p, ll, marker } of matches) {
       const b = text("button", p.name);
@@ -435,6 +519,7 @@ async function start() {
         hide();
         search.blur();
         search.value = "";
+        if (mainline) return locate(p.id);
         if (!map.hasLayer(marker)) filter("all");
         map.setView(ll, 16, { animate: false });
         marker.openPopup();

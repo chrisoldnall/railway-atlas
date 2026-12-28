@@ -1711,6 +1711,838 @@
         "note": "The frontage survives on Tithebarn Street. The platforms closed in April 1977 and Moorfields took over the city-centre stop.",
         "id": "liverpool-exchange"
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "musselburgh",
+        "name": "Musselburgh",
+        "status": "open",
+        "crs": "MUB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.072486,
+          55.933457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wallyford",
+        "name": "Wallyford",
+        "status": "open",
+        "crs": "WAF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.014788,
+          55.940459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "prestonpans",
+        "name": "Prestonpans",
+        "status": "open",
+        "crs": "PST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.975452,
+          55.952776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "longniddry",
+        "name": "Longniddry",
+        "status": "open",
+        "crs": "LND"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.888647,
+          55.976236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "drem",
+        "name": "Drem",
+        "status": "open",
+        "crs": "DRM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.785302,
+          56.005134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "east-linton",
+        "name": "East Linton",
+        "status": "open",
+        "crs": "ELT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.662825,
+          55.987149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dunbar",
+        "name": "Dunbar",
+        "status": "open",
+        "crs": "DUN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.513684,
+          55.998211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "reston",
+        "name": "Reston",
+        "status": "open",
+        "crs": "RSN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.192602,
+          55.849914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "berwick-upon-tweed",
+        "name": "Berwick-upon-Tweed",
+        "status": "open",
+        "crs": "BWK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.010542,
+          55.774555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chathill",
+        "name": "Chathill",
+        "status": "open",
+        "crs": "CHT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.706846,
+          55.536404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "alnmouth",
+        "name": "Alnmouth",
+        "status": "open",
+        "crs": "ALM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.636858,
+          55.392456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "acklington",
+        "name": "Acklington",
+        "status": "open",
+        "crs": "ACK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.651816,
+          55.307129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "widdrington",
+        "name": "Widdrington",
+        "status": "open",
+        "crs": "WDD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.61623,
+          55.241428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "pegswood",
+        "name": "Pegswood",
+        "status": "open",
+        "crs": "PEG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.64372,
+          55.178323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "morpeth",
+        "name": "Morpeth",
+        "status": "open",
+        "crs": "MPT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.682903,
+          55.162537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cramlington",
+        "name": "Cramlington",
+        "status": "open",
+        "crs": "CRM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.598683,
+          55.087763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "manors",
+        "name": "Manors",
+        "status": "open",
+        "crs": "MAS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.606296,
+          54.972698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "newcastle",
+        "name": "Newcastle",
+        "status": "open",
+        "crs": "NCL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.616046,
+          54.968336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chester-le-street",
+        "name": "Chester-le-Street",
+        "status": "open",
+        "crs": "CLS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.577847,
+          54.854885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "durham",
+        "name": "Durham",
+        "status": "open",
+        "crs": "DHM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.581746,
+          54.779408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "darlington",
+        "name": "Darlington",
+        "status": "open",
+        "crs": "DAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.54732,
+          54.520462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "northallerton",
+        "name": "Northallerton",
+        "status": "open",
+        "crs": "NTR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.441378,
+          54.332473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "thirsk",
+        "name": "Thirsk",
+        "status": "open",
+        "crs": "THI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.372573,
+          54.228489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "york",
+        "name": "York",
+        "status": "open",
+        "crs": "YRK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.093159,
+          53.957966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "doncaster",
+        "name": "Doncaster",
+        "status": "open",
+        "crs": "DON"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.139915,
+          53.521954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "retford",
+        "name": "Retford",
+        "status": "open",
+        "crs": "RET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.945985,
+          53.313994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "newark-north-gate",
+        "name": "Newark North Gate",
+        "status": "open",
+        "crs": "NNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.799494,
+          53.081375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "grantham",
+        "name": "Grantham",
+        "status": "open",
+        "crs": "GRA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.642438,
+          52.906448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "peterborough",
+        "name": "Peterborough",
+        "status": "open",
+        "crs": "PBO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.250316,
+          52.574604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "huntingdon",
+        "name": "Huntingdon",
+        "status": "open",
+        "crs": "HUN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.192047,
+          52.328613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "st-neots",
+        "name": "St Neots",
+        "status": "open",
+        "crs": "SNO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.247244,
+          52.231438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sandy",
+        "name": "Sandy",
+        "status": "open",
+        "crs": "SDY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.28065,
+          52.124931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "biggleswade",
+        "name": "Biggleswade",
+        "status": "open",
+        "crs": "BIW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.260294,
+          52.085068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "arlesey",
+        "name": "Arlesey",
+        "status": "open",
+        "crs": "ARL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.266178,
+          52.025938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hitchin",
+        "name": "Hitchin",
+        "status": "open",
+        "crs": "HIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.262498,
+          51.952915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "stevenage",
+        "name": "Stevenage",
+        "status": "open",
+        "crs": "SVG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.207144,
+          51.901836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "knebworth",
+        "name": "Knebworth",
+        "status": "open",
+        "crs": "KBW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.187051,
+          51.867042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "welwyn-north",
+        "name": "Welwyn North",
+        "status": "open",
+        "crs": "WLW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.191992,
+          51.824165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "welwyn-garden-city",
+        "name": "Welwyn Garden City",
+        "status": "open",
+        "crs": "WGC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.203843,
+          51.800851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hatfield",
+        "name": "Hatfield",
+        "status": "open",
+        "crs": "HAT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2158,
+          51.765155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "welham-green",
+        "name": "Welham Green",
+        "status": "open",
+        "crs": "WMG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.209989,
+          51.736324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "brookmans-park",
+        "name": "Brookmans Park",
+        "status": "open",
+        "crs": "BPK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.204811,
+          51.720955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "potters-bar",
+        "name": "Potters Bar",
+        "status": "open",
+        "crs": "PBR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.192715,
+          51.697392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hadley-wood",
+        "name": "Hadley Wood",
+        "status": "open",
+        "crs": "HDW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.176519,
+          51.668365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "new-barnet",
+        "name": "New Barnet",
+        "status": "open",
+        "crs": "NBA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.172972,
+          51.648521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "oakleigh-park",
+        "name": "Oakleigh Park",
+        "status": "open",
+        "crs": "OKL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.166189,
+          51.637627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "new-southgate",
+        "name": "New Southgate",
+        "status": "open",
+        "crs": "NSG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.142586,
+          51.613876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "alexandra-palace",
+        "name": "Alexandra Palace",
+        "status": "open",
+        "crs": "AAP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.120129,
+          51.598225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hornsey",
+        "name": "Hornsey",
+        "status": "open",
+        "crs": "HRN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.111961,
+          51.586414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "harringay",
+        "name": "Harringay",
+        "status": "open",
+        "crs": "HGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.105115,
+          51.577305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "finsbury-park",
+        "name": "Finsbury Park",
+        "status": "open",
+        "crs": "FPK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.106414,
+          51.564835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "london-kings-cross",
+        "name": "London King’s Cross",
+        "status": "open",
+        "crs": "KGX"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.123022,
+          51.532395
+        ]
+      }
     }
   ]
 }

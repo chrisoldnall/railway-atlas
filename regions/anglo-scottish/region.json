@@ -1,6 +1,7 @@
 {
  "story":"Preston to Manchester",
- "name":"Edinburgh to Manchester Airport",
+ "name":"West Coast Main Line",
+ "subtitle":"Edinburgh Waverley → Manchester Airport",
  "type":"corridor",
  "description":"Follow the 08:12 from Waverley over Beattock and Shap, then compare the two approaches to Manchester.",
  "sections":[

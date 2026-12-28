@@ -1,0 +1,56 @@
+{
+  "name": "East Coast Main Line",
+  "subtitle": "Edinburgh Waverley → London King’s Cross",
+  "description": "Follow the North Sea coast, cross the Tyne and head south through York to King’s Cross.",
+  "type": "mainline",
+  "colour": "#a62049",
+  "priority": [
+    "edinburgh-waverley",
+    "london-kings-cross",
+    "york",
+    "newcastle",
+    "peterborough",
+    "berwick-upon-tweed",
+    "doncaster",
+    "darlington",
+    "durham",
+    "stevenage"
+  ],
+  "sections": [
+    [
+      "Edinburgh → Berwick",
+      0,
+      9
+    ],
+    [
+      "Berwick → Newcastle",
+      9,
+      18
+    ],
+    [
+      "Newcastle → York",
+      18,
+      24
+    ],
+    [
+      "York → Doncaster",
+      24,
+      25
+    ],
+    [
+      "Doncaster → Peterborough",
+      25,
+      29
+    ],
+    [
+      "Peterborough → Stevenage",
+      29,
+      36
+    ],
+    [
+      "Stevenage → London",
+      36,
+      52
+    ]
+  ]
+}

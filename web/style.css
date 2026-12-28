@@ -957,3 +957,13 @@ body:has(#home) {
     display: none;
   }
 }
+
+.endpoints { color:#265559; font-size:15px; margin:4px 0 10px }
+.railSections,.railSteps { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 }
+.railSections button,.railSteps button { background:#f7e7ec;color:#831538;padding:9px 12px;border-radius:18px;font-size:13px;font-weight:600 }
+#key:has(.railStops) { display:block; color:#456066 }
+.railStops { border-left:3px solid #a62049; margin-left:6px }
+.railStops button { width:100%; position:relative; padding:10px 8px 10px 16px; display:flex; text-align:left; justify-content:space-between; font-size:15px }
+.railStops button::before { content:""; position:absolute; left:-7px; top:15px; width:7px; height:7px; background:white; border:2px solid #a62049; border-radius:50% }
+.railStops small { color:#657a7c }
+.railStops button:hover,.railSections button:hover,.railSteps button:hover { background:#f5d8e1 }
