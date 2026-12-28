@@ -11,6 +11,7 @@ from catalogue import Catalogue, ROOT, read
 import directory
 import database
 import railway_guides
+import navigator
 
 
 def mersey(c, target):
@@ -67,6 +68,7 @@ def build(root=ROOT):
         for key, c in db.collections.items():
             publish_collection(c, stage / 'regions' / key)
         directory.build(stage, db)
+        navigator.build(stage)
         (stage / 'regions.json').write_text(json.dumps(metadata, indent=2))
         if out.exists():
             shutil.rmtree(out)

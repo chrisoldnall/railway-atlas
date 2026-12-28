@@ -138,6 +138,27 @@ class CorridorTests(unittest.TestCase):
             data = (folder/'media'/name).read_bytes()
             self.assertEqual(data[8:12],b'WEBP')
 
+    def test_atlas_navigator(self):
+        import directory, navigator, railway_guides, json, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as folder:
+            stage = Path(folder)
+            directory.build(stage, DB)
+            for key in DB.collections:
+                target = stage / 'regions' / key
+                target.mkdir(parents=True)
+                railway_guides.build(key, target)
+            navigator.build(stage)
+            names, entries = json.loads((stage / 'navigator.json').read_text())
+            self.assertEqual(set(names), set(DB.collections))
+            self.assertEqual(sum(row[1] == 'Station' and bool(row[3]) for row in entries), 99)
+            sections = [row[2].split('#') for row in entries if '#' in row[2]]
+            self.assertTrue(sections)
+            for path, anchor in sections:
+                html = (stage / path).read_text()
+                self.assertIn('id="' + anchor + '"', html)
+                self.assertEqual(html.count('../../navigator.js'), 1)
+
     def test_shared_directory(self):
         import directory
         import json

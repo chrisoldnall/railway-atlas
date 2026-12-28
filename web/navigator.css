@@ -1,0 +1,30 @@
+:host{display:inline-flex;flex:none;color-scheme:light}
+*{box-sizing:border-box}
+button,input,dialog{font:500 15px/1.35 system-ui;color:#103638}
+button{border:0;cursor:pointer;background:none;padding:6px}
+#launch{display:flex;align-items:center;justify-content:center;gap:7px;min-width:36px;height:36px;border-radius:25px;background:#cdf3e3;color:#064d45;font-weight:650;padding:0 14px;font-size:14px}
+#launch:hover{background:#a7ebce}
+dialog{width:min(600px,95vw);padding:0;border:0;border-radius:22px;background:#fcfcf8;box-shadow:0 22px 95px #001d2266;white-space:normal;text-align:left;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column;max-height:85dvh}
+dialog::backdrop{background:#051f2c99;backdrop-filter:blur(5px)}
+.bar,.meta,#filters,a{display:flex;align-items:center;gap:6px}
+.bar{padding:12px 16px;border-bottom:1px solid #dae3df;background:white}
+input{flex:1;min-width:0;border:none;padding:8px 0;font-size:18px;outline:none}
+#close{border-radius:50%;background:#edf2ef;font:24px/1 system-ui;width:36px;height:36px}
+#filters{padding:14px 14px 0;flex-wrap:wrap}
+#filters button{font-size:13px;padding:6px 11px;border-radius:18px;background:#e9efeb}
+#filters [aria-pressed=true]{background:#075b51;color:white}
+.meta{justify-content:space-between;color:#516668;font-size:13px;padding:7px 16px}
+#random{color:#96541c;font-size:14px;font-weight:650}
+#results{overflow:auto;overscroll-behavior:contain;padding:0 10px 12px;height: min(52dvh,430px)}
+a{color:inherit;text-decoration:none;border-radius:12px;padding:10px;gap:13px;font-weight:650}
+a:hover,a:focus-visible,input:focus{outline-offset:-2px}
+a:hover,a:focus-visible,dialog:has(input:focus) a:first-child{background:#ddf3e9}
+a:after{content:'';margin-left:auto;width:6px;height:6px;flex:none;transform:rotate(45deg);border:solid #45736c;border-width:1.5px 1.5px 0 0}
+small{display:block;font:400 13px/1.4 system-ui;color:#496364;margin-top:3px}
+.badge{display:grid;place-items:center;position:relative;background:#d0ebe4;width:49px;height:43px;flex:none;border-radius:9px;overflow:hidden;font:24px Georgia}
+.History,.Companies{background:#f9e4c7;color:#87430e}
+img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;background:white}
+img[src$=".svg"]{object-fit:contain}
+@media(max-width:900px){#launch span{display:none}#launch{padding:0}}
+@media(max-width:480px){input{font-size:16px}#filters button{font-size:12px;padding:6px 9px}.bar{padding:8px 12px}dialog{margin:5dvh auto auto}#results{height:53dvh}}
