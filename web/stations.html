@@ -6,6 +6,9 @@
     <title>Stations · Railway Atlas</title>
     <link rel="stylesheet" href="stations.css?v=12" />
     <style>
+      .topics { display:flex; gap:16px }
+      header .topics a { font:600 14px system-ui }
+      @media(max-width:650px){ .topics { order:3; width:100% } }
       form {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -103,7 +106,10 @@
   </head>
   <body>
     <header>
-      <a href="./">← Railway Atlas</a><a id="back" href="./">Network</a>
+      <a href="./">← Railway Atlas</a>
+      <nav class="topics"><a id="companiesLink" href="companies.html">Companies</a>
+      <a id="trainsLink" href="trains.html">Trains</a></nav>
+      <a id="back" href="./">Network</a>
     </header>
     <main>
       <small id="scope"></small>
@@ -157,6 +163,6 @@
       </footer>
     </main>
 
-    <script src="directory.js?v=23"></script>
+    <script src="directory.js?v=24"></script>
   </body>
 </html>

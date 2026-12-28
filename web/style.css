@@ -1010,3 +1010,42 @@ body:has(#home) {
  #home.network #networkPanel.opened {display:block}
  #toggleLayers {display:block;top:108px;left:12px;background:#fffef9}
 }
+
+.guideControls,.guideStatus,#guideTypes,.guideTags {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.guideControls {gap:14px}
+#guideTypes {gap:3px;padding:4px;background:#e6eee9;border-radius:24px}
+#guideTypes button {padding:9px 14px;font-size:14px;border-radius:22px}
+#guideTypes [aria-pressed=true] {background:#103b3b;color:white}
+.guideControls select,.guideControls input {flex:1 1 210px;min-width:0;max-width:100%;border:1px solid #becdc6;border-radius:12px;padding:12px;background:white;font-size:16px}
+.guideStatus {justify-content:space-between;color:#49635f;margin:19px 0}
+#clearGuide {color:var(--green)}
+#guideCards {display:grid;gap:20px}
+#guideCards article {display:flex;align-items:center;background:white;border:1px solid #d5dfd9;border-radius:18px;padding:24px;gap:25px}
+#guideCards h2 {font:normal 30px/1.1 Georgia;text-transform:none;letter-spacing:-.6px;margin:6px 0}
+#guideCards h2 a {text-decoration:none;color:var(--ink)}
+#guideCards h2 a:hover {color:var(--green);text-decoration:underline}
+#guideCards p {line-height:1.6;max-width:78ch}
+#guideCards img {width:28%;max-height:250px;object-fit:contain;border-radius:10px}
+.guideTags {margin-top:16px}
+.guideTags a {padding:5px 10px;border-radius:15px;text-decoration:none;font-size:13px;background:#edf4ef}
+@media(max-width:990px){
+ #home nav {flex-wrap:wrap;row-gap:9px}
+ #home .pageLinks {width:100%;justify-content:space-between;gap:0;order:3}
+ #home .pageLinks a {padding:8px 1vw;font-size:clamp(12px,2vw,14px)}
+ #toggleLayers {top:116px}
+ #home.network #networkPanel {top:130px;max-height:calc(100% - 148px)}
+}
+@media(max-width:650px){
+ #guideCards article {display:block;padding:18px}
+ #guideCards img {width:100%;max-height:190px;margin-bottom:14px}
+ #guideTypes {width:100%;justify-content:space-between}
+ #guideTypes button {font-size:13px;padding:9px 2.2vw}
+ #home .pageLinks {display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+ #home .pageLinks a {padding:7px 1px;font-size:13px}
+ #toggleLayers {top:147px}
+ #home.network #networkPanel {top:188px;max-height:calc(100% - 199px)}
+}
+#guideCards figure {flex:0 0 28%;margin:0}
+#guideCards figure img {width:100%}
+#guideCards figcaption {font-size:12px;color:#45605e;margin:6px 0;line-height:1.5}
+@media(max-width:650px){#guideCards figure img{margin-bottom:0}}

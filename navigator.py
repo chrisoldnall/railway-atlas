@@ -16,6 +16,8 @@ def build(stage):
     add('Railway Atlas', 'Map', './', '', 'home collections')
     for page in ('lines', 'regions', 'routes'):
         add(page.title(), 'Map', page + '.html', '', 'collections network')
+    for topic in ('Companies', 'Trains'):
+        add(topic, topic, topic.lower() + '.html', '', 'directory history')
     add('All stations', 'Station', 'stations.html', '', 'directory')
     for key, info in directory['collections'].items():
         add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])

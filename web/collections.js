@@ -125,8 +125,9 @@ async function preview(node, r) {
 }
 async function home() {
   const page = document.documentElement.dataset.page;
-  const collections = await read("regions.json?v=13");
+  const collections = await read("regions.json?v=14");
   if (!page) return network(collections.sort((a,b)=>a.category.localeCompare(b.category)));
+  if (["companies","trains"].includes(page)) return guideDirectory(page,collections);
   const [title, description] = shelves[page];
   el("home").innerHTML = atlasNav(page) +
     `<h1>${title}</h1><p class="shelfLead">${description}</p><div id="shelf"></div>
@@ -141,12 +142,12 @@ async function home() {
     card.style.cssText = "display:flex;flex-direction:column;gap:12px";
     a.style.flex = "auto";
     card.append(a);
-    if (["liverpool", "anglo-scottish"].includes(r.id)) {
+    {
       const links = document.createElement("div");
       links.style.cssText = "display:flex;gap:24px;padding:0 20px;font:600 16px system-ui";
       for (const section of ["Companies", "Trains"]) {
         const link = document.createElement("a");
-        link.href = "regions/" + r.id + "/" + section.toLowerCase() + ".html";
+        link.href = section.toLowerCase() + ".html?collection=" + r.id;
         link.textContent = section + " →";
         link.style.color = "#006954";
         links.append(link);
@@ -171,7 +172,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=13"),
+    read("regions.json?v=14"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({

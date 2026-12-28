@@ -32,7 +32,7 @@ lms = ('1923', 'London, Midland & Scottish Railway',
 pages = {
 (liverpool,'companies'): ('Who built the Northern Line?',
     'Today a train from Southport runs straight through central Liverpool. Follow the names on the station signs back in time and the two halves of that journey lead to different booking offices.', [
-    ('1850', 'The partners at Exchange', 'The Lancashire & Yorkshire and East Lancashire railways shared the terminus on Tithebarn Street. Trains for the coast and the inland towns could use the same approach through Sandhills. The East Lancashire joined the Lancashire & Yorkshire in 1859. By 1904 the latter was running electric trains to Southport.', '', coast, ('Exchange and Central','index.html')),
+    ('1850', 'Lancashire & Yorkshire and East Lancashire', 'The Lancashire & Yorkshire and East Lancashire railways shared the terminus on Tithebarn Street. Trains for the coast and the inland towns could use the same approach through Sandhills. The East Lancashire joined the Lancashire & Yorkshire in 1859. By 1904 the latter was running electric trains to Southport.', '', coast, ('Exchange and Central','index.html')),
     ('1874', 'The Cheshire Lines Committee', 'At Central, three partners shared an entrance to Liverpool. The Great Northern, Manchester, Sheffield & Lincolnshire and Midland railways backed the Cheshire Lines Committee. Its trains left southwards through St Michaels. From 1884 passengers could even reach Southport this way, looping round the city to Lord Street.', '', ('8D Association • CLC stations','https://8dassociation.org/cheshire-lines-committee-clc/clc-stations/'), ('Two ways to Southport','index.html')),
     lms,
     ('1948–1977', 'British Railways joins the pieces', 'Nationalisation brought the former LMS and Cheshire Lines routes into British Railways. The double arrow came later, in 1965. The physical connection took longer still. In 1977 trains began diving underground before Exchange to serve Moorfields and Central. A passenger from the north could finally arrive beneath the old rival terminus.', 'br', brand, link),
@@ -47,7 +47,7 @@ pages = {
 ]),
 (north,'companies'): ('Who owned the way south?',
     'A single ticket from Edinburgh to Manchester Airport covers railways built by companies with quite different destinations in mind. At Euxton, two of them once fought over the price of the last few miles into Preston.', [
-    ('1838–1844', 'North Union versus Bolton & Preston', 'The North Union opened the line from Wigan to Preston in 1838. Five years later the Bolton & Preston reached Euxton with a shorter way from Manchester. The rival still needed five and a half miles of North Union track. The price was a shilling per passenger. The companies merged in January 1844, leaving two useful routes south.', '', bolton),
+    ('1838–1844', 'North Union and Bolton & Preston', 'The North Union opened the line from Wigan to Preston in 1838. Five years later the Bolton & Preston reached Euxton with a shorter way from Manchester. The rival still needed five and a half miles of North Union track. The price was a shilling per passenger. The companies merged in January 1844, leaving two useful routes south.', '', bolton),
     ('1846–1848', 'Lancaster & Carlisle meets the Caledonian', 'The Lancaster & Carlisle took the railway over Shap to Carlisle in 1846. From there the Caledonian crossed Beattock summit and reached Edinburgh in 1848. Its first Edinburgh terminus was at Lothian Road. Princes Street followed, still west of the Waverley platforms used today. Look for the junction at Carstairs where the Glasgow and Edinburgh routes divide.', '', ('Lancaster & Carlisle',wiki+'Lancaster_and_Carlisle_Railway'), ('Caledonian Railway',wiki+'Caledonian_Railway')),
     lms,
     ('1948–1993', 'British Rail and the airport branch', 'British Railways inherited the Anglo-Scottish main line in 1948. The British Rail brand and double arrow followed in 1965. The last piece of the modern journey came very late in its life. In 1993 trains began leaving the Styal line for a new station at Manchester Airport. The long-distance railway now had a platform beside the terminals.', 'br', brand, ('Manchester Airport','stations/manchester-airport.html')),
@@ -62,16 +62,86 @@ pages = {
     ('2019', 'Class 397 • Nova 2', 'Electric passenger trains began running through Bolton in February. In April a photographer caught this five-car CAF unit testing at Wigan. The first Class 397 entered passenger service in November. The order matters. Wiring the Bolton route had already made it possible for electric trains to go that way before the new fleet arrived.', 'nova', ('Class 397 introduction', wiki+'British_Rail_Class_397'), bolton),
 ])}
 
-def figure(key):
+east, west, lancs = 'east-coast', 'west-coast', 'preston-manchester'
+names.update({east: 'East Coast Main Line', west: 'West Coast Main Line'})
+pages.update({
+    (east, 'companies'): ('Two eras of LNER',
+        'The same four letters appeared on the East Coast in two very different periods of railway ownership.', [
+        ('1923', 'London & North Eastern Railway',
+         'Before the grouping, a London to Edinburgh train crossed the territories of the Great Northern, North Eastern and North British railways. In 1923 all three became part of the LNER. One company could now plan the journey from King’s Cross to Waverley and advertise it under a single name.', '',
+         ('LNER • First in history', 'https://www.lner.co.uk/globalassets/lner-firsts/lner-210823-100stories-first-in-history.pdf#page=3'),
+         ('Constituent railways', wiki+'London_and_North_Eastern_Railway')),
+        ('2018', 'London North Eastern Railway',
+         'The initials returned on 24 June 2018 when Virgin Trains East Coast handed over its services. Passengers at York once again saw LNER on the departure boards. The modern operator is publicly owned and the word “and” has disappeared from its name.', '',
+         ('Department for Transport • annual report', 'https://assets.publishing.service.gov.uk/media/5fb50146e90e07208d0d5e00/DfT-Annual-Report-and-Accounts-2019-20-web-accessible.pdf#page=256')),
+    ]),
+    (east, 'trains'): ('From Flying Scotsman to Azuma',
+        'Two trains show how the East Coast railway tackled the distance between London and Edinburgh.', [
+        ('1928', 'Flying Scotsman • No. 4472',
+         'The name belonged to both a locomotive and a passenger service. In 1928 the locomotive hauled the first non-stop Flying Scotsman from King’s Cross to Edinburgh. A narrow passage through the tender let a fresh crew reach the footplate without a station stop.', '',
+         ('National Railway Museum • Flying Scotsman', 'https://blog.railwaymuseum.org.uk/flying-scotsman-centenary-100-years-of-memories/'),
+         ('Corridor tender', wiki+'Corridor_tender')),
+        ('2019', 'Azuma • Classes 800 and 801',
+         'The first passenger Azuma left King’s Cross in May 2019. Both types can draw power from the wires between London and Edinburgh. The bi-mode Class 800 can also run on diesel, allowing the same train to continue beyond the wires towards Aberdeen or Inverness.', '',
+         ('LNER • First feats', 'https://www.lner.co.uk/globalassets/lner-firsts/lner-210823-100stories-innovation.pdf#page=1'),
+         ('Azuma fleet', wiki+'London_North_Eastern_Railway')),
+    ]),
+    (west, 'companies'): ('From Virgin to Avanti',
+        'The change of operator at Euston was easier to spot on the signs than in the train formations.', [
+        ('2019', 'Avanti West Coast',
+         'In December 2019 Avanti West Coast took over the long-distance services previously run by Virgin Trains. A passenger boarding for Glasgow could still find a familiar Pendolino at the platform. The new operator would rebuild the interiors of those trains over the following years.', '',
+         ('Avanti • launch announcement', 'https://newsdesk.avantiwestcoast.co.uk/news/new-era-for-rail-services-on-the-west-coast-main-line')),
+    ]),
+    (west, 'trains'): ('Tilting towards Glasgow',
+        'A passenger looking out of a West Coast window can feel how the train responds to the curves.', [
+        ('2002–2022', 'Class 390 • Pendolino',
+         'The electric Pendolinos entered service in 2002. On curves the carriage leans inwards to reduce the sideways force felt by passengers. Twenty years later the first refurbished set returned to service, with new seats and a redesigned interior beneath the familiar curved roof.', '',
+         ('Avanti • Pendolino refurbishment', 'https://newsdesk.avantiwestcoast.co.uk/news/refurbished-pendolinos-return-to-the-rails-as-part-of-uks-biggest-ever-train-upgrade')),
+    ]),
+})
+
+# A chapter may cover several maps. Keep the original article and photo credits.
+related = {
+    (liverpool, 'companies', '1923'): [west, lancs, north],
+    (north, 'companies', '1838'): [west, lancs],
+    (north, 'companies', '1846'): [west],
+    (north, 'companies', '1948'): [lancs, west],
+    (north, 'companies', '2007'): [west, lancs],
+    (north, 'companies', '2016'): [west, lancs],
+    **{(north, 'trains', year): [west, lancs] for year in ('1962','2007','2013','2019')},
+}
+
+
+def catalogue():
+    entries = []
+    for (region, kind), (_, _, rows) in pages.items():
+        for date, title, copy, photo, *_ in rows:
+            year = date[:4]
+            # Both illustrated guides carry the same LMS paragraph.
+            if region == north and kind == 'companies' and year == '1923':
+                continue
+            # The St Michaels photograph illustrates a steam comparison,
+            # so leave it in the full article rather than beside Class 502.
+            photo = '' if photo == 'steam' else photo
+            entries.append(dict(kind=kind, date=date, title=title, copy=copy,
+                                illustration=figure(photo, region),
+                                maps=[region, *related.get((region, kind, year), [])],
+                                href=f'regions/{region}/{kind}.html#y{year}'))
+    return sorted(entries, key=lambda row: row['date'])
+
+
+def figure(key, region=None):
     if not key:
         return ''
     src, caption, file, credit, licence = pictures[key]
+    if region:
+        src = src[6:] if src.startswith('../../') else f'regions/{region}/{src}'
     link = f'<a href="{commons}{file}">{esc(credit)}</a>'
     if licence:
         name = licence.upper().replace('/', ' ')
         link += f' · <a href="https://creativecommons.org/licenses/{licence}/">CC {name}</a> · resized WebP'
     detail = ''
-    if key == 'desiro':
+    if key == 'desiro' and not region:
         detail = '<a href="../../rail/star.webp"><img class="detail" src="../../rail/star.webp" alt="TransPennine star on the yellow cab door"></a>'
         link += ' · cab door detail cropped from the same photograph'
     return f'<figure>{detail}<a href="{src}"><img src="{src}" alt="{esc(caption)}"></a><figcaption>{esc(caption)}<br>{link}</figcaption></figure>'
@@ -80,7 +150,9 @@ def build(key, target):
     for (region, kind), (title, intro, rows) in pages.items():
         if key != region:
             continue
-        nav = f'<a href="{history[key]}">Route history</a>'
+        nav = f'<a href="../../{kind}.html?collection={key}">All {kind}</a>'
+        if key in history:
+            nav += f'<a href="{history[key]}">Route history</a>'
         for section in ('companies','trains'):
             current = ' aria-current="page"' if section == kind else ''
             nav += f'<a href="{section}.html"{current}>{section.title()}</a>'

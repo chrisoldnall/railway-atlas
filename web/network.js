@@ -5,7 +5,7 @@ const shelves = {
   routes: ["Routes", "Follow a passenger service across the lines it uses."],
 };
 function atlasNav(page) {
-  const pages = {network:["Network"], ...shelves, stations:["Stations"]};
+  const pages = {network:["Network"], ...shelves, stations:["Stations"], companies:["Companies"], trains:["Trains"]};
   return `<nav aria-label="Atlas"><a class="atlasLogo" href="./"><b>Railway Atlas</b></a>
     <div class="pageLinks">${Object.entries(pages).map(([id,[title]]) =>
       `<a href="${id === "network" ? "./" : id+".html"}" ${id === page ? 'aria-current="page"' : ""}>${title}</a>`).join("")}</div></nav>`;
@@ -156,4 +156,98 @@ async function network(collections) {
   el("showStations").onchange=el("showPast").onchange=draw;
   map.on("moveend resize",()=>{if(!map.getContainer().querySelector(".leaflet-popup")) drawStations();});
   draw();
+}
+
+async function guideDirectory(page, collections) {
+  const entries = (await read("guides.json")).filter(row => row.kind === page);
+  const home = el("home");
+  home.innerHTML = atlasNav(page) + `
+    <h1>${page === "companies" ? "Companies" : "Trains"}</h1>
+    <p class="shelfLead">${page === "companies" ? "Meet the railway builders, joint committees and operators." : "Explore the trains that worked each railway, from steam to battery power."}</p>
+    <div class="guideControls">
+      <div id="guideTypes" role="group" aria-label="Filter by map type"></div>
+      <select id="guideMap" aria-label="Choose a line, region or route"></select>
+      <input id="guideSearch" type="search" aria-label="Search ${page}" placeholder="${page === "companies" ? "Search companies" : "Train name or class"}">
+    </div>
+    <div class="guideStatus"><output id="matches"></output><button id="clearGuide">Clear filters</button></div>
+    <div id="guideCards"></div>`;
+  const url = new URL(location.href);
+  const query = url.searchParams;
+  const menu = el("guideMap"), search = el("guideSearch");
+  const current = collections.find(c => c.id === query.get("collection"));
+  let category = current?.category || (Object.hasOwn(shelves,query.get("type")) ? query.get("type") : "");
+  search.value = query.get("q") || "";
+  const categories = [["", "All"], ...Object.entries(shelves).map(([id,[title]])=>[id,title])];
+  for (const [id,title] of categories) {
+    const button = text("button",title);
+    button.dataset.type = id;
+    button.onclick = () => {category = id; options(); render();};
+    el("guideTypes").append(button);
+  }
+  function options() {
+    menu.replaceChildren(new Option(category ? "All "+category : "All maps",""));
+    for (const [id,title] of categories.slice(1)) {
+      if (category && id !== category) continue;
+      const group = document.createElement("optgroup");
+      group.label = title;
+      for (const c of collections.filter(c=>c.category === id)) group.append(new Option(c.name,c.id));
+      menu.append(group);
+    }
+  }
+  function render() {
+    const id = menu.value;
+    const type = collections.find(c=>c.id === id)?.category || category;
+    for (const button of el("guideTypes").children)
+      button.setAttribute("aria-pressed",button.dataset.type === type);
+    const matches = collections.filter(c=>id ? c.id === id : !type || c.category === type);
+    const words = search.value.trim().toLowerCase().split(/\s+/);
+    const cards = el("guideCards");
+    cards.replaceChildren();
+    for (const row of entries) {
+      if (!matches.some(c=>row.maps.includes(c.id))) continue;
+      const haystack = [row.title,row.copy,row.date].join(" ").toLowerCase();
+      if (!words.every(w=>haystack.includes(w))) continue;
+      const card = document.createElement("article");
+      const link = text("a",row.title);
+      link.href = row.href;
+      if (row.illustration) card.innerHTML = row.illustration;
+      const body = text("div","");
+      const title = text("h2","");
+      title.append(link);
+      const maps = text("div","");
+      maps.className = "guideTags";
+      for (const map of collections.filter(c=>row.maps.includes(c.id))) {
+        const tag = text("a",map.name);
+        tag.href = "./?region="+map.id;
+        tag.title = "Open map";
+        maps.append(tag);
+      }
+      const more = text("a","Read history and sources →");
+      more.href = row.href;
+      body.append(text("small",row.date),title,text("p",row.copy),more,maps);
+      card.append(body);
+      cards.append(card);
+    }
+    const count = cards.childElementCount;
+    el("matches").textContent = count ? count + (count===1?" entry":" entries") : "No matches. Try another filter.";
+    for (const [key,value] of Object.entries({collection:id,type:id?"":type,q:search.value.trim()}))
+      value ? query.set(key,value) : query.delete(key);
+    history.replaceState(null,"",url);
+    const other = page === "companies" ? "trains" : "companies";
+    const target = new URL(other+".html",location.href);
+    if (id) target.searchParams.set("collection",id);
+    else if (type) target.searchParams.set("type",type);
+    home.querySelector('.pageLinks a[href*="'+other+'.html"]').href = target;
+    home.querySelector('.pageLinks a[href*="stations.html"]').href = "stations.html" + (id ? "?region="+id : "");
+  }
+  options();
+  if (current) menu.value = current.id;
+  menu.onchange = () => {
+    const id = menu.value;
+    if (id) {category = collections.find(c=>c.id === id).category; options(); menu.value = id;}
+    render();
+  };
+  search.oninput = render;
+  el("clearGuide").onclick = () => {category = ""; search.value = ""; options(); render();};
+  render();
 }

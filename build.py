@@ -69,10 +69,11 @@ def build(root=ROOT):
             publish_collection(c, stage / 'regions' / key)
         template = stage / 'index.html'
         if template.exists():
-            for category in ('lines', 'regions', 'routes'):
+            for category in ('lines', 'regions', 'routes', 'companies', 'trains'):
                 (stage / (category + '.html')).write_text(template.read_text()
                     .replace('<title>Railway Atlas', '<title>' + category.title() + ' · Railway Atlas')
                     .replace('<html lang="en-GB">', f'<html lang="en-GB" data-page="{category}">'))
+        (stage / 'guides.json').write_text(json.dumps(railway_guides.catalogue(), ensure_ascii=False))
         directory.build(stage, db)
         navigator.build(stage)
         (stage / 'regions.json').write_text(json.dumps(metadata, indent=2))

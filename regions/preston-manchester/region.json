@@ -1,7 +1,7 @@
 {
   "category": "regions",
-  "name": "Preston to Manchester Airport",
-  "subtitle": "Via Bolton and Wigan",
+  "name": "Lancashire & Greater Manchester",
+  "subtitle": "Preston to Manchester Airport via Bolton and Wigan",
   "description": "Compare the two approaches to Manchester, including closed stations, then follow the Styal line to the airport.",
   "colour": "#00786b",
   "guide": "../anglo-scottish/preston.html",

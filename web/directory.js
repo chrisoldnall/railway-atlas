@@ -1,6 +1,6 @@
 async function directory() {
   const { records, collections } = await (
-    await fetch("directory.json?v=23")
+    await fetch("directory.json?v=24")
   ).json();
   const form = document.querySelector("form"),
     [search, route, status, photos] = form.elements;
@@ -93,6 +93,8 @@ async function directory() {
         : region === corridor
           ? '<a href="./?region=anglo-scottish&view=2014">2014 via Wigan</a> · <a href="regions/anglo-scottish/preston.html">Route history</a>'
           : "";
+    for (const topic of ["companies","trains"])
+      document.getElementById(topic+"Link").href = topic+".html" + (c ? "?collection="+region : "");
     back.href = c ? "./?region=" + region : "./";
     back.textContent = c ? "View map →" : "Network";
     const seen = new Set();

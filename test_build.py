@@ -174,6 +174,18 @@ class CorridorTests(unittest.TestCase):
                    for f in c.sites.values()]
         self.assertEqual(indices, sorted(set(indices)))
 
+    def test_guide_directories(self):
+        import railway_guides
+        rows = railway_guides.catalogue()
+        for topic in ('companies', 'trains'):
+            guides = [r for r in rows if r['kind'] == topic]
+            self.assertEqual({k for r in guides for k in r['maps']}, set(DB.collections))
+            self.assertEqual(len({r['href'] for r in guides}), len(guides))
+            for row in guides:
+                self.assertNotIn('../', row['illustration'])
+                if row['illustration']:
+                    self.assertIn('figcaption', row['illustration'])
+
     def test_atlas_navigator(self):
         import directory, navigator, railway_guides, json, tempfile
         from pathlib import Path

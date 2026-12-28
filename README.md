@@ -7,9 +7,9 @@ An interactive atlas of railway history and current networks. Liverpool and Mers
 The homepage draws the published layers of every collection. The `category` field in each region manifest and SQLite collection distinguishes physical **lines**, geographical **regions** and passenger **routes**. The build generates `lines.html`, `regions.html` and `routes.html`. Shared station IDs resolve to one record and one profile, with separate map memberships.
 
 - West Coast Main Line runs from London Euston via Rugby, the Trent Valley, Crewe, Preston and Motherwell to Glasgow Central. This is the direct trunk, excluding loops and branches. The 48 locations include stations alongside the fast tracks. The [path recipe](data/paths/wcml.json) uses generalised OpenStreetMap railway geometry from OpenFreeMap at zoom 10 for the new southern and Scottish sections, joined to reversed slices of the Wigan and Bolton alignments. It represents the corridor rather than platform tracks.
-- Preston to Manchester Airport shows both the Bolton and Wigan approaches and uses the same source geometry as the through route. In `data/paths/`, each referenced section specifies inclusive vertex indices in traversal order. Update and test those indices when source geometry changes.
+- Lancashire & Greater Manchester covers Preston to Manchester Airport. It shows both the Bolton and Wigan approaches and uses the same source geometry as the through route. In `data/paths/`, each referenced section specifies inclusive vertex indices in traversal order. Update and test those indices when source geometry changes.
 
-- Merseyrail Northern Line covers Liverpool and Merseyside, including former routes.
+- Liverpool & Merseyside covers the Merseyrail Northern Line and former routes.
 - Edinburgh to Manchester Airport is a through service. Its two journey sections meet at Preston. The West Coast Main Line view isolates the Carstairs–Euxton stretch used by the Bolton service.
 - East Coast Main Line follows Edinburgh Waverley to London King’s Cross via Newcastle and York. The 53 station locations include local services. This is a corridor map, with no implied stopping pattern or timetable.
 

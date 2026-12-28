@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=13");
+  const regions = await read("regions.json?v=14");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
