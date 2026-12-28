@@ -205,7 +205,8 @@ async function guideDirectory(page, collections) {
     cards.replaceChildren();
     for (const row of entries) {
       if (!matches.some(c=>row.maps.includes(c.id))) continue;
-      const haystack = [row.title,row.copy,row.date].join(" ").toLowerCase();
+      const haystack = (/^(class )?\d{3}$/.test(words.join(" ")) && page === "trains"
+        ? row.title : [row.title,row.copy,row.date,row.keywords].join(" ")).toLowerCase();
       if (!words.every(w=>haystack.includes(w))) continue;
       const card = document.createElement("article");
       const link = text("a",row.title);
@@ -222,7 +223,7 @@ async function guideDirectory(page, collections) {
         tag.title = "Open map";
         maps.append(tag);
       }
-      const more = text("a","Read history and sources →");
+      const more = text("a","Explore history and map →");
       more.href = row.href;
       body.append(text("small",row.date),title,text("p",row.copy),more,maps);
       card.append(body);

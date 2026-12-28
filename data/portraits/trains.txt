@@ -1,0 +1,101 @@
+1904|Lancashire & Yorkshire electric units|1904–1940s|M|exchange southport|The original Southport electric route. The later Ormskirk stock was a separate design.|ly 502|coast
+1904|A cab at either end|On 22 March the new trains began carrying passengers between Liverpool Exchange and Southport. Each end of a four-car formation had a motor coach. At the terminus the driver could walk to the opposite cab while the passengers changed over. A steam engine would have needed to escape from the head of its coaches.
+1913|A family with differences|The Southport saloons were wide and the motors took current from a third rail. When the Ormskirk service went electric, the railway ordered different stock. A common power supply did not mean that a driver could couple the two types together and control them as one train.
+1940s|Replacement by the LMS|The first generation of Southport cars gave way to the units later called Class 502. The principle survived. Each generation since has distributed the work of moving a suburban train along the train itself.
+Recognition|Look at the roof profile, end windows and doors in the trade press images. The monochrome reproductions establish the shape of the stock but cannot establish a paint shade.
+
+a1|Gresley Class A1 · Pacific|1922–1945|E|ecml|Great Northern and LNER express territory on a modern route base. This is Gresley’s original A1, distinct from the later Peppercorn design.|lner 4472 a3|scots
+1922|An engine for heavier trains|Doncaster turned out two new Pacifics for the Great Northern Railway. No. 1470 was named Great Northern after the railway itself. The second, Sir Frederick Banbury, took the name of its chairman. A further ten were already under construction when the company became part of the LNER.
+1923–28|What a Pacific could do|Nigel Gresley’s design combined three coupled driving axles with a trailing axle that could support a broad firebox. In British notation the wheel arrangement was 4-6-2. With a corridor tender behind it, one of these engines could stay on a London to Edinburgh train while a second crew took over.
+1945|Making room in the numbering system|As the A3 rebuilding programme progressed, the shrinking group still in original form was redesignated A10. Flying Scotsman was among them. The change freed the A1 designation for a new generation of passenger engines.
+Great Northern to LNER|The letters on the tender changed with the grouping. The early Great Northern name also survived on the first engine’s nameplate.
+LNER passenger finish|The familiar apple green and outlined tender lettering are best known today from preserved and restored engines.|6b9446 d9bd77
+
+a3|Gresley Class A3 · Pacific|1928–1966|E|ecml|East Coast express territory. The modern main line replaces some historic alignments, including the route through Selby.|a1 4472 lner br|scots
+1928|The first Super Pacific|The first example of the improved design, No. 2743 Felstead, appeared in August. The name came from a racehorse. The engineering changes included a boiler working at 220 pounds per square inch, revised cylinders and improved lubrication.
+1930s–40s|Two ways to build an A3|Doncaster could turn out a new locomotive or rebuild an earlier A1. Twenty-seven A3s were built new. The conversion programme took so long that the last conversion, Sir Visto, was completed under British Railways in 1949. Flying Scotsman had returned to traffic as an A3 in January 1947.
+1948–66|The last decades|British Railways gave the engines new numbers. Later changes to draughting brought double chimneys and, on many examples, conspicuous smoke deflectors. Diesel traction took over the expresses. Only Flying Scotsman survived into preservation.
+LNER|Apple green was a familiar passenger finish. The large letters on the tender were particularly legible in a side view.|69964b 262926 e4c776
+British Railways|Later Brunswick green and the five-digit number help distinguish BR-era photographs. Some engines also spent time in blue.|244b37 d89948
+
+4472|Flying Scotsman · No. 4472|From 1923|E|ecml|The King’s Cross to Edinburgh express corridor. This is a modern alignment, not a reconstruction of the exact 1928 track.|a1 a3 lner br|scots
+1923–24|From the works to Wembley|Doncaster built the locomotive as an A1 Pacific. It entered service as No. 1472. By the British Empire Exhibition at Wembley it had become No. 4472 and carried the name of the London to Edinburgh train. The service already existed when the locomotive was named.
+1928|Eight hours without a station stop|On 1 May Flying Scotsman hauled the inaugural non-stop working from King’s Cross. A corridor squeezed through the tender gave a relief crew access to the footplate. Water troughs along the line let the locomotive replenish its supply without bringing the coaches to a halt.
+1946–63|One locomotive, several identities|The rebuild to A3 standard came in 1946. British Railways numbered it 60103. Alan Pegler bought the engine in 1963 and returned it to a version of its earlier appearance. A photograph showing 4472 can therefore date from decades after nationalisation.
+LNER and preservation|Apple green and the gold number 4472 were recreated after withdrawal. The number alone cannot date a picture.|649548 e2ba53
+BR condition|Look for 60103, darker green and the tall smoke deflectors. The 1960 photograph shows the engine in revenue service.|204932 272925
+
+jub|LMS Jubilee Class|1934–1967|WL|wigan-lancaster|The Lancashire section of the Morecambe express route. The photograph records the train at Wigan. Its branch beyond Lancaster is outside the atlas.|lms br|preston
+1934|A mixed inheritance|William Stanier’s new three-cylinder 4-6-0 had to work express passenger trains over a large part of the LMS. The railway built 191 examples in three years. Early difficulties with steam production meant that the apparently uniform fleet concealed numerous engineering changes.
+1935|A royal name|The Silver Jubilee of George V gave the class its familiar name. Locomotives exchanged identities so that the first member of the class could carry the commemorative name. Other engines took names from places, ships and figures across the empire.
+1962–67|A Lancashire express|In April 1962 Ben Brooksbank photographed a Jubilee passing Springs Branch with a Morecambe express. The photograph fixes one train in a particular place. By 1967 the last members had left regular service, while four survived into preservation.
+LMS|Crimson lake and gold lettering distinguished many pre-war passenger engines.|762438 d6b366
+British Railways|Lined green appeared on the class under British Railways. Preserved examples have worn both earlier and later finishes.|244738 db8d42
+
+502|Class 502|1939–1980|M|exchange southport ormskirk kirkby-old|Selected lines out of Exchange and the later Kirkby branch. Trains used the Link after Exchange closed.|ly lms 1904 507|502
+1939|A new train from Derby|The LMS built these units in its own works to replace the early electric fleets. Sliding doors suited busy suburban platforms. Inside, varnished timber and deeply sprung seats gave a saloon a very different feel from a modern metro car.
+1977|From a terminus to a tunnel|The closure of Exchange sent the old units into the new underground railway. A southbound passenger who had once walked out onto Tithebarn Street could stay aboard for Moorfields and Central. The yellow-fronted train at Sandhills belongs to this short overlap between old rolling stock and new infrastructure.
+1980|A survivor in two parts|The arrival of Class 507s ended regular work for the fleet. Motor coach 28361 and driving trailer 29896 survived together. Their different equipment shows how the cab at one end could control traction motors elsewhere in the formation.
+1939|The original finish was LMS maroon. Nationalisation brought green, with yellow warning panels appearing later.|752639 325837 efc330
+Rail Blue|Blue sides and a full yellow cab end transformed the appearance of the same pre-war bodywork.|224868 eec933
+
+507|Class 507|1978–2024|M|trunk southport ormskirk kirkby-old|Northern Line examples, including the Kirkby branch before its extension. The class also worked on the Wirral.|508 502 mr 777|blue
+1978|A royal introduction|On 25 October units 507001 and 507002 took the Queen from Moorfields to Kirkby. The journey advertised two changes at once. The underground Link was still new, and the three-car sets from York were beginning to replace the LMS electrics.
+1980s–2000s|Two sets for the busiest trains|A three-car unit had a driving cab at each end. Coupling two together provided six cars without sacrificing a coach to a locomotive. Later, refurbished 507s and 508s shared workings across the Northern and Wirral lines. The number on the front became the surest way to tell them apart.
+2023–24|The first colours return|Near the end of its career 507001 appeared again in blue and grey. The contrast with the remaining yellow fleet made it easy to pick out. The final farewell tour ran on 3 November 2024, more than forty-six years after the royal special.
+Delivery and revival|British Rail blue framed the grey window area. The revived scheme on 507001 was a close adaptation of the original.|214d70 c2c8c6 ebc230
+Merseyrail|A succession of local schemes culminated in conspicuous yellow sides and graphics. Compare the Freshfield and Southport photographs.|f1cb24 555b62
+
+508|Class 508|1979–2024|M|trunk southport ormskirk kirkby-old|Merseyside examples only. The Southern Region, Kent and Watford DC workings are outside these highlighted routes.|507 mr 777|link
+1979–80|Built for one city, sent to another|British Rail Engineering built the fleet at York with Merseyside in mind. The Southern Region needed trains first. Four-car units went to the London suburbs, where a busy commuter could board a train whose longer career would be spent around Liverpool.
+1982|What happened to the fourth coach?|As Class 455 deliveries released the trains, Liverpool driver training began at Kirkdale. Each transferred set lost an intermediate trailer. Those vehicles found another home in Class 455 units. Merseyside received three-car trains that could work alongside Class 507s.
+1990s–2024|More journeys south|Some units later returned south for work in Kent and on the Watford DC line. The Merseyside fleet continued into the era of Class 777. The last passenger workings ended on 16 January 2024, ahead of the final 507s.
+Southern Region|Blue and grey with yellow warning ends belonged to the four-car period as well as the early Liverpool years.|284e6e c4cac9 f1c638
+Merseyside|The Hall Road view records the local yellow and grey treatment. Later refurbishments brought further changes shared with the 507s.|f4c529 707477
+
+390|Class 390 · Pendolino|From 2002|W|wcml|The direct West Coast trunk. Other Pendolino services use branches outside this map.|av br|pendolino
+2002|Leaning into the curve|The West Coast railway inherited many curves from its Victorian builders. The Pendolino’s active tilt leans the passenger saloon into a bend. Riders feel less of a sideways push even while the wheels continue to follow the same rails.
+2010s|Making room|Some nine-car sets gained two extra vehicles. The fleet therefore came to include both nine and eleven-car formations. The longer trains could carry more people on a busy path without the timetable having to find room for a second departure.
+2022|A different train inside|Under Avanti, refurbishment changed seats, floor finishes and the shop. On longer sets one first-class coach became standard class. Someone who knew the Virgin-era train by heart could board the same numbered unit and find a different seating plan.
+Virgin Trains|Silver sides and a continuous dark window band met a red cab. From 2017 the white Flowing Silk treatment introduced a sweeping red motif.|bfced1 272a32 b72a36
+Avanti|A darker cab and coloured geometric detail replaced the Virgin identity. The Euston picture shows an early example.|193949 e9eae7 db6657
+
+185|Class 185 · Pennine Desiro|From 2006|LWR|bolton|The former Scottish diesel service via Bolton. The photographs also show members of the class working elsewhere.|ft first 350|preston
+2006|Power beneath every carriage|Siemens supplied 51 three-car diesel units. A large engine beneath each vehicle gave the trains the power to recover speed after stops on steep routes. Passengers gained a through gangway between the cars and could hear the engines working beneath the floor.
+2007|North under the wires|The transfer of Scottish services put the diesels on a much longer run. They could leave Manchester Airport through Bolton and Chorley without needing overhead electricity. North of Preston that flexibility meant carrying diesel engines for hundreds of kilometres beneath electrified track.
+2014|A fleet released|The electric Class 350/4s displaced the 185s from regular Scottish duties. The older trains became available to strengthen other TransPennine services. A later photograph of a 185 at Doncaster shows why the end of a diagram is different from the withdrawal of a class.
+First TransPennine|The original delivery scheme gave way to the ribbons of First’s Dynamic Lines design. York and Northallerton show the difference.|293968 cc4382
+TransPennine Express|Blue-green graphics and a star replaced the earlier corporate style. The high yellow cab front remained a useful recognition feature.|164978 429ca9 e9bc25
+
+350|Class 350/4 · Electric Desiro|2013–2020 on Scottish services|LWR|via-wigan bolton|Manchester to Scotland via Wigan, with the Bolton line available after electrification. Other Class 350 subclasses are outside this account.|ft first 185 397|preston
+2013|A fourth car and a wire|Ten four-car units formed the 350/4 subclass. They shared the Desiro family name with the three-car diesel trains, but relied on a pantograph to collect overhead power. The first passenger working ran from Manchester Piccadilly to Glasgow on 30 December.
+2014|Why Patricroft mattered|With the line through Bolton still unwired, electric trains ran through Wigan and over the Lowton curve to the Chat Moss route. El Pollock’s photograph catches 350409 at Patricroft. That location is a clue to the state of railway electrification in 2014.
+2019–20|A second home|The Bolton route became available to electric trains in 2019. At the same time new CAF units were arriving. The ten Desiros moved to West Midlands Trains, where they joined other members of the Class 350 family.
+First TransPennine|The Patricroft view shows the First-era design, with coloured ribbons along the bodyside.|363865 c34287
+2016 identity|The Glasgow photograph shows 350402 after rebranding. The multicoloured star sits on the yellow gangway door.|193f69 32a5ad b34279
+
+397|Class 397 · Nova 2|From 2019|LWR|bolton via-wigan|The Edinburgh service via Bolton and the earlier Wigan test corridor. A test movement is not a scheduled call.|first tp 350|preston
+2018|Testing away from home|CAF built twelve five-car electric units for the Anglo-Scottish services. Testing began on the Velim circuit in the Czech Republic. The trains shared the Nova marketing name with two quite different fleets, but only this version was built as a pure electric multiple unit for the West Coast work.
+2019|The train before the timetable|On 26 April 397003 passed Wigan North Western on test. Electric passenger trains had already begun running through Bolton in February. The first Nova 2 entered service on 30 November, so the restoration of electric access through Bolton predated the new trains.
+2023|An identity that travelled|Unit 397011 carried Eurovision branding for the contest in Liverpool. That spring also saw a change of operator. Most of the fleet kept its existing colours, and a photograph taken after the transfer can look much like a franchise-era one.
+Standard finish|Turquoise and blue run into a dark cab mask. The large windows and five-car formation distinguish it from the shorter 350/4.|143756 27a6ae e7e7e4
+Special branding|The Eurovision treatment belonged to a particular unit and occasion. It was never the standard fleet identity.
+
+800|Class 800 · Azuma|From 2019 on LNER|E|ecml|The LNER East Coast corridor. Diesel operation beyond Edinburgh and the separate Great Western fleet are outside this view.|ne 801|azuma
+2010s|Two sources of power|Hitachi’s Class 800 was part of the Intercity Express Programme. A pantograph collects electricity on wired routes. Away from the wires, diesel engines drive generators supplying the traction equipment. The train can change power source without making passengers change seats.
+2019|An East Coast debut|The first passenger Azuma left King’s Cross on 15 May. London to Edinburgh was already electrified. The reason for carrying diesel equipment becomes clearer when a working continues from Edinburgh to Aberdeen or Inverness, where continuous overhead power is unavailable.
+2022|Look beneath the windows|At York, 800107 stands alongside a driving van trailer belonging to an older locomotive-hauled formation. The Azuma has passenger seating behind its cab and traction equipment below the floor. The older vehicle gives up that space to a very different job.
+LNER Azuma|The red sweep and dark window band are shared with the Class 801. Read the first three digits of the set number to distinguish the two.|bb1933 eeeeed 30333c
+Other operators|Great Western Railway’s green Intercity Express Trains are members of the same class. Their colour identifies the operator, not a different power system.|16433c
+
+801|Class 801 · Electric Azuma|From 2019|E|ecml|Selected East Coast workings between London and Edinburgh. The Leeds branch is not included.|ne 800|azuma
+2010s|Designed around the wires|The Class 801 uses the same family of body shells as the bi-mode Class 800. It was intended for regular running under overhead electricity. A small diesel provision for emergencies and depot movements does not give it the normal off-wire passenger capability of a bi-mode unit.
+2019|Two trains in one|On 16 September the first passenger duties used a pair of five-car sets between Leeds and King’s Cross. Two shorter units could work together as a ten-car train. Nine-car sets subsequently joined the fleet, giving passengers an uninterrupted walk along a single unit.
+2025|A platform clue|The photograph at Newcastle shows 801204. The first three digits identify the class. The following 2 marks the nine-car subclass. That small painted number tells a passenger more about the formation than the large Azuma lettering.
+LNER|The white body, red cab sweep and black window surround repeat the Azuma family identity. The two views show different examples of the same scheme.|c22234 f5f4ef 31373e
+
+777|Class 777 · Stadler Metro|From 2023|M|trunk southport ormskirk kirkby|The Northern Line including Headbolt Lane. Only battery-equipped sets can work beyond the third rail on that branch.|mr 507 508|battery
+2016|Designing from the platform edge|Merseytravel chose Stadler to build the replacement fleet. The local authority financed the trains directly. A low floor and an extending step were part of the design, so the height and position of existing platforms mattered as much as the shape of the carriages.
+2021–23|Learning the network|The Hightown photograph shows 777010 on test in July 2021. Passenger services began on the Kirkby line on 23 January 2023. Four articulated cars and open gangways let passengers see through a whole unit, a striking change from the separate interiors of the old three-car trains.
+October 2023|A station beyond the conductor rail|The battery-equipped subclass extended passenger services to Headbolt Lane. The train charges while it can draw power from the third rail and uses stored energy on the final stretch. A very short piece of line therefore demonstrates a different way to extend an electric railway.
+Testing and service|The yellow body and deep black window band were already visible during testing. Later passenger photographs show how the same design sits against the platform edge.|f3ca24 242728

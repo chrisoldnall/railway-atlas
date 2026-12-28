@@ -100,36 +100,6 @@ pages.update({
     ]),
 })
 
-# A chapter may cover several maps. Keep the original article and photo credits.
-related = {
-    (liverpool, 'companies', '1923'): [west, lancs, north],
-    (north, 'companies', '1838'): [west, lancs],
-    (north, 'companies', '1846'): [west],
-    (north, 'companies', '1948'): [lancs, west],
-    (north, 'companies', '2007'): [west, lancs],
-    (north, 'companies', '2016'): [west, lancs],
-    **{(north, 'trains', year): [west, lancs] for year in ('1962','2007','2013','2019')},
-}
-
-
-def catalogue():
-    entries = []
-    for (region, kind), (_, _, rows) in pages.items():
-        for date, title, copy, photo, *_ in rows:
-            year = date[:4]
-            # Both illustrated guides carry the same LMS paragraph.
-            if region == north and kind == 'companies' and year == '1923':
-                continue
-            # The St Michaels photograph illustrates a steam comparison,
-            # so leave it in the full article rather than beside Class 502.
-            photo = '' if photo == 'steam' else photo
-            entries.append(dict(kind=kind, date=date, title=title, copy=copy,
-                                illustration=figure(photo, region),
-                                maps=[region, *related.get((region, kind, year), [])],
-                                href=f'regions/{region}/{kind}.html#y{year}'))
-    return sorted(entries, key=lambda row: row['date'])
-
-
 def figure(key, region=None):
     if not key:
         return ''

@@ -175,8 +175,8 @@ class CorridorTests(unittest.TestCase):
         self.assertEqual(indices, sorted(set(indices)))
 
     def test_guide_directories(self):
-        import railway_guides
-        rows = railway_guides.catalogue()
+        import portraits
+        rows = portraits.catalogue()
         for topic in ('companies', 'trains'):
             guides = [r for r in rows if r['kind'] == topic]
             self.assertEqual({k for r in guides for k in r['maps']}, set(DB.collections))
@@ -185,6 +185,28 @@ class CorridorTests(unittest.TestCase):
                 self.assertNotIn('../', row['illustration'])
                 if row['illustration']:
                     self.assertIn('figcaption', row['illustration'])
+
+    def test_individual_histories(self):
+        import portraits, tempfile
+        from pathlib import Path
+        records = portraits.records()
+        with tempfile.TemporaryDirectory() as tmp:
+            stage = Path(tmp)
+            portraits.build(stage, DB)
+            self.assertEqual(len(records), 31)
+            for key, row in records.items():
+                html = (stage / row['href']).read_text()
+                self.assertIn('id="coverageMap"', html)
+                self.assertEqual(html.split('id="identity"')[0].count('<figure>'),len(row['photos']))
+                self.assertEqual(len(row['events']),3)
+                self.assertTrue(row['colours'])
+                self.assertTrue(set(row['related']) <= records.keys())
+                for leg in row['legs']:
+                    self.assertGreater(len(portraits.route(DB,leg)['points']),1)
+                for image in row['photos']:
+                    path = portraits.media()[image][0]
+                    if not path.startswith('regions/'):
+                        self.assertTrue((ROOT / 'web' / path).is_file())
 
     def test_atlas_navigator(self):
         import directory, navigator, railway_guides, json, tempfile

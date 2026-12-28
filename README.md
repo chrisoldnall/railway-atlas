@@ -129,3 +129,11 @@ Further sources include the [Shap summit gradient post](https://www.lakesguides.
 The [directory](https://chrisoldnall.github.io/railway-atlas/stations.html) indexes the station features in each map. Use the collection identifier in the query string, e.g. `stations.html?region=liverpool`, to preselect a map. Station codes and additional passing stations are adapted from [davwheat](https://github.com/davwheat/uk-railway-stations), [Trainline EU and its sources](https://github.com/trainline-eu/stations#licence), including OpenStreetMap contributors, under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Adapted datasets are in the [shared place catalogue](data/places.geojson).
 
 Intermediate points are station locations on or alongside the alignment, including stations where the through train uses separate tracks. They do not imply a scheduled call. Their fractional indices locate the nearest segment and fraction along it on the named route, or on the Bolton trace for shared sections. Historical entries cover the sites mapped so far.
+
+### Company and train histories
+
+The individual histories under `companies/` and `trains/` are built by `portraits.py`. The directory and the pages share the same records in `data/portraits/`. Each record starts with the key, name, period, collection codes, mapped sections, map caveat, related keys and source key. Follow this with three dated chapters and the identity notes. Optional hex values describe illustrative colour swatches.
+
+Use `references.txt` for the reference article and `SOURCES` for the additional historical source. The `PHOTOS` list selects images with captions, original file links, credits and rights information. Published WebP files are resized or format-converted copies. Use the linked original to inspect detail and licence terms.
+
+The maps show selected workings or infrastructure, using the same generalised coordinates as the atlas. Named station limits in `SLICES` restrict the highlighted sections. Historic routes may have differed from those alignments. Station markers do not imply scheduled calls.

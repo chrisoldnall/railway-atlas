@@ -23,6 +23,9 @@ def build(stage):
         add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])
         for section, title in info['views'].items():
             add(title, 'Map', f'?region={key}&section={section}', key, 'journey section')
+    if (stage / "guides.json").exists():
+        for row in json.loads((stage / "guides.json").read_text()):
+            add(row["title"], row["kind"].title(), row["href"], row["maps"][0], row["date"]+" "+row["copy"])
     for file in sorted(stage.rglob('*.html')):
         path = file.relative_to(stage)
         html = file.read_text()

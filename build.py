@@ -11,6 +11,7 @@ from catalogue import Catalogue, ROOT, read
 import directory
 import database
 import railway_guides
+import portraits
 import navigator
 
 
@@ -73,7 +74,9 @@ def build(root=ROOT):
                 (stage / (category + '.html')).write_text(template.read_text()
                     .replace('<title>Railway Atlas', '<title>' + category.title() + ' · Railway Atlas')
                     .replace('<html lang="en-GB">', f'<html lang="en-GB" data-page="{category}">'))
-        (stage / 'guides.json').write_text(json.dumps(railway_guides.catalogue(), ensure_ascii=False))
+        if (root / 'data' / 'portraits').is_dir():
+            portraits.build(stage, db)
+            (stage / 'guides.json').write_text(json.dumps(portraits.catalogue(), ensure_ascii=False))
         directory.build(stage, db)
         navigator.build(stage)
         (stage / 'regions.json').write_text(json.dumps(metadata, indent=2))
