@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=14");
+  const regions = await read("regions.json?v=15");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
@@ -171,7 +171,7 @@ async function start() {
     const narrow = map.getSize().x < 550;
     map.fitBounds(bounds, {
       paddingTopLeft: [narrow ? 22 : 90, 86],
-      paddingBottomRight: [narrow ? 24 : 90, 76],
+      paddingBottomRight: [narrow ? 24 : 90, region.type==="historic"?115:76],
       maxZoom: 16,
       animate: false,
     });
@@ -325,6 +325,11 @@ async function start() {
       profile.className = "profile";
       popup.append(profile);
     }
+    if (region.stationSources) {
+      for(const [title,url] of [["Station record ↗",region.stationSources[p.id]],["Historic OS at this site ↗","https://maps.nls.uk/geo/explore/#zoom=16&lat="+ll.lat+"&lon="+ll.lng+"&layers=6&b=1"]]){
+        const a=text("a",title);a.href=url;popup.append(document.createElement("br"),a);
+      }
+    }
     marker.bindPopup(popup, {
       autoPanPaddingTopLeft: [20, 80],
       autoPanPaddingBottomRight: [60, 70],
@@ -439,7 +444,10 @@ async function start() {
   for (const b of document.querySelectorAll("[data-period]"))
     b.onclick = () => filter(b.dataset.period);
   map.on("moveend resize", updateLabels);
-  renderRoutes();
+  let reveal;
+  if (region.type==="historic") {
+    reveal=heritage(map,region,lines.features[0],markers,updateLabels,locate);
+  } else renderRoutes();
   function locate(id) {
     const stop = markers.find(m => m.p.id === id);
     if (!stop) return;
@@ -524,7 +532,7 @@ async function start() {
         search.blur();
         search.value = "";
         if (mainline) return locate(p.id);
-        if (!map.hasLayer(marker)) filter("all");
+        if (!map.hasLayer(marker)) reveal ? reveal() : filter("all");
         map.setView(ll, 16, { animate: false });
         marker.openPopup();
       };

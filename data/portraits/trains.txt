@@ -99,3 +99,147 @@ LNER|The white body, red cab sweep and black window surround repeat the Azuma fa
 2021–23|Learning the network|The Hightown photograph shows 777010 on test in July 2021. Passenger services began on the Kirkby line on 23 January 2023. Four articulated cars and open gangways let passengers see through a whole unit, a striking change from the separate interiors of the old three-car trains.
 October 2023|A station beyond the conductor rail|The battery-equipped subclass extended passenger services to Headbolt Lane. The train charges while it can draw power from the third rail and uses stored energy on the final stretch. A very short piece of line therefore demonstrates a different way to extend an electric railway.
 Testing and service|The yellow body and deep black window band were already visible during testing. Later passenger photographs show how the same design sits against the platform edge.|f3ca24 242728
+
+rocket|Stephenson’s Rocket|1829–1840|H|liverpool-manchester|Rainhill was the proving ground. The full corridor gives context for subsequent service.|planet lm|lm
+1829|Winning at Rainhill|A competition on a level stretch of railway tested engines under repeated load. Robert Stephenson & Co built Rocket with many small tubes passing through the boiler. Their large heating surface helped the engine keep making steam as it worked.
+1830|The opening procession|Rocket was one of several locomotives on the new railway. During the water stop at Parkside it struck Liverpool MP William Huskisson. The fatal accident became inseparable from celebrations of the opening.
+1836–62|An engine that changed shape|Sold to work on a Cumberland mineral railway, Rocket ended its working life far from Rainhill. The engine preserved for the museum had already been altered, including a change in the angle of the cylinders.
+Original and replica|The yellow replica evokes the trials. Compare the inclined cylinders with later views of the surviving engine before using a photograph to date the design.|e3af23 222121
+
+planet|Planet · Liverpool & Manchester No. 9|1830–1840|H|liverpool-manchester|Early Liverpool to Manchester passenger route. The sites give geographical context rather than a calling pattern.|rocket lm|lm
+1830|A year after Rocket|Robert Stephenson’s new locomotive put the cylinders inside the frames beneath the smokebox. The driving wheels were at the rear. This compact arrangement kept the moving parts close to the centre of the locomotive.
+1830s|A useful pattern|An axle under the front carried the weight of the smokebox and cylinders. The single pair of driving wheels gave the arrangement its 2-2-0 description. Other builders adopted the layout as railways began ordering fleets.
+1992|Building a working interpretation|The replica built in Manchester lets visitors see the distance between the exposed footplate and the leading axle. It also shows the close relationship between the tender and the crew who had to reach back for fuel.
+Reading the replica|The reproduction is evidence for a modern interpretation of the early engine. The original did not survive to be photographed in colour.
+
+cars|Liverpool Overhead electric cars|1893–1956|OM|overhead|The dock railway is shown at its greatest extent. Through journeys north of Seaforth are omitted.|lor 1904 502|dock
+1893|Keeping the deck light|Brown, Marshalls built passenger cars with their own traction motors. Dispensing with a separate locomotive reduced the concentrated loads on the elevated structure. In quiet periods one car could work alone.
+1902–05|More power for short runs|Two 100 horsepower motors per motor car improved acceleration. A common train had a motor car at each end and a trailer between. Passengers with first-class tickets could sit on leather in the middle while cheaper accommodation had wooden seats.
+1956|Back at street level|The closure removed a fleet designed around the demands of one waterfront. A surviving car at the Museum of Liverpool makes it possible to compare the width of the saloon and the window spacing with photographs of complete trains.
+Fleet details|Look at the roof line and side doors in the surviving vehicle and the photograph at Seaforth. The driving compartment occupied space at the end of a passenger car.
+
+a4|Gresley Class A4 · Pacific|1935–1966|E|ecml|East Coast express route including the descent of Stoke Bank south of Grantham.|a3 lner 55|mallard
+1935|The Silver Jubilee|Gresley developed a streamlined Pacific for the new London to Newcastle express. The casing channelled air around the front and lifted smoke away from the cab. Silver engines and an articulated train made a complete visual design.
+1938|A recorder behind the engine|On 3 July Mallard reached 126 mph on Stoke Bank during a brake trial. The dynamometer car recorded the short peak. The run left a bearing overheated, a reminder of how different a record attempt was from a daily schedule.
+1960s|The last Scottish workings|Deltics took over premier East Coast duties. Some A4s continued hauling expresses between Glasgow and Aberdeen. Six survived into preservation, including Mallard at the National Railway Museum.
+Silver to blue|The first silver engines were followed by garter blue. British Railways later applied dark green. The red wheels on preserved Mallard are a useful detail to look for.|c2c5c7 17548d 234833
+
+duchess|LMS Princess Coronation Class|1937–1964|W|wcml|London to Glasgow via Crewe and the climbs at Shap and Beattock.|lms scot a4|group
+1937|The Coronation Scot|William Stanier’s new Pacific had to keep a fast schedule with a heavy train over the West Coast gradients. Curved streamlining and horizontal speed lines linked the blue locomotives to a matching set of coaches.
+1940s|Taking the casing off|Some engines emerged from Crewe without streamlining. The casing made access awkward for fitters, and the streamlined members eventually lost theirs. The broad smokebox front gave the class a second distinctive silhouette.
+1964–2009|A transformation in preservation|The last examples retired as electric working spread north from London. Duchess of Hamilton later regained a streamlined casing for exhibition, allowing two very different outlines to be compared on the same locomotive.
+Blue and crimson|The first streamlined engines wore blue with silver lines. A later group carried crimson lake with gold stripes. British Railways used green and later maroon on members of the class.|21477d c8ced4 822239
+
+five|LMS Black Five|1934–1968|WL|shap preston-wigan|Representative North West main-line sections for a class that also worked secondary lines widely.|lms jub nine|preston
+1934|One engine for two jobs|Stanier designed a two-cylinder 4-6-0 that could haul a goods train and then a passenger working. Wheels large enough for reasonable speed still left the engine useful for starting heavy loads.
+1948–51|Building through nationalisation|Orders continued after British Railways took over. By the end of construction 842 had been built, with variations in boilers, bearings and valve gear that reward a close look at photographs.
+1968|Steam’s final Sunday|Black Fives worked sections of the Fifteen Guinea Special in August. Their presence on the last British Rail standard-gauge steam excursion of the era reflected how long ordinary mixed-traffic engines had remained useful.
+The nickname|Black paint distinguished these power-class 5 engines from the crimson Jubilees. Lining and tender lettering help distinguish LMS and British Railways periods.|202020 b94734
+
+nine|BR Standard Class 9F|1954–1968|W|grand|Representative Midland and North West freight territory. Individual workings varied widely.|br five 40|brand
+1954|Five coupled axles|Heavy freight demanded grip. The 9F spread its weight over ten driving wheels. The centre pair had no flanges, helping the long wheelbase negotiate curves without forcing every wheel against a rail.
+1955–60|Trying to save coal|A small group used a Franco-Crosti feedwater heater. Exhaust gases warmed water before it entered the main boiler, with a distinctive side exhaust. The extra equipment brought maintenance problems and the engines were rebuilt.
+1960–68|A short working life|Swindon completed Evening Star in 1960, the last steam locomotive built for British Railways. Dieselisation was already under way. Even a modern design had little time to recover its construction cost before withdrawal.
+One green exception|Most 9Fs carried plain freight black. Evening Star received lined green, a name and special attention as the final engine.|242323 264b38
+
+scot|LMS Royal Scot Class|1927–1965|W|euston-north|Principal Anglo-Scottish express territory south of Carlisle.|lms duchess jub|group
+1927|New power in a hurry|The LMS needed more powerful express engines. North British Locomotive in Glasgow supplied the first fifty three-cylinder 4-6-0s. The company could put a sizeable fleet on the road without waiting for its own works to clear their orders.
+1933|An identity travels|For the North American exhibition tour two members exchanged identities. The engine presented as Royal Scot carried the famous name across the Atlantic with a complete train, complicating the later history of No. 6100.
+1943–65|A different boiler|Rebuilding replaced the parallel boiler with a tapered one and transformed the front of the locomotive. The rebuilt engines survived well into the diesel era and two were preserved.
+Reading a side view|Compare the straight upper line of the early boiler with the later taper. LMS crimson and British Railways green belong to different chapters of the design.|842137 244530
+
+55|Class 55 · Deltic|1961–1982|E|ecml|The London, Newcastle and Edinburgh express corridor.|a4 43 br|deltic
+1961–62|Two engines inside|English Electric fitted two compact Napier Deltic engines into each of 22 locomotives. The triangular arrangement of cylinders came from marine engineering. High power for relatively little weight made the design attractive for fast passenger work.
+1970s|An intensive diagram|Rapid turnarounds let a small fleet replace a much larger allocation of steam locomotives. Finsbury Park, Gateshead and Haymarket became familiar bases. A failure in a small fleet could disrupt several later departures.
+1978–82|The HST takes over|High Speed Trains displaced Deltics from the fastest schedules. The remaining engines took secondary services until the final farewell in January 1982. Six production locomotives survived.
+Two greens to blue|The pale lower band on the original green scheme followed the long bodyside. Rail blue and full yellow ends later made the curved noses especially prominent.|204b3e 92ab82 154568 f0bb2f
+
+43|Class 43 · InterCity 125|From 1975|E|ecml|East Coast HST services. Other fleets worked across Britain.|55 91 gner|hst
+1975–76|Power at both ends|A production High Speed Train placed a diesel power car at either end of a rake of Mark 3 coaches. The driver controlled both engines. The arrangement eliminated the time needed to change locomotives at a terminus.
+1978|East Coast acceleration|After the Western Region introduction, HSTs brought 125 mph running to the East Coast. Faster schedules changed the work available for the Deltics. Even after electrification the diesel sets could continue north of Edinburgh.
+2019|Beyond King’s Cross|Azumas displaced the last LNER examples. Shorter sets found a second career in Scotland, where the same basic power car that once left London could haul a train between Scottish cities.
+A designer’s nose|Kenneth Grange’s wedge carried yellow around the cab and blue below the windows. InterCity stripes and later franchise colours changed the effect of the same shape.|f6bd2c 194066 d9d8d1
+
+40|Class 40 · English Electric Type 4|1958–1985|WL|preston-wigan shap|North West examples of the class’s early express and later mixed duties.|47 55 br|brand
+1958|A diesel for the expresses|D200 led the first batch. The long body housed a 2,000 horsepower engine and equipment for heating passenger stock. Extra carrying axles helped distribute the weight but added to the mass the engine had to move.
+1960s|An express engine changes jobs|More powerful diesels and West Coast electrification displaced the class from leading passenger work. Freight, relief trains and summer excursions kept the engines familiar in the North West.
+1985|After the last passenger runs|Regular service ended in January. A handful returned for engineering work at Crewe under departmental numbers. Their distinctive turbocharger sound survives on preserved lines.
+Changing faces|Early locomotives displayed route discs. Later batches had split or central headcode boxes. The fleet moved from green to BR blue with yellow ends.|224835 164668 ecc132
+
+47|Class 47 · Brush Type 4|From 1962|EWR|ecml shap|Representative main-line sections for a nationally distributed fleet.|40 43 br|brand
+1962|A lighter Type 4|Brush and British Railways built 512 locomotives. Six powered axles carried a body with a Sulzer diesel, giving the railway a powerful machine for both express passenger trains and goods traffic.
+1970s–90s|Heating a train|Electric train supply became important as steam-heated carriages disappeared. Subclasses distinguished locomotives equipped to supply a passenger train from those intended mainly for freight. Identical outlines could conceal quite different capabilities.
+1990s onwards|A second engine room|Some locomotives gained new engines and equipment to become Class 57s. Others retained their Class 47 identity on charter and stock movements, long after multiple units took over most regular passenger duties.
+A long paint history|Two-tone green gave way to blue. Later InterCity and Railfreight colours made the division of the fleet into businesses visible.|244332 87a581 174768 565b60
+
+142|Class 142 · Pacer|1985–2020|LH|preston-bolton chat|Examples of North West local routes before electrification.|northern 156 319|preston
+1985|Borrowing from the bus|British Rail and Leyland sought an inexpensive replacement for ageing diesel units. Bus-derived bodies rested on railway underframes with two axles per vehicle. The absence of swivelling bogies made the ride distinctive on tight curves.
+1990s|Keeping the fleet moving|Replacement engines and hydraulic transmissions addressed problems with the early power train. The basic body remained, and the wide doors were useful on short journeys around Manchester and Liverpool.
+2020|The last diagrams|New electric and diesel units and transfers of older stock finally allowed withdrawal. Several Pacers went to community projects, where a complete carriage could become a classroom or meeting space.
+Local colours|The orange and brown associated with Greater Manchester gave way on many services to the blues and purples of later Northern operators.|df7229 6b3921 393569
+
+156|Class 156 · Super Sprinter|From 1987|LR|preston-bolton|A North West example of a much wider regional network.|142 northern 331|preston
+1987–89|A regional workhorse|Metro-Cammell built 114 two-car sets. Each vehicle carried an engine beneath the floor and rode on bogies. End gangways let passengers and staff move between coupled units.
+1989 onwards|Changing regions|The same design could cover local stopping trains and long journeys across rural Scotland. Single-leaf doors near the ends left a relatively uninterrupted saloon for passengers spending several hours aboard.
+2010s|Making room|Accessibility work on surviving sets introduced larger toilets and improved passenger information. The space needed for a wheelchair and turning circle changed the internal layout even where the exterior looked familiar.
+Regional identities|Look for the original pale and dark blue Provincial scheme and later operator colours. The narrow doors distinguish a 156 from newer suburban units.|b6cedb 285f8d
+
+220|Class 220 · Voyager|From 2001|E|york-edinburgh|CrossCountry’s northern East Coast corridor. Its trains reach York from the Midlands.|221 43 br|east
+2001|Four cars with distributed power|Virgin CrossCountry introduced four-car diesel-electric units. An engine under each carriage supplied electricity to traction motors. Reversals at stations no longer required a locomotive to be moved between ends.
+2002|A more frequent railway|Operation Princess replaced many long locomotive-hauled workings with shorter, more frequent services. Demand on busy sections could fill the new trains quickly, exposing the limitations of a fixed four-car formation.
+2007|A new franchise|CrossCountry took over the Class 220 fleet. Through services continued linking the South West and Midlands with Yorkshire, Newcastle and Scotland, running under the East Coast wires for part of the journey.
+Two operators|Virgin’s red and silver gave way to a dark CrossCountry cab surround and contrasting doors. The bogies help distinguish these units from the tilting design.|c42536 c4c5c7 502c40
+
+221|Class 221 · Super Voyager|From 2002|WE|euston-crewe york-edinburgh|Selected West Coast and CrossCountry sections. Different fleets worked these routes.|220 virgin 390|avanti
+2002|Leaning through curves|The Super Voyager added tilting equipment to the diesel-electric Voyager concept. A heavier bogie allowed each vehicle to lean. Four and five-car sets entered service.
+2007|Two paths for one design|The fleet was divided between CrossCountry and Virgin West Coast. CrossCountry disabled tilt on its units. West Coast trains retained it to use the same higher curve speeds as Pendolinos on equipped lines.
+2019–24|Beyond the wires|Avanti inherited the West Coast sets, useful for trains continuing beyond Crewe into North Wales. Hitachi bi-mode trains replaced them there in 2024, allowing the wired part of the journey to use electric power.
+Spotting the difference|Identical company colours can disguise the difference between a 220 and a 221. Look below the body for the heavier tilting bogie and check the unit number.
+
+86|Class 86 · AL6|From 1965|W|euston-crewe|The southern part of the West Coast electrification scheme.|87 90 br|brand
+1965–66|Standardising electric power|After five smaller batches of alternating-current locomotives, British Rail ordered one hundred AL6s. They worked new electric schedules from Euston to the Midlands and North West, collecting current at 25 kV.
+1970s|A problem at the wheel|The weight of the axle-mounted motors contributed to track damage at speed. Changes to suspension and the introduction of resilient wheels helped. The resulting subclasses had different permitted speeds and duties.
+1990s onwards|Freight after the expresses|Newer traction displaced the engines from many passenger turns. Pairs of 86s became familiar on container trains and several locomotives later found work overseas.
+Electric blue|Early blue bodies carried light cab roofs. Rail blue and later InterCity or freight colours made the same slab-sided outline look very different.|266191 e9ebe5 193e58
+
+87|Class 87|From 1973|W|wcml|Electric Anglo-Scottish services over the full West Coast trunk.|86 90 virgin|brand
+1973–75|Wiring the hills|Completing the electrification north of Crewe meant hauling fast trains over Shap and Beattock. Thirty-six new locomotives brought more power and a 110 mph capability to the West Coast.
+1980s|Driving from the other end|With a driving van trailer at the London end a driver could control the locomotive remotely. A rake of Mark 3 coaches could leave Euston without a fresh engine coupling on.
+2000s|After the Pendolinos|The arrival of tilting trains released the fleet. Some went into preservation and many went to Bulgaria, where the same overhead voltage made further use possible.
+From blue to red|Rail blue gave way to InterCity stripes and then Virgin red and black. Two large cab windows distinguish the class from the earlier 86.|16486b d9dbd8 b72231
+
+90|Class 90|From 1987|W|wcml|West Coast passenger, sleeper and freight territory.|87 91 virgin|brand
+1987–90|One design for several businesses|Crewe built fifty locomotives as successors to the Class 87. A streamlined cab at either end and electronic control gave the new fleet a recognisable shape. A driving van trailer allowed push-pull passenger working.
+1990s|Day and night|InterCity diagrams shared the class with postal, freight and overnight services. Some engines were restricted for freight and numbered in the 90/1 series. A locomotive’s equipment could change as it moved between sectors.
+2000s onwards|A move east|Pendolinos released passenger locomotives for London to Norwich trains. Those services later converted to multiple units, leaving freight and charter work as important uses for the class.
+Sector colours|InterCity stripes, Railfreight grey and the later Freightliner green show how one design crossed business boundaries.|373b3d c2c4bf 146042
+
+91|Class 91 · InterCity 225|From 1988|E|ecml|Electrified East Coast route. The full Edinburgh link followed earlier electric services to Leeds.|43 gner 801|azuma
+1988–91|An asymmetric locomotive|The Class 91 has a streamlined cab at one end and a blunt cab at the other. In passenger service the flat end faces the coaches. A driving van trailer at the far end lets the train reverse without turning the engine.
+1991|Electric to Edinburgh|With the wires complete to Edinburgh, Mark 4 coaches and a 91 formed the InterCity 225. The name referred to the design speed in kilometres per hour. Normal service remained limited to 125 mph.
+2019 onwards|Working beside Azuma|New Hitachi trains displaced most of the fleet. A smaller group remained on East Coast diagrams, allowing passengers to compare locomotive haulage with traction equipment distributed along a train.
+A succession of brands|InterCity black and white gave way to GNER blue, East Coast silver and Virgin red. LNER later revived a scheme inspired by the earlier stripes.|23282a 172e49 bdc0c6 bd2031
+
+303|Class 303 · Blue Train|1960–2002|W|clyde|Glasgow suburban territory around Motherwell. The original North Clyde electrification lies outside the atlas.|br 323 86|brand
+1960|A new view of Glasgow|Opening the North Clyde electric service put bright blue three-car trains on routes previously worked by steam. Large wraparound cab windows gave passengers behind the driver an unusually clear view ahead.
+1980s|Two very different futures|Some units moved to North West England while others were refurbished for Glasgow. New windows and interiors changed the appearance of the Scottish trains. Routes south of the Clyde expanded the area in which the class could be seen.
+2002|The final Glasgow workings|Replacement by newer electric units ended more than four decades of service. The nickname survived long after many members had lost their original paint.
+Caledonian blue|The original bright blue with pale window surrounds was followed by BR blue and grey. Strathclyde later introduced orange and black.|2673aa d6dbdc ed712a
+
+319|Class 319|1987–2023|HL|chat|The electrified Chat Moss crossing. Liverpool Lime Street and the Manchester approaches are outside this segment.|northern 142 331|preston
+1987–88|Two systems in one train|Thameslink needed a train that could take alternating current from overhead wires north of London and direct current from a third rail south of the Thames. Four-car 319s carried both a pantograph and collector shoes.
+2015|A new home on Chat Moss|New wiring between Liverpool and Manchester gave displaced Thameslink units a second career. In the North West they needed only the overhead equipment. Four cars brought extra capacity to services previously worked by short diesels.
+2023|Last Northern trains|New Class 331s and transfers of other electric units helped bring regular Northern use to an end. Some former 319 vehicles had already been converted to run with additional diesel power as Class 769s.
+From the Thames to the Mersey|Network SouthEast blue, red and white gave way to several Thameslink schemes. Northern introduced its own colours after the transfer.|23549b e1413e e9ebee
+
+323|Class 323|From 1992|L|airport|Manchester suburban services towards the airport.|319 331 northern|preston
+1990s|A three-car suburban unit|Hunslet and Holec supplied 43 electric units for local services around Birmingham and Manchester. Wide doorways and quick acceleration suited frequent stops. The rising pitch of the traction equipment made departures particularly recognisable.
+1990s–2010s|Manchester Airport|The airport branch gave south Manchester a new destination. On the common approach to Piccadilly these local trains shared space with much longer intercity workings, making the recovery of time between stops valuable.
+2020s|A larger Northern fleet|New trains in the West Midlands released more 323s for Northern. Units that had spent decades on separate networks began sharing a common operator and maintenance arrangements.
+Regional colours|The green and yellow of Centro and the darker Manchester schemes once identified two separate fleets. Later Northern white and blue brought many together.|19754b eecd44 193961
+
+331|Class 331 · Civity|From 2019|LR|preston-bolton airport|North West electric local services sharing sections with the Edinburgh to Manchester Airport route.|319 323 397|preston
+2019|New trains for new wires|CAF built three and four-car electric units for Northern. The completion of overhead wiring through Bolton opened a route for electric stopping trains between Manchester and Preston.
+2019–20|A common family|The Civity design also appeared as the diesel Class 195. Similar interiors and cab ends made the two look closely related. A pantograph on the roof reveals which version can take power from the wires.
+2020s|Changing the local fleet|The new units helped release older trains and allowed longer formations on busy services. At Preston a passenger could change between a Northern electric and a TransPennine Class 397, two CAF designs for different journeys.
+Northern colours|White sides, dark blue cab surrounds and circular graphics echo the diesel sister fleet. The full-width gangway area inside contrasts with older compartmentalised interiors.|f6f8f9 153755 4e96c0

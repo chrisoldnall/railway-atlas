@@ -1,0 +1,41 @@
+{
+  "category": "lines",
+  "name": "Liverpool & Manchester Railway",
+  "subtitle": "Crown Street → Liverpool Road",
+  "description": "Explore the 1830 passenger corridor over Chat Moss and play the departures printed for March 1831. The map includes early stopping places from several years.",
+  "type": "historic",
+  "colour": "#b54d16",
+  "priority": [
+    "liverpool-crown-street",
+    "manchester-liverpool-road",
+    "rainhill",
+    "newton-le-willows"
+  ],
+  "guide": "../../companies/liverpool-and-manchester.html",
+  "guideTitle": "Liverpool & Manchester Railway",
+  "stationSources": {
+    "liverpool-crown-street": "https://en.wikipedia.org/wiki/Crown_Street_railway_station",
+    "edge-hill-cavendish-cutting": "https://en.wikipedia.org/wiki/Edge_Hill_railway_station",
+    "wavertree-lane": "https://en.wikipedia.org/wiki/Wavertree_Lane_railway_station",
+    "broad-green": "https://en.wikipedia.org/wiki/Broad_Green_railway_station",
+    "roby": "https://en.wikipedia.org/wiki/Roby_railway_station",
+    "huyton": "https://en.wikipedia.org/wiki/Huyton_railway_station",
+    "huyton-quarry": "https://en.wikipedia.org/wiki/Huyton_Quarry_railway_station",
+    "rainhill": "https://en.wikipedia.org/wiki/Rainhill_railway_station",
+    "lea-green-original": "https://en.wikipedia.org/wiki/Lea_Green_railway_station",
+    "st-helens-junction": "https://en.wikipedia.org/wiki/St_Helens_Junction_railway_station",
+    "collins-green": "https://en.wikipedia.org/wiki/Collins_Green_railway_station",
+    "warrington-junction-earlestown": "https://en.wikipedia.org/wiki/Earlestown_railway_station",
+    "newton-le-willows": "https://en.wikipedia.org/wiki/Newton-le-Willows_railway_station",
+    "parkside": "https://en.wikipedia.org/wiki/Parkside_railway_station_(Merseyside)",
+    "bolton-junction-kenyon": "https://en.wikipedia.org/wiki/Kenyon_Junction_railway_station",
+    "bury-lane": "https://en.wikipedia.org/wiki/Glazebury_and_Bury_Lane_railway_station",
+    "flow-moss": "https://en.wikipedia.org/wiki/Flow_Moss_railway_station",
+    "lamb-s-cottage": "https://en.wikipedia.org/wiki/Lamb's_Cottage_railway_station",
+    "patricroft": "https://en.wikipedia.org/wiki/Patricroft_railway_station",
+    "eccles": "https://en.wikipedia.org/wiki/Eccles_railway_station",
+    "weaste": "https://en.wikipedia.org/wiki/Weaste_railway_station",
+    "cross-lane": "https://en.wikipedia.org/wiki/Cross_Lane_railway_station",
+    "manchester-liverpool-road": "https://en.wikipedia.org/wiki/Liverpool_Road_railway_station_(Manchester)"
+  }
+}

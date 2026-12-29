@@ -104,3 +104,89 @@ av|Avanti West Coast|From 2019|W|wcml|The direct Euston to Glasgow Central trunk
 2024–25|Two shapes at Stafford|The introduction of the Evero fleet brought new cab profiles to the West Coast. The Stafford photograph pairs Pendolino 390039 with bi-mode 805009. Their common brand conceals a difference in reach. The latter can leave the overhead supply and continue on diesel.
 At handover|The angular Avanti emblem and dark cab surround appeared on a fleet still being repainted. Earlier Virgin colours survived on some sets during the transition.|162e43 e86150
 Pendolino and Evero|The deep blue, pale body and warm accents carry across two different manufacturers’ designs.|183854 eaece9 dd5845
+
+lm|Liverpool & Manchester Railway|1826–1845|H|liverpool-manchester|Passenger route from Crown Street to Liverpool Road. Early halts could be little more than a road crossing. Positions link approximate sites, including later names and changes. The goods incline to Wapping is outside this reconstruction.|rocket gj lnwr|museum
+1826–29|How do you cross a bog?|Liverpool’s docks and the Manchester cotton trade needed a more dependable link. George Stephenson’s engineers cut through rock at Olive Mount, raised a viaduct across the Sankey valley and spread the railway’s load over timber on Chat Moss. At Rainhill in October 1829 the directors set a practical test. Could a locomotive haul a load repeatedly, economically and without breaking down? Rocket finished the trial.
+1830–31|Two ends of a journey|On 15 September 1830 the opening procession stopped at Parkside for water. William Huskisson stepped down and was struck by Rocket. He died later that day. Ordinary passengers soon became the railway’s business. At Liverpool, carriages descended from Crown Street to the Edge Hill cutting before a locomotive took them east. At Manchester the train crossed the Irwell into Liverpool Road, where street entrances separated the classes.
+1836–45|When the termini became inconvenient|Crown Street was uphill from Liverpool’s commercial centre. A new tunnel to Lime Street brought passengers closer in 1836. Manchester had the opposite problem. Liverpool Road was a dead end for trains heading east. Passenger business moved to Victoria in 1844, leaving a goods station whose warehouses still stand. The Grand Junction absorbed the railway the following year.
+Reading the March 1831 handbill|The printed weekday columns offer four first-class and three second-class trains each way. The last second-class train left Manchester half an hour later on Tuesdays and Saturdays. Sunday had its own table. The replay uses the printed hours and an estimated two-hour run, excluding handwritten amendments.
+Identity|The handbill sold different ways to travel. A more expensive first-class compartment seated four inside. Second-class passengers could pay extra for glass rather than face the weather in an open carriage.
+
+gj|Grand Junction Railway|1833–1846|WH|grand liverpool-manchester|Selected territory after the 1845 merger. The Trent Valley shortcut south of Stafford had yet to open.|lm lnwr nu|lm
+1833|Finding the junction|The promoters wanted to connect Birmingham with two manufacturing and trading centres at once. Joining the Liverpool & Manchester near Newton gave access to both without the cost of building two independent approaches.
+1837|A new railway town|Trains began running north from Birmingham in July. At Crewe, links with Chester and the decision to build locomotive works turned a country junction into a place where thousands of railway families would live.
+1845–46|A company for a year|The enlarged business absorbed the Liverpool & Manchester in 1845. Within a year it joined the London & Birmingham and Manchester & Birmingham to form the London & North Western. A journey once negotiated between companies was becoming an internal operation.
+Early architecture|The view of Vauxhall records the Birmingham end before the extension to Curzon Street. Look for the low platforms and the close relationship between people, carriages and track.
+
+lnwr|London & North Western Railway|1846–1922|WHL|euston-north liverpool-manchester|Selected West Coast territory up to Carlisle and the earlier Manchester corridor. Approaches and joint ownership varied.|gj ly lms|group
+1846|A railway from three companies|The new board inherited Euston, the route through Birmingham and an extensive business around Crewe. The Trent Valley line opened in 1847, creating a more direct path between Rugby and Stafford for trains heading north.
+1850s–70s|Building a through service|Crewe turned out locomotives on an industrial scale. To the north, working arrangements and eventually amalgamation with the Lancaster & Carlisle extended the company’s reach over Shap. At Carlisle, Scottish partners took passengers onwards.
+1922–23|The final enlargement|The Lancashire & Yorkshire joined at the beginning of 1922. Just one year later the London & North Western itself became part of the LMS. Its workshops and Euston terminus gave the new group a strong West Coast base.
+Black and blackberry|Black express locomotives hauled coaches with dark lower panels and pale upper panels. The decorated company arms provide another way to identify the railway on surviving buildings.|17191b 382638 f0e8cf
+
+gn|Great Northern Railway|1846–1922|E|great-north|King’s Cross to Doncaster on the direct route. Early trains used a more circuitous line through Lincolnshire.|ner nb a1|group
+1846|A bid for York|The Great Northern secured its Act after fierce competition for a direct route north from London. Its early openings across Lincolnshire gave it traffic while the more direct route through Grantham was under construction.
+1852|Two roofs at King’s Cross|Lewis Cubitt’s London terminus concentrated arrivals and departures beneath two great train sheds. At the other end of the system Doncaster grew into the works that would design, build and repair East Coast locomotives.
+1922–23|An engine called Great Northern|Gresley’s first Pacific carried the company’s name. Its arrival just before grouping illustrates how a design could outlive its owner. Doncaster continued building Pacifics for the LNER.
+A recognisable train|Green engines and varnished teak coaches influenced the appearance of the successor LNER. The coats of arms help separate the two eras.|63863f a76432
+
+ner|North Eastern Railway|1854–1922|E|north-east|Selected East Coast section from York to the Border. The industrial branches are outside the map.|gn nb lner|group
+1854|Coal and passengers|York, Newcastle and Berwick interests combined with the York & North Midland and Leeds Northern. Moving coal to tidewater was central to the business, even as expresses made the company familiar to long-distance travellers.
+1877|A curve through York|The new station outside the city walls gave through trains a continuous path. Its curving platforms and sweeping roof still show how engineers fitted a major interchange into the approaches to an old city.
+1904–23|Electric trains before grouping|Competition from trams encouraged electric suburban services on Tyneside. The railway that entered the LNER in 1923 brought experience in electric traction as well as heavy freight and steam expresses.
+Heraldry|The company’s device brought several towns into a single design. Green locomotives and dark red passenger stock gave its trains a different appearance from Great Northern teak.|48734b 722837
+
+nb|North British Railway|1844–1922|E|border|The eastern route between Edinburgh and Berwick. The separate line through Hawick is outside this view.|ner lner gn|group
+1844–46|East from Edinburgh|The North British chose a coastal approach to England. Its first main line ran through East Lothian to Berwick, leaving a gap between Scottish trains and the developing English network across the Tweed.
+1850|Across the river|The Royal Border Bridge completed the crossing. Passengers could now travel by rail along the coast between Edinburgh and Newcastle. Running a through express still depended on agreements over coaches, timing and receipts.
+1890–1923|Beyond Waverley|The Forth Bridge gave the company and its partners a direct crossing towards Fife. Waverley became the meeting point of traffic from the north and England. In 1923 the North British became the Scottish core of the LNER.
+The company arms|Look for the shield and the company name on buildings and railway objects. The initials NBR also survived on equipment long after grouping.
+
+mersey|Mersey Railway|1886–1947|M|river|Schematic route between the original river stations and the later extension to Central. The Wirral branches are omitted.|mr lor 1904|link
+1886|A railway below the ferries|At James Street and Hamilton Square passengers took lifts down to platforms cut deep below the streets. Steam trains carried them beneath the Mersey. Pumps kept water out and large fans tried to clear the air.
+1892–1903|Smoke underground|The extension to Liverpool Central improved connections but steam remained a liability in the tunnels. The company installed electric traction and introduced multiple units in 1903. Faster turnarounds and cleaner journeys helped win traffic back.
+1948–77|From independent tunnel to loop|The company survived the 1923 grouping and passed to British Railways in 1948. The later Liverpool Loop gave Wirral trains a one-way circuit of the city centre. The original river tunnel remained their way across.
+Reading the plan|The company’s tunnel plan ties the streets on each bank to the alignment beneath the water. Compare it with the separate elevated James Street station on the dock railway.
+
+lor|Liverpool Overhead Railway|1893–1956|OM|overhead|Approximate station-to-station alignment along the dock road and into the Dingle tunnel. Select a year on the railway map to separate stations that never operated together.|cars ly mersey|dock
+1893|A second level for the docks|Carts, horses and goods wagons competed for space along Liverpool’s waterfront. Engineers Douglas Fox and James Henry Greathead put the passenger railway above them. Electric motors avoided sparks around warehouses and allowed a driving cab at each end. Public trains began on 6 March between Alexandra Dock and Herculaneum Dock.
+1894–1910|Beyond the dock gates|Seaforth Sands opened in 1894 to attract passengers from the streets beyond the docks. In 1896 trains at the southern end began diving into a tunnel to Dingle. The station at Sandon gave way to Huskisson and Nelson. Through workings later connected the elevated railway to the Lancashire & Yorkshire network in the north.
+1941–56|The price of salt and smoke|Wartime bombing took Princes Dock out of use. The railway beneath the decks also left a slower legacy. Smoke from steam engines below and the waterfront atmosphere attacked the steelwork. The independent company could not finance wholesale renewal. Regular services finished on 30 December 1956, leaving the tunnel at Dingle and isolated traces along the docks.
+Badges and shares|Compare the ornament on the 1897 share certificate with the cap badge worn by an inspector. The small badge had to identify railway staff at a glance.
+The simulated service|A 22-minute run in 1902 became 28 minutes after speeds were reduced in 1908. The player sends a pair of trains out together to compare these timings. Their synchronised departures are illustrative.
+
+virgin|Virgin Trains West Coast|1997–2019|W|wcml|The main London–Glasgow axis. Services also ran via Birmingham and to other destinations.|av 390 221|avanti
+1997|Inheriting InterCity|Virgin took over the West Coast franchise with electric locomotives and Mark 3 coaches. Its promise of shorter journey times depended on replacing those trains and rebuilding a heavily used railway at the same time.
+2002–08|A railway for tilt|Pendolinos leaned into curves while an upgraded route allowed faster running. Diesel Super Voyagers could leave the wires at Crewe for the North Wales coast. The fleet change made the boundary of electrification visible to passengers.
+2019|Same trains, new operator|Avanti West Coast took over in December. The rolling stock transferred, so a passenger could board the same Pendolino under two brands only a day apart.
+Two generations|Early Virgin red and black gave way to silver Pendolinos with red cab ends. Later white schemes made the sweeping red graphic stand out.|be1827 24262b bdc1c6
+
+gner|Great North Eastern Railway|1996–2007|E|ecml|Principal London to Edinburgh service. Diesel trains also ran beyond the wires in Scotland.|43 91 nx|east
+1996|Sea Containers on the East Coast|The first privatised East Coast franchise inherited two fleets. Electric InterCity 225s handled the main trunk and diesel HSTs could continue to Aberdeen or Inverness without a locomotive change.
+2000s|A hotel approach to the train|GNER made the dining car a selling point. The Mallard refurbishment gave the electric sets new interiors and power sockets. The name deliberately recalled the streamlined steam era.
+2005–07|A second contract|A new franchise carried ambitious payments to government. Financial trouble at parent Sea Containers weakened the business and the contract was relinquished. National Express took over in December 2007.
+Midnight blue|Dark blue, fine red stripes and gold lettering gave two quite different train designs a common appearance.|182941 b42b36 c8ac69
+
+nx|National Express East Coast|2007–2009|E|ecml|The inherited East Coast trunk between London and Edinburgh.|gner doc 43|east
+2007|A single travel brand|National Express brought the identity of its coach and rail businesses to King’s Cross. The new operator took over GNER’s electric sets and HSTs. A complete repaint would have taken longer than changing the timetable cover.
+2008–09|Revenue falls short|The contract assumed strong growth in passenger receipts. As the economy weakened, income failed to keep pace with the premium payments promised to government. The difference became a problem for the parent company.
+2009|Public operation returns|In November the state-owned East Coast business took responsibility. Trains continued to run across the handover. Photographs of transitional liveries help date this very short chapter.
+A change in stages|Look for National Express lettering on inherited blue stock as well as the lighter grey and white scheme with a band of small diagonal marks.|233654 d2d5da ffffff
+
+doc|East Coast · Directly Operated Railways|2009–2015|E|ecml|King’s Cross to Edinburgh, part of the public operator’s network.|nx vtec 91|east
+2009|Taking over the trains|Directly Operated Railways was set up to manage passenger franchises in public hands. Its East Coast subsidiary took over the existing fleet, staff and long-distance timetable in November.
+2011|A new pattern at King’s Cross|The May timetable introduced a regular pattern of departures and a fast morning Flying Scotsman from Edinburgh. The journey to London took four hours with a single intermediate call at Newcastle.
+2015|Back to a franchise|Stagecoach and Virgin won the competition for the route. Their new business took over in March, several years before the Azuma fleet entered passenger service.
+Silver and purple|The silver bodysides and purple stripe of the public operator were particularly visible along a complete rake of Mark 4 coaches.|b9bdc4 632e75
+
+vtec|Virgin Trains East Coast|2015–2018|E|ecml|Selected trunk of the Stagecoach and Virgin franchise.|doc ne 800|dft
+2015|A familiar name at another terminus|The Virgin signature appeared at King’s Cross as well as Euston. Stagecoach held the majority share in the East Coast operation. Its HSTs and electric sets came from the previous public operator.
+2016|Preparing for Azuma|Virgin unveiled the Azuma identity for the incoming Hitachi trains. While testing and preparations continued, passengers travelled in refurbished interiors on the existing fleet.
+2018|The name that survived|The franchise ended early after revenue fell short of forecasts. LNER took over in June 2018 and launched Azuma passenger services the following year. The train name survived the change of company.
+Red and white|Bold red ends and white sides replaced East Coast silver. The flowing Virgin signature appeared on both diesel and electric trains.|c42131 f8f8f6
+
+northern|Northern Rail · Serco and Abellio|2004–2016|LH|preston-bolton chat|Selected North West corridors. The Crown Street and Liverpool Road approaches had long closed to regular passenger trains. Modern services used different termini.|142 156 319|preston
+2004|Joining two networks|The franchise combined local services from First North Western and Arriva Trains Northern. A passenger in Lancashire and one in Yorkshire could now encounter the same operator on very different suburban and rural routes.
+2015|Electric trains return from the south|Class 319s released from Thameslink began working between Liverpool and Manchester. Wiring the route through Chat Moss allowed a four-car electric train to take over diagrams previously worked by diesel units.
+2016|A brand that outlived the contract|Arriva took over in April. The familiar Northern name continued, making the small print on tickets and the precise version of the livery useful clues for dating photographs.
+A colourful fleet|A dark blue base and flowing purple and lilac shapes helped unify a fleet inherited from several operators.|202858 674488 b9a9d6

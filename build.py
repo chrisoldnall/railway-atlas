@@ -59,7 +59,12 @@ def publish_collection(c, target):
 
 def build(root=ROOT):
     db = Catalogue(root)
-    metadata = [c.meta for c in db.collections.values()]
+    metadata = []
+    for c in db.collections.values():
+        meta = c.meta.copy()
+        if meta.get('type') == 'historic':
+            (meta['replay'],) = c.timetables.values()
+        metadata.append(meta)
     out = root / '_site'
     with TemporaryDirectory(dir=root) as tmp:
         stage = Path(tmp) / 'site'

@@ -1,0 +1,118 @@
+{
+  "type": "Feature",
+  "properties": {
+    "id": "overhead",
+    "name": "Seaforth Sands → Dingle",
+    "period": "historic",
+    "stops": [
+      "lor-seaforth-sands",
+      "lor-gladstone-dock",
+      "lor-alexandra-dock",
+      "lor-langton-dock",
+      "lor-brocklebank-dock",
+      "lor-canada-dock",
+      "lor-huskisson-dock",
+      "lor-sandon-dock",
+      "lor-nelson-dock",
+      "lor-clarence-dock",
+      "lor-princes-dock",
+      "lor-pier-head",
+      "lor-james-street",
+      "lor-canning",
+      "lor-wapping-dock",
+      "lor-brunswick-dock",
+      "lor-toxteth-dock",
+      "lor-herculaneum-dock",
+      "lor-dingle"
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -3.0107,
+        53.459
+      ],
+      [
+        -3.011,
+        53.4545
+      ],
+      [
+        -3.0055,
+        53.4487
+      ],
+      [
+        -3.0038,
+        53.4461
+      ],
+      [
+        -3.002,
+        53.4434
+      ],
+      [
+        -2.9985,
+        53.4348
+      ],
+      [
+        -2.9982,
+        53.4301
+      ],
+      [
+        -2.9982,
+        53.4288
+      ],
+      [
+        -3.0005,
+        53.4239
+      ],
+      [
+        -3.0004,
+        53.4205
+      ],
+      [
+        -2.9993,
+        53.4117
+      ],
+      [
+        -2.9951,
+        53.406
+      ],
+      [
+        -2.9926,
+        53.404
+      ],
+      [
+        -2.9899,
+        53.4021
+      ],
+      [
+        -2.9852,
+        53.3962
+      ],
+      [
+        -2.9815,
+        53.3905
+      ],
+      [
+        -2.9788,
+        53.3849
+      ],
+      [
+        -2.9738,
+        53.3808
+      ],
+      [
+        -2.971,
+        53.3804
+      ],
+      [
+        -2.9685,
+        53.3805
+      ],
+      [
+        -2.9584,
+        53.3814
+      ]
+    ]
+  }
+}

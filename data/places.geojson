@@ -3151,6 +3151,653 @@
           55.858
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-seaforth-sands",
+        "name": "Seaforth Sands",
+        "status": "demolished",
+        "note": "1894–1956. The northern extension brought the railway closer to residential streets."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0107,
+          53.459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-gladstone-dock",
+        "name": "Gladstone Dock",
+        "status": "demolished",
+        "note": "1930–1956. A late addition serving the expanding northern docks."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.011,
+          53.4545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-alexandra-dock",
+        "name": "Alexandra Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0055,
+          53.4487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-langton-dock",
+        "name": "Langton Dock",
+        "status": "demolished",
+        "note": "1896–1906."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0038,
+          53.4461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-brocklebank-dock",
+        "name": "Brocklebank Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.002,
+          53.4434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-canada-dock",
+        "name": "Canada Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9985,
+          53.4348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-huskisson-dock",
+        "name": "Huskisson Dock",
+        "status": "demolished",
+        "note": "1896–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9982,
+          53.4301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-sandon-dock",
+        "name": "Sandon Dock",
+        "status": "demolished",
+        "note": "1893–1896. Huskisson and Nelson replaced this stop."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9982,
+          53.4288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-nelson-dock",
+        "name": "Nelson Dock",
+        "status": "demolished",
+        "note": "1896–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0005,
+          53.4239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-clarence-dock",
+        "name": "Clarence Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0004,
+          53.4205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-princes-dock",
+        "name": "Princes Dock",
+        "status": "demolished",
+        "note": "1893–1941. Bomb damage ended passenger use during the Blitz."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9993,
+          53.4117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-pier-head",
+        "name": "Pier Head",
+        "status": "demolished",
+        "note": "1893–1956. Passengers could change here for the river ferries."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9951,
+          53.406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-james-street",
+        "name": "James Street",
+        "status": "demolished",
+        "note": "1893–1956. The elevated stop was separate from the underground Mersey Railway station."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9926,
+          53.404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-canning",
+        "name": "Canning",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9899,
+          53.4021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-wapping-dock",
+        "name": "Wapping Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9852,
+          53.3962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-brunswick-dock",
+        "name": "Brunswick Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9815,
+          53.3905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-toxteth-dock",
+        "name": "Toxteth Dock",
+        "status": "demolished",
+        "note": "1893–1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9788,
+          53.3849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-herculaneum-dock",
+        "name": "Herculaneum Dock",
+        "status": "demolished",
+        "note": "1893–1956. Rebuilt as a through station for the southern extension."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9738,
+          53.3808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lor-dingle",
+        "name": "Dingle",
+        "status": "remains",
+        "note": "1896–1956. The railway ended underground beyond the surviving tunnel portal."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9584,
+          53.3814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "liverpool-crown-street",
+        "name": "Liverpool Crown Street",
+        "status": "unknown",
+        "note": "Passenger terminus until Lime Street opened in 1836. Goods traffic continued until 1972."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9572,
+          53.40037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "edge-hill-cavendish-cutting",
+        "name": "Edge Hill (Cavendish Cutting)",
+        "status": "remains",
+        "note": "Original cutting with winding engines, south-west of the modern station. Approximate location."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9499,
+          53.4009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "wavertree-lane",
+        "name": "Wavertree Lane",
+        "status": "unknown",
+        "note": "An early stop that closed when the Lime Street approach opened in 1836."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.939493,
+          53.403299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "broad-green",
+        "name": "Broad Green",
+        "status": "open",
+        "note": "",
+        "crs": "BGE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8935,
+          53.4065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "roby",
+        "name": "Roby",
+        "status": "open",
+        "note": "",
+        "crs": "ROB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.856,
+          53.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "huyton",
+        "name": "Huyton",
+        "status": "open",
+        "note": "",
+        "crs": "HUY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.843,
+          53.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "huyton-quarry",
+        "name": "Huyton Quarry",
+        "status": "unknown",
+        "note": "Passenger services ended in 1958."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8234,
+          53.4108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rainhill",
+        "name": "Rainhill",
+        "status": "open",
+        "note": "The locomotive trials took place nearby in October 1829.",
+        "crs": "RNH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7676,
+          53.4171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lea-green-original",
+        "name": "Lea Green (original)",
+        "status": "unknown",
+        "note": "Approximate first site, west of the modern platforms."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7373,
+          53.4241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "st-helens-junction",
+        "name": "St Helens Junction",
+        "status": "open",
+        "note": "",
+        "crs": "SHJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7,
+          53.434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "collins-green",
+        "name": "Collins Green",
+        "status": "unknown",
+        "note": "Closed in 1951."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6628,
+          53.4436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "warrington-junction-earlestown",
+        "name": "Warrington Junction (Earlestown)",
+        "status": "open",
+        "note": "The Warrington connection made a junction out of an early stopping place.",
+        "crs": "ERL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.638,
+          53.451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "newton-le-willows",
+        "name": "Newton-le-Willows",
+        "status": "open",
+        "note": "",
+        "crs": "NLW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.614,
+          53.453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "parkside",
+        "name": "Parkside",
+        "status": "unknown",
+        "note": "Water stop and site of William Huskisson’s fatal accident. The station moved in 1838. Marker represents the locality."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5895,
+          53.456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bolton-junction-kenyon",
+        "name": "Bolton Junction (Kenyon)",
+        "status": "unknown",
+        "note": "Renamed Kenyon Junction in 1843."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5387,
+          53.4637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bury-lane",
+        "name": "Bury Lane",
+        "status": "unknown",
+        "note": "Later Glazebury and Bury Lane."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4943,
+          53.4677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "flow-moss",
+        "name": "Flow Moss",
+        "status": "unknown",
+        "note": "An early stop on the crossing of Chat Moss."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4672,
+          53.4697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lamb-s-cottage",
+        "name": "Lamb's Cottage",
+        "status": "unknown",
+        "note": "An early stopping place that closed in 1842."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4385,
+          53.4718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "weaste",
+        "name": "Weaste",
+        "status": "unknown",
+        "note": "The early halt was known as Gortons Buildings. Its opening date is uncertain."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3096,
+          53.4835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cross-lane",
+        "name": "Cross Lane",
+        "status": "unknown",
+        "note": "The passenger station survived until 1959."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2823,
+          53.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "manchester-liverpool-road",
+        "name": "Manchester Liverpool Road",
+        "status": "remains",
+        "note": "Passengers moved to Victoria in 1844. The station survives at the Science and Industry Museum."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2583,
+          53.4772
+        ]
+      }
     }
   ]
 }

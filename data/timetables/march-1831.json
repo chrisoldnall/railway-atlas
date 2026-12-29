@@ -1,0 +1,8 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Liverpool_and_Manchester_Railway_1831_billboard.jpg",
+  "units": "Minutes after midnight, printed times only",
+  "estimatedMinutes": 120,
+  "weekday": [[420, 600, 840, 1020], [450, 780, 1050]],
+  "marketManchester": [[420, 600, 840, 1020], [450, 780, 1080]],
+  "sunday": [[480, 1020], [420, 1080]]
+}

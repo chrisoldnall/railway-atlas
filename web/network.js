@@ -89,7 +89,7 @@ async function network(collections) {
     let count=0;
     for (const site of ordered) {
       const {ll,p,maps}=site;
-      if(!maps.some(m=>m.on) || (!el("showPast").checked && p.status!=="open")) continue;
+      if(!maps.some(m=>m.on && (m.r.type!=="historic" || el("showPast").checked)) || (!el("showPast").checked && p.status!=="open")) continue;
       count++;
       if(!el("showStations").checked) continue;
       const prominent=rank(site)<999, radius=zoom>=10?6:prominent?4:2.5;

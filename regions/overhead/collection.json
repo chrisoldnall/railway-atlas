@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "overhead"
+  ],
+  "places": [
+    {
+      "id": "lor-seaforth-sands"
+    },
+    {
+      "id": "lor-gladstone-dock"
+    },
+    {
+      "id": "lor-alexandra-dock"
+    },
+    {
+      "id": "lor-langton-dock"
+    },
+    {
+      "id": "lor-brocklebank-dock"
+    },
+    {
+      "id": "lor-canada-dock"
+    },
+    {
+      "id": "lor-huskisson-dock"
+    },
+    {
+      "id": "lor-sandon-dock"
+    },
+    {
+      "id": "lor-nelson-dock"
+    },
+    {
+      "id": "lor-clarence-dock"
+    },
+    {
+      "id": "lor-princes-dock"
+    },
+    {
+      "id": "lor-pier-head"
+    },
+    {
+      "id": "lor-james-street"
+    },
+    {
+      "id": "lor-canning"
+    },
+    {
+      "id": "lor-wapping-dock"
+    },
+    {
+      "id": "lor-brunswick-dock"
+    },
+    {
+      "id": "lor-toxteth-dock"
+    },
+    {
+      "id": "lor-herculaneum-dock"
+    },
+    {
+      "id": "lor-dingle"
+    }
+  ],
+  "attribution": "Approximate sites from individual station articles on Wikipedia. See station links.",
+  "timetables": [
+    "dock-runs"
+  ]
+}

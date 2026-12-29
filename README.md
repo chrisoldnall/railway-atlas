@@ -137,3 +137,11 @@ The individual histories under `companies/` and `trains/` are built by `portrait
 Use `references.txt` for the reference article and `SOURCES` for the additional historical source. The `PHOTOS` list selects images with captions, original file links, credits and rights information. Published WebP files are resized or format-converted copies. Use the linked original to inspect detail and licence terms.
 
 The maps show selected workings or infrastructure, using the same generalised coordinates as the atlas. Named station limits in `SLICES` restrict the highlighted sections. Historic routes may have differed from those alignments. Station markers do not imply scheduled calls.
+
+### Historical line replays
+
+The [Liverpool & Manchester](https://chrisoldnall.github.io/railway-atlas/?region=liverpool-manchester) and [Overhead](https://chrisoldnall.github.io/railway-atlas/?region=overhead) collections share the map renderer. The historic type publishes one timetable per collection to the client and SQLite. Route stops must be in travel order. The stationSources field links to the individual station articles used for approximate positions. The alignments connect these points, including a section of the existing Wigan approach through Eccles. They are unsuitable for locating individual tracks. The OS overlay reuses the Liverpool survey mosaic, which combines different dates.
+
+- [March 1831 handbill](https://commons.wikimedia.org/wiki/File:Liverpool_and_Manchester_Railway_1831_billboard.jpg) gives departures by class. The market-day exception applies only from Manchester on Tuesdays and Saturdays. Modelled running time is two hours. Stops describe the early corridor across several years.
+- [Overhead history](https://en.wikipedia.org/wiki/Liverpool_Overhead_Railway) gives running times. Paired starts are illustrative. The years field gives the first and last calendar year for each site. The map samples selected years and the 1893 view is restricted to the original section.
+- The H and O profile codes refer to these lines. Sources and individual image credits are in the portraits catalogue. New images are resized WebP copies.

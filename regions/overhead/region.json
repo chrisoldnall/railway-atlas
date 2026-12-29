@@ -1,0 +1,116 @@
+{
+  "category": "lines",
+  "name": "Liverpool Overhead Railway",
+  "subtitle": "Seaforth Sands → Dingle",
+  "description": "Ride above the docks, then dive into the Dingle tunnel. Compare the opening section with the extended railway and its final year.",
+  "type": "historic",
+  "colour": "#923c76",
+  "priority": [
+    "lor-seaforth-sands",
+    "lor-dingle",
+    "lor-pier-head",
+    "lor-alexandra-dock",
+    "lor-herculaneum-dock"
+  ],
+  "guide": "../../companies/liverpool-overhead.html",
+  "guideTitle": "Liverpool Overhead Railway",
+  "stationSources": {
+    "lor-seaforth-sands": "https://en.wikipedia.org/wiki/Seaforth_Sands_railway_station",
+    "lor-gladstone-dock": "https://en.wikipedia.org/wiki/Gladstone_Dock_(LOR)_railway_station",
+    "lor-alexandra-dock": "https://en.wikipedia.org/wiki/Alexandra_Dock_(LOR)_railway_station",
+    "lor-langton-dock": "https://en.wikipedia.org/wiki/Langton_Dock_railway_station",
+    "lor-brocklebank-dock": "https://en.wikipedia.org/wiki/Brocklebank_Dock_railway_station",
+    "lor-canada-dock": "https://en.wikipedia.org/wiki/Canada_Dock_(LOR)_railway_station",
+    "lor-huskisson-dock": "https://en.wikipedia.org/wiki/Huskisson_Dock_railway_station",
+    "lor-sandon-dock": "https://en.wikipedia.org/wiki/Sandon_Dock_railway_station",
+    "lor-nelson-dock": "https://en.wikipedia.org/wiki/Nelson_Dock_railway_station",
+    "lor-clarence-dock": "https://en.wikipedia.org/wiki/Clarence_Dock_railway_station",
+    "lor-princes-dock": "https://en.wikipedia.org/wiki/Princes_Dock_railway_station",
+    "lor-pier-head": "https://en.wikipedia.org/wiki/Pier_Head_railway_station",
+    "lor-james-street": "https://en.wikipedia.org/wiki/James_Street_(LOR)_railway_station",
+    "lor-canning": "https://en.wikipedia.org/wiki/Canning_railway_station",
+    "lor-wapping-dock": "https://en.wikipedia.org/wiki/Wapping_Dock_railway_station",
+    "lor-brunswick-dock": "https://en.wikipedia.org/wiki/Brunswick_Dock_railway_station",
+    "lor-toxteth-dock": "https://en.wikipedia.org/wiki/Toxteth_Dock_railway_station",
+    "lor-herculaneum-dock": "https://en.wikipedia.org/wiki/Herculaneum_Dock_railway_station",
+    "lor-dingle": "https://en.wikipedia.org/wiki/Dingle_railway_station"
+  },
+  "years": {
+    "lor-seaforth-sands": [
+      1894,
+      1956
+    ],
+    "lor-gladstone-dock": [
+      1930,
+      1956
+    ],
+    "lor-alexandra-dock": [
+      1893,
+      1956
+    ],
+    "lor-langton-dock": [
+      1896,
+      1906
+    ],
+    "lor-brocklebank-dock": [
+      1893,
+      1956
+    ],
+    "lor-canada-dock": [
+      1893,
+      1956
+    ],
+    "lor-huskisson-dock": [
+      1896,
+      1956
+    ],
+    "lor-sandon-dock": [
+      1893,
+      1896
+    ],
+    "lor-nelson-dock": [
+      1896,
+      1956
+    ],
+    "lor-clarence-dock": [
+      1893,
+      1956
+    ],
+    "lor-princes-dock": [
+      1893,
+      1941
+    ],
+    "lor-pier-head": [
+      1893,
+      1956
+    ],
+    "lor-james-street": [
+      1893,
+      1956
+    ],
+    "lor-canning": [
+      1893,
+      1956
+    ],
+    "lor-wapping-dock": [
+      1893,
+      1956
+    ],
+    "lor-brunswick-dock": [
+      1893,
+      1956
+    ],
+    "lor-toxteth-dock": [
+      1893,
+      1956
+    ],
+    "lor-herculaneum-dock": [
+      1893,
+      1956
+    ],
+    "lor-dingle": [
+      1896,
+      1956
+    ]
+  }
+}

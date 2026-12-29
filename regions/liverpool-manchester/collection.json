@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "liverpool-manchester"
+  ],
+  "places": [
+    {
+      "id": "liverpool-crown-street"
+    },
+    {
+      "id": "edge-hill-cavendish-cutting"
+    },
+    {
+      "id": "wavertree-lane"
+    },
+    {
+      "id": "broad-green"
+    },
+    {
+      "id": "roby"
+    },
+    {
+      "id": "huyton"
+    },
+    {
+      "id": "huyton-quarry"
+    },
+    {
+      "id": "rainhill"
+    },
+    {
+      "id": "lea-green-original"
+    },
+    {
+      "id": "st-helens-junction"
+    },
+    {
+      "id": "collins-green"
+    },
+    {
+      "id": "warrington-junction-earlestown"
+    },
+    {
+      "id": "newton-le-willows"
+    },
+    {
+      "id": "parkside"
+    },
+    {
+      "id": "bolton-junction-kenyon"
+    },
+    {
+      "id": "bury-lane"
+    },
+    {
+      "id": "flow-moss"
+    },
+    {
+      "id": "lamb-s-cottage"
+    },
+    {
+      "id": "patricroft"
+    },
+    {
+      "id": "eccles"
+    },
+    {
+      "id": "weaste"
+    },
+    {
+      "id": "cross-lane"
+    },
+    {
+      "id": "manchester-liverpool-road"
+    }
+  ],
+  "attribution": "Approximate sites from individual station articles on Wikipedia. See station links.",
+  "timetables": [
+    "march-1831"
+  ]
+}

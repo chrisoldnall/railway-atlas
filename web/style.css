@@ -1049,3 +1049,17 @@ body:has(#home) {
 #guideCards figure img {width:100%}
 #guideCards figcaption {font-size:12px;color:#45605e;margin:6px 0;line-height:1.5}
 @media(max-width:650px){#guideCards figure img{margin-bottom:0}}
+
+.heritageControls {display:grid;gap:10px;font-size:14px;line-height:1.45}
+.heritageControls p {margin:0;color:#465d65}
+.heritageControls select,.heritageControls button,.ride button {border:0;border-radius:12px;background:#e4f1ed;color:#084c43;padding:11px;font:600 14px system-ui;width:100%}
+.heritageControls button[aria-pressed=true],.ride button {background:#075c50;color:white}
+.ride:not([hidden]) {position:absolute;bottom:28px;left:50%;transform:translateX(-50%);background:white;display:grid;grid-template-columns:70px 1fr 61px;align-items:center;gap:10px;padding:9px;width:min(440px,94%);border-radius:18px;box-shadow:0 4px 24px #092d3340;font-weight:700;font-variant-numeric:tabular-nums}
+.ride input {min-width:0;width:100%;accent-color:#096454}
+
+.ridePhoto img {display:block;width:100%;max-height:175px;object-fit:contain;border-radius:10px;background:#e5e9e6}
+#departures:empty {display:none}
+#departures strong {display:block;margin:5px 0}
+#departures button {width:23%;margin:0 2% 5px 0;padding:8px 0;font-size:13px;color:#163847}
+#departures .first {background:#ffe5a1}
+#departures .second {background:#c4ecff}

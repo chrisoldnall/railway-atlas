@@ -7,9 +7,32 @@ import railway_guides as g
 import guide
 
 DATA = Path(__file__).parent / 'data' / 'portraits'
-MAPS = dict(M='liverpool', E='east-coast', W='west-coast',
+MAPS = dict(H='liverpool-manchester', O='overhead', M='liverpool', E='east-coast', W='west-coast',
             R='anglo-scottish', L='preston-manchester')
-SLUGS = dict(nu='north-union', bp='bolton-and-preston', lc='lancaster-and-carlisle',
+SLUGS = dict(
+    lm='liverpool-and-manchester',
+    gj='grand-junction',
+    lnwr='lnwr',
+    gn='great-northern',
+    ner='north-eastern',
+    nb='north-british',
+    mersey='mersey-railway',
+    lor='liverpool-overhead',
+    virgin='virgin-west-coast',
+    gner='gner',
+    nx='national-express-east-coast',
+    doc='east-coast',
+    vtec='virgin-east-coast',
+    northern='northern-rail',
+    rocket='rocket',
+    a4='gresley-a4',
+    duchess='princess-coronation',
+    five='black-five',
+    nine='standard-9f',
+    scot='royal-scot',
+    cars='overhead-electric-cars',
+    planet='planet',
+nu='north-union', bp='bolton-and-preston', lc='lancaster-and-carlisle',
     cr='caledonian', ly='lancashire-and-yorkshire', el='east-lancashire',
     clc='cheshire-lines-committee', lms='lms', lner='lner-1923', br='british-rail',
     mr='merseyrail', ft='first-transpennine', first='transpennine-express',
@@ -17,6 +40,45 @@ SLUGS = dict(nu='north-union', bp='bolton-and-preston', lc='lancaster-and-carlis
     jub='jubilee', a1='gresley-a1', a3='gresley-a3')
 SLUGS.update({'1904':'southport-electrics', '4472':'flying-scotsman','350':'class-350-4'})
 PHOTOS = {
+    'lm':'lm_0 lm_4 lm_3 lm_8',
+    'gj':'gj_0 lm_0',
+    'lnwr':'lnwr_0',
+    'gn':'gn_0',
+    'ner':'ner_0',
+    'nb':'nb_0',
+    'mersey':'mersey_0',
+    'lor':'lor_0 lor_3 lor_2 lor_4 lor_5 lor_8',
+    'virgin':'virgin_0 3906',
+    'gner':'gner_0',
+    'nx':'nx_0',
+    'doc':'doc_0',
+    'vtec':'vtec_0',
+    'northern':'northern_0 319_0',
+    'rocket':'rocket_0 lm_2',
+    'a4':'a4_0',
+    'duchess':'duchess_0',
+    'five':'five_0',
+    'nine':'nine_0',
+    'scot':'scot_0',
+    '55':'55_0',
+    '43':'43_0',
+    '40':'40_0',
+    '47':'47_0',
+    '142':'142_0',
+    '156':'156_0',
+    '220':'220_0',
+    '221':'221_0',
+    '86':'86_0',
+    '87':'87_0',
+    '90':'90_0',
+    '91':'91_0',
+    '303':'303_0',
+    '319':'319_0',
+    '323':'323_0',
+    '331':'331_0',
+    'cars':'lor_8 lor_0 lor_5',
+    'planet':'lm_5 lm_4',
+
     'nu':'jubilee jub2', 'bp':'bp0 bolton', 'lc':'lc0 lc5', 'cr':'cr0 cr2',
     'ly':'ly0 ly1 19040', 'el':'el2 exchange', 'clc':'clc0 clc4',
     'lms':'lms jub3 5020', 'lner':'lner0 lner1 44722', 'br':'br br1 5073',
@@ -28,6 +90,12 @@ PHOTOS = {
     '800':'8000 ne1', '801':'8010 8015', '777':'7773 777',
 }
 SOURCES = {
+ 'museum':('Science and Industry Museum · Liverpool Road','https://www.scienceandindustrymuseum.org.uk/sites/default/files/2023-07/2703_REV_MAN_Move-LPG_DIGITAL_AW-compressed.pdf#page=14'),
+ 'lm':('Liverpool & Manchester · opening print','https://collection.sciencemuseumgroup.org.uk/objects/co65572'),
+ 'dock':('Class 507 Preservation Society · Overhead','https://www.class507.org.uk/railway200/liverpool-overhead-railway/'),
+ 'mallard':('National Railway Museum · Mallard','https://collection.sciencemuseumgroup.org.uk/objects/co205732'),
+ 'deltic':('National Railway Museum · 55002','https://collection.sciencemuseumgroup.org.uk/objects/co205815'),
+ 'hst':('National Railway Museum · HST prototype','https://blog.railwaymuseum.org.uk/current-turntable-star-hst-p-another-east-coast-legend/'),
  'origins':('Liverpool • the two termini','../regions/liverpool/index.html'),
  'preston':('Lancashire • maps, records and bibliography','../regions/anglo-scottish/preston.html'),
  'caley':('Network Rail • the Carstairs junction','https://www.networkrailmediacentre.co.uk/news/carstairs-station-to-reopen-following-successful-delivery-of-enhancement-programme'),
@@ -96,6 +164,17 @@ def catalogue():
 
 # Route slices use the nearest vertex to a named station on the atlas centreline.
 SLICES = {
+ 'grand':('wcml','stafford','warrington-bank-quay'),
+ 'euston-north':('wcml','london-euston','carlisle'),
+ 'euston-crewe':('wcml','london-euston','crewe'),
+ 'clyde':('wcml','motherwell','glasgow-central'),
+ 'border':('ecml','edinburgh-waverley','berwick-upon-tweed'),
+ 'north-east':('ecml','berwick-upon-tweed','york'),
+ 'great-north':('ecml','doncaster','london-kings-cross'),
+ 'york-edinburgh':('ecml','edinburgh-waverley','york'),
+ 'preston-bolton':('bolton','preston','manchester-oxford-road'),
+ 'airport':('bolton','manchester-piccadilly','manchester-airport'),
+ 'chat':('liverpool-manchester','broad-green','eccles'),
  'preston-wigan':('wcml','wigan-north-western','preston'),
  'bolton-euxton':('bolton','euxton-junction','bolton'),
  'shap':('wcml','lancaster','carlisle'), 'caledonian':('wcml','carlisle','glasgow-central'),
@@ -103,12 +182,17 @@ SLICES = {
  'walton':('ormskirk','walton','ormskirk'), 'kirkby-old':('kirkby','sandhills','kirkby'),
  'wigan-lancaster':('wcml','wigan-north-western','lancaster'),
 }
-LABELS = {'via-wigan':'Edinburgh via Wigan','bolton':'Edinburgh via Bolton',
+LABELS = {'liverpool-manchester':'Crown Street to Liverpool Road', 'overhead':'Seaforth Sands to Dingle', 'via-wigan':'Edinburgh via Wigan','bolton':'Edinburgh via Bolton',
  'trunk':'Hunts Cross to Sandhills','exchange':'Exchange approach','central':'Central to Lord Street',
  'kirkby':'Headbolt Lane branch','southport':'Southport branch','ormskirk':'Ormskirk branch',
  'local-bolton':'Preston to the airport','wcml':'West Coast trunk','ecml':'East Coast trunk'}
 
 def route(db,key):
+    if key=='river':
+        points=[[-3.016,53.383],[-3.019,53.389],[-3.0139,53.3947],[-2.9919,53.4048],[-2.9797,53.4045]]
+        return dict(title='Mersey crossing', points=points, stops=[
+            [name,points[i]] for i,name in [(0,'Green Lane'),(1,'Birkenhead Central'),
+            (2,'Hamilton Square'),(3,'James Street'),(4,'Liverpool Central')]])
     rid,first,last = SLICES.get(key, (key,None,None))
     if key=='via-wigan':
         rid='bolton'
@@ -165,6 +249,11 @@ def build(stage,db):
         related=''.join(f'<a href="../{articles[k]["href"]}">{esc(articles[k]["title"])} →</a>' for k in r['related'])
         maps=''.join(f'<a href="../?region={m}">{esc(db.collections[m].meta["name"])}</a>' for m in r['maps'])
         src=[(r['title']+' · reference article',g.wiki+refs[key]),SOURCES[r['source']]]
+        if key in ('lm','lor','cars','planet','rocket'):
+            line = 'overhead' if key in ('lor','cars') else 'liverpool-manchester'
+            src.append(('Station sources and interactive replay', '../?region='+line))
+        if key=='lm':
+            src.append(('March 1831 · departure handbill',pics['lm_8'][2]))
         if key=='a1':src.append(('Flying Scotsman • A10 reclassification',g.wiki+refs['4472']))
         if key=='bp':src.append(('Parliamentary Archives • 1837 Act','https://archives.parliament.uk/collections/getrecord/GB61_HL_PO_PB_1_1837_7W4and1V1n243'))
         if key=='nu':src.append(('Bradshaw’s 1839 timetables','https://archive.org/details/BradshawsRailwayTimetables1839'))
