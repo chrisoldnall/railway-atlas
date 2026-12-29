@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=15");
+  const regions = await read("regions.json?v=16");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
@@ -319,11 +319,17 @@ async function start() {
       }
       popup.append(steps);
     }
-    if (region.id === "liverpool" || p.profileCollection) {
+    if (region.type!=="historic" && (region.id === "liverpool" || p.profileCollection)) {
       const profile = text("a", "Read station history →");
       profile.href = "regions/" + (p.profileCollection || region.id) + "/stations/" + p.id + ".html";
       profile.className = "profile";
       popup.append(profile);
+    }
+    if (region.type==="historic") {
+      const story=text("a","Read the station story →");
+      story.className="profile";
+      story.href=base+"stations/"+p.id+".html";
+      popup.append(story);
     }
     if (region.stationSources) {
       for(const [title,url] of [["Station record ↗",region.stationSources[p.id]],["Historic OS at this site ↗","https://maps.nls.uk/geo/explore/#zoom=16&lat="+ll.lat+"&lon="+ll.lng+"&layers=6&b=1"]]){
@@ -523,7 +529,7 @@ async function start() {
     const q = search.value.toLowerCase().trim();
     results.replaceChildren();
     const matches = markers
-      .filter((m) => m.p.name.toLowerCase().replaceAll("’", "'").includes(q.replaceAll("’", "'")) || m.p.crs?.toLowerCase() === q)
+      .filter((m) => (m.p.id==="lor-canning" ? "Custom House Canning" : m.p.name).toLowerCase().replaceAll("’", "'").includes(q.replaceAll("’", "'")) || m.p.crs?.toLowerCase() === q)
       .slice(0, 15);
     for (const { p, ll, marker } of matches) {
       const b = text("button", p.name);

@@ -106,6 +106,11 @@ async function network(collections) {
           box.append(history);
         }
         for(const {r} of maps){
+          if(r.type==="historic"){
+            const story=text("a","Station story · "+r.name);
+            story.href="regions/"+r.id+"/stations/"+p.id+".html";
+            box.append(story);
+          }
           const link=text("a",r.name+" ↗");
           link.href="./?region="+r.id+"&station="+p.id;
           box.append(link);

@@ -145,3 +145,11 @@ The [Liverpool & Manchester](https://chrisoldnall.github.io/railway-atlas/?regio
 - [March 1831 handbill](https://commons.wikimedia.org/wiki/File:Liverpool_and_Manchester_Railway_1831_billboard.jpg) gives departures by class. The market-day exception applies only from Manchester on Tuesdays and Saturdays. Modelled running time is two hours. Stops describe the early corridor across several years.
 - [Overhead history](https://en.wikipedia.org/wiki/Liverpool_Overhead_Railway) gives running times. Paired starts are illustrative. The years field gives the first and last calendar year for each site. The map samples selected years and the 1893 view is restricted to the original section.
 - The H and O profile codes refer to these lines. Sources and individual image credits are in the portraits catalogue. New images are resized WebP copies.
+
+### Illustrated line and station histories
+
+The two historical collections publish a history.html reader and one chapter per site in travel order. The map, station directory and company pages link to them. For Eccles and Patricroft, the earlier regional pages remain available through the station chapters.
+
+Edit data/histories/lines.txt for line essays and the corresponding collection text file for station chapters. Each block begins with a site ID, heading, picture IDs and source IDs separated by vertical bars. Start a line essay with a dated subheading and first paragraph. Further lines are paragraphs. Station chapters use one date and paragraph per row. The source keys live in histories.py. Each station also links to its record in the region manifest. Photo credits in images.json follow the portraits schema and link back to the originals. Images are resized WebP copies.
+
+The lookup in fares.csv transcribes the second-class columns in pre-decimal pence. The 1831 handbill groups some localities differently by direction. Its tariff establishes names used in sales material, which can predate full station buildings.

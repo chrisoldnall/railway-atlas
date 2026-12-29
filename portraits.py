@@ -261,6 +261,9 @@ def build(stage,db):
         if key=='350':src.append(('ORR • Scottish route via Wigan','https://www.orr.gov.uk/sites/default/files/om/s22-ftpe-15th-sa-agreement.pdf#page=32'))
         sources=''.join(f'<a href="{esc(url)}">{esc(label)} ↗</a>' for label,url in src)
         data=json.dumps([paths[k] for k in r['legs']],ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+        reader = ''
+        if key in ('lm','lor','cars','planet','rocket'):
+            reader=f'<a href="../regions/{line}/history.html">Illustrated line history →</a>'
         target.write_text(f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Railway Atlas</title><link rel="stylesheet" href="../vendor/leaflet.css">
@@ -268,7 +271,7 @@ def build(stage,db):
 <header><a href="../">Railway Atlas</a><a href="../companies.html">Companies</a><a href="../trains.html">Trains</a></header>
 <main><a class="back" href="../{topic}.html">← All {topic}</a>
 <small>{esc(r['date'])}</small><h1>{title}</h1>
-<nav aria-label="On this page"><a href="#history">History</a><a href="#archive">Archive</a><a href="#identity">Colours &amp; identity</a><a href="#coverage">Map</a></nav>
+<nav aria-label="On this page">{reader}<a href="#history">History</a><a href="#archive">Archive</a><a href="#identity">Colours &amp; identity</a><a href="#coverage">Map</a></nav>
 <div class="columns"><article id="history">{body}</article>
 <aside id="archive"><h2>From the archive</h2>{photos}</aside></div>
 <section id="identity"><h2>Colours &amp; identity</h2>{paint}{badges}</section>

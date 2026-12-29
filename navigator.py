@@ -63,7 +63,7 @@ def build(stage):
         indexed.add(row['id'])
         key = row['region']
         routes = directory['collections'][key]['routes']
-        tags = [row['crs'], row['state'], *(routes.get(r, r) for r in row['routes'])]
+        tags = [row.get('alias',''), row['crs'], row['state'], *(routes.get(r, r) for r in row['routes'])]
         add(row['name'], 'Station', row['link'], key, ' '.join(filter(None, tags)), row['image'])
     names = {k: v['name'] for k, v in directory['collections'].items()}
     (stage / 'navigator.json').write_text(json.dumps([names, entries], ensure_ascii=False))

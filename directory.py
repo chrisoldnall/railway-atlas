@@ -1,10 +1,15 @@
 """Build the shared index from the same station records used by each map."""
 import json
+import histories
+from portraits import media
 from catalogue import pictures as photo_rows
 
 
 def build(out, db):
     records = []
+    alias = {k:v[0] for k,v in histories.fares().items()}
+    alias.update({'lor-canning':'Custom House', 'bury-lane':'Glazebury and Bury Lane', 'weaste':'Gortons Buildings', 'warrington-junction-earlestown':'Viaduct Newton Junction'})
+    pics = {**media(), **json.loads((histories.DATA/'images.json').read_text())}
     collections = {}
     for region, c in db.collections.items():
         meta, sites, routes = c.meta, c.sites, c.routes
@@ -12,6 +17,7 @@ def build(out, db):
         names.update(c.config.get('labels', {}))
         collections[region] = dict(name=meta['name'], category=meta['category'], subtitle=meta.get('subtitle',''), routes=names,
                                    views={i: meta['sections'][i][0] for i in meta.get('overview', []) if i})
+        stories = dict(histories.records(region)) if region in histories.LINES else {}
         for key, site in sites.items():
             p = site['properties']
             if p.get('kind') == 'landmark':
@@ -31,7 +37,11 @@ def build(out, db):
             image = folder + pictures[-1][1] if pictures else ''
             if profile:
                 link = folder + f'stations/{key}.html'
-            records.append(dict(id=key, name=p['name'], state=p['status'], region=region,
+            if key in stories:
+                link=f'regions/{region}/stations/{key}.html'
+                image=pics[stories[key][1][0]][0]
+                pictures=[]
+            records.append(dict(id=key, story=key in stories, alias=alias.get(key,''), name=p['name'], state=p['status'], region=region,
                                 routes=lines, link=link, time=p.get('time',''),
                                 crs=p.get('crs',''), period=p.get('period',''),
                                 os=bool(profile) or bool(p.get('archive')), image=image,

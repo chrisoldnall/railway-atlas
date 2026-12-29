@@ -18,6 +18,8 @@ function heritage(map, region, feature, markers, labels, locate) {
       '<option>Weekday</option><option>Manchester market day</option><option>Sunday</option>'}</select>
     <p>${docks ? 'Choose 1902 or 1910 to simulate a train each way. The clock shows elapsed time.' : 'Printed departures in both directions. Gold for first class, blue for second. Allow about two hours each way.'}</p>
     <div id="departures"></div>
+    ${docks?'':'<a href="regions/liverpool-manchester/history.html#fares">Look up an 1831 fare →</a>'}
+    <a href="regions/${region.id}/history.html">Illustrated history &amp; station stories →</a>
     <p>Estimated positions follow distance along the route. The replay omits station dwell times.</p>
     <a class="ridePhoto" href="companies/${docks?'liverpool-overhead':'liverpool-and-manchester'}.html#archive"><img src="portraits/${docks?'lor_0':'lm_0'}.webp" alt="${docks?'Electric train at Seaforth Sands':'Opening of the Liverpool and Manchester Railway'}"></a>
     <small>${docks?'<a href="https://commons.wikimedia.org/wiki/File:Seaforth_Sands_railway_station_1.jpg">Dr Neil Clifton</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>':'A. B. Clayton · public domain'}</small>
@@ -91,6 +93,11 @@ function heritage(map, region, feature, markers, labels, locate) {
   function select(){
     pause();map.closePopup();
     const year=+service.value;
+    if(docks){
+      const stop=stops.find(s=>s.p.id==="lor-canning");
+      stop.p.name=year && year<1947?"Custom House":"Canning";
+      stop.marker.getPopup().getContent().querySelector("strong").textContent=stop.p.name;
+    }
     const active=stops.filter(({p,marker})=>{
       const [from,to]=region.years?.[p.id]||[];
       const ok=!docks || !year || year>=from && year<=to;

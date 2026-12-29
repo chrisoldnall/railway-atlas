@@ -1,6 +1,6 @@
 async function directory() {
   const { records, collections } = await (
-    await fetch("directory.json?v=24")
+    await fetch("directory.json?v=25")
   ).json();
   const form = document.querySelector("form"),
     [search, route, status, photos] = form.elements;
@@ -57,7 +57,7 @@ async function directory() {
     a.dataset.state = r.state;
     const label = r.state === "open" ? "Open" : "Closed";
     const detail =
-      r.os && r.period
+      r.story ? "Read station history" : r.os && r.period
         ? r.period + " · OS map"
         : r.years.length
           ? r.years.join(" → ")
@@ -102,7 +102,7 @@ async function directory() {
       const f = photos.value;
       const visible =
         (!region || r.region === region) &&
-        (normal(r.name).includes(normal(search.value)) ||
+        (normal(r.name).includes(normal(search.value)) || normal(r.alias||"").includes(normal(search.value)) ||
           r.crs.toLowerCase() === search.value.trim().toLowerCase()) &&
         (!route.value ||
           r.routes.some((id) => r.region + "/" + id === route.value)) &&
@@ -110,7 +110,7 @@ async function directory() {
           status.value === r.state ||
           (status.value === "closed" && r.state !== "open")) &&
         (!f ||
-          f === String(r.years.length) ||
+          (f === "story" && r.story) || f === String(r.years.length) ||
           (f === "archive" && r.years.length === 2 && r.years[0] < 1990) ||
           (f === "os" && r.os));
       const key = r.id || r.link;

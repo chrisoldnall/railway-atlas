@@ -174,6 +174,34 @@ class CorridorTests(unittest.TestCase):
                    for f in c.sites.values()]
         self.assertEqual(indices, sorted(set(indices)))
 
+    def test_historical_readers(self):
+        import histories, tempfile, json
+        from pathlib import Path
+        images = json.loads((histories.DATA/'images.json').read_text())
+        for src,caption,url,author,licence in images.values():
+            self.assertTrue((ROOT/'web'/src).is_file())
+            self.assertTrue(caption and author and licence and url.startswith('https://commons.wikimedia.org/'))
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            histories.build(out, DB)
+            contents = ''
+            for region in histories.LINES:
+                folder = out/'regions'/region
+                guide = (folder/'history.html').read_text()
+                contents += guide
+                for key in DB.collections[region].sites:
+                    self.assertIn(f'stations/{key}.html',guide)
+                    page = (folder/'stations'/(key+'.html')).read_text()
+                    self.assertIn('Sources for this account',page)
+                    self.assertIn('figcaption',page)
+                    contents += page
+            for path,*_ in images.values():
+                self.assertIn(path,contents)
+        fares = histories.fares()
+        self.assertEqual(len(fares),16)
+        self.assertEqual(fares['huyton'],('Huyton Lane Gate',12,36))
+        self.assertEqual(set(fares)-DB.collections['liverpool-manchester'].sites.keys(),set())
+
     def test_heritage_services(self):
         for key in ('overhead', 'liverpool-manchester'):
             c = DB.collections[key]

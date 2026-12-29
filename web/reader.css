@@ -1,0 +1,22 @@
+.chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:10px;list-style:none;padding:0;margin-bottom:45px;counter-reset:chapter}
+.chapters a{display:block;height:100%;padding:14px 18px;border:1px solid #cbd7d0;border-radius:12px;text-decoration:none;background:#fffdf8;line-height:1.26}
+.chapters a:before{counter-increment:chapter;content:counter(chapter,decimal-leading-zero);float:right;font:600 13px system-ui;color:#627b78;margin:4px 0 4px 9px}
+.chapters a:hover{background:#e2efe8}
+.chapters small,.ticket a,.ticket label,.ticket output,details a,.next{display:block;margin:6px 0}
+article,aside,.columns>div{min-width:0}
+details,.ticket,.next{font:500 15px/1.5 system-ui;margin:20px 0}
+details{border-top:1px solid #cad7ce;padding-top:14px}
+summary{cursor:pointer;color:#14614f;font-weight:650}
+.ticket{border:1px dashed #a89977;background:#f7edd3;padding:18px;border-radius:12px}
+.ticket select{display:block;font:inherit;width:100%;color:inherit;background:white;border:1px solid #a89977;border-radius:6px;padding:9px;margin:8px 0}
+.ticket b{white-space:nowrap}
+figure img{max-height:440px;cursor:zoom-in}
+@media(max-width:750px){.columns>div{margin-top:20px}h1{font-size:clamp(34px,10vw,55px)}}
+
+.cover img{height:clamp(175px,46vw,390px);background:#f2efe3}
+@media(max-width:750px){
+ .stationText{display:flex;flex-direction:column}
+ .stationText aside{display:contents}
+ .stationText aside figure:first-child{order:-1}
+ .stationText aside figure:first-child img{max-height:275px}
+}

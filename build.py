@@ -13,6 +13,7 @@ import database
 import railway_guides
 import portraits
 import navigator
+import histories
 
 
 def mersey(c, target):
@@ -82,6 +83,8 @@ def build(root=ROOT):
         if (root / 'data' / 'portraits').is_dir():
             portraits.build(stage, db)
             (stage / 'guides.json').write_text(json.dumps(portraits.catalogue(), ensure_ascii=False))
+        if (root / 'data/histories').is_dir():
+            histories.build(stage, db)
         directory.build(stage, db)
         navigator.build(stage)
         (stage / 'regions.json').write_text(json.dumps(metadata, indent=2))

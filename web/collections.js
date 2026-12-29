@@ -125,7 +125,7 @@ async function preview(node, r) {
 }
 async function home() {
   const page = document.documentElement.dataset.page;
-  const collections = await read("regions.json?v=15");
+  const collections = await read("regions.json?v=16");
   if (!page) return network(collections.sort((a,b)=>a.category.localeCompare(b.category)));
   if (["companies","trains"].includes(page)) return guideDirectory(page,collections);
   const [title, description] = shelves[page];
@@ -152,6 +152,13 @@ async function home() {
         link.style.color = "#006954";
         links.append(link);
       }
+      if(r.type==="historic"){
+        const history=text("a","History →");
+        history.href="regions/"+r.id+"/history.html";
+        links.append(history);
+        links.style.flexWrap="wrap";
+        links.style.gap="12px";
+      }
       card.append(links);
     }
     if (r.guide) {
@@ -172,7 +179,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=15"),
+    read("regions.json?v=16"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({
