@@ -67,3 +67,5 @@ scot LMS_Royal_Scot_Class
 331 British_Rail_Class_331
 cars Liverpool_Overhead_Railway#Rolling_stock
 planet Planet_(locomotive)
+wh West_Highland_Railway
+wcr West_Coast_Railways

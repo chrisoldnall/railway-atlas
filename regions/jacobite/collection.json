@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "mallaig"
+  ],
+  "places": [
+    {
+      "id": "fort-william"
+    },
+    {
+      "id": "banavie"
+    },
+    {
+      "id": "corpach"
+    },
+    {
+      "id": "loch-eil-outward-bound"
+    },
+    {
+      "id": "locheilside"
+    },
+    {
+      "id": "glenfinnan"
+    },
+    {
+      "id": "lochailort"
+    },
+    {
+      "id": "beasdale"
+    },
+    {
+      "id": "arisaig"
+    },
+    {
+      "id": "morar"
+    },
+    {
+      "id": "mallaig"
+    }
+  ],
+  "timetables": [
+    "jacobite-2027"
+  ]
+}

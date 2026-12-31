@@ -17,7 +17,8 @@ def build(out, db):
         names.update(c.config.get('labels', {}))
         collections[region] = dict(name=meta['name'], category=meta['category'], subtitle=meta.get('subtitle',''), routes=names,
                                    views={i: meta['sections'][i][0] for i in meta.get('overview', []) if i})
-        stories = dict(histories.records(region)) if region in histories.LINES else {}
+        reader = meta.get('reader', region)
+        stories = dict(histories.records(reader)) if reader in histories.LINES else {}
         for key, site in sites.items():
             p = site['properties']
             if p.get('kind') == 'landmark':
@@ -38,7 +39,7 @@ def build(out, db):
             if profile:
                 link = folder + f'stations/{key}.html'
             if key in stories:
-                link=f'regions/{region}/stations/{key}.html'
+                link=f'regions/{reader}/stations/{key}.html'
                 image=pics[stories[key][1][0]][0]
                 pictures=[]
             records.append(dict(id=key, story=key in stories, alias=alias.get(key,''), name=p['name'], state=p['status'], region=region,

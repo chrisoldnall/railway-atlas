@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "renderer": "map",
+  "routes": [
+    "lochaber-east",
+    "mallaig"
+  ],
+  "places": [
+    {
+      "id": "corrour"
+    },
+    {
+      "id": "tulloch"
+    },
+    {
+      "id": "roy-bridge"
+    },
+    {
+      "id": "spean-bridge"
+    },
+    {
+      "id": "fort-william"
+    },
+    {
+      "id": "banavie"
+    },
+    {
+      "id": "corpach"
+    },
+    {
+      "id": "loch-eil-outward-bound"
+    },
+    {
+      "id": "locheilside"
+    },
+    {
+      "id": "glenfinnan"
+    },
+    {
+      "id": "lochailort"
+    },
+    {
+      "id": "beasdale"
+    },
+    {
+      "id": "arisaig"
+    },
+    {
+      "id": "morar"
+    },
+    {
+      "id": "mallaig"
+    }
+  ],
+  "timetables": []
+}

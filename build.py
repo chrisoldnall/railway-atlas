@@ -63,7 +63,7 @@ def build(root=ROOT):
     metadata = []
     for c in db.collections.values():
         meta = c.meta.copy()
-        if meta.get('type') == 'historic':
+        if meta.get('type') == 'historic' or (meta.get('type') == 'highland' and c.timetables):
             (meta['replay'],) = c.timetables.values()
         metadata.append(meta)
     out = root / '_site'

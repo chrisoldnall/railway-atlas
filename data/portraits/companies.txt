@@ -190,3 +190,15 @@ northern|Northern Rail · Serco and Abellio|2004–2016|LH|preston-bolton chat|S
 2015|Electric trains return from the south|Class 319s released from Thameslink began working between Liverpool and Manchester. Wiring the route through Chat Moss allowed a four-car electric train to take over diagrams previously worked by diesel units.
 2016|A brand that outlived the contract|Arriva took over in April. The familiar Northern name continued, making the small print on tickets and the precise version of the livery useful clues for dating photographs.
 A colourful fleet|A dark blue base and flowing purple and lilac shapes helped unify a fleet inherited from several operators.|202858 674488 b9a9d6
+
+wh|West Highland Railway|1889–1908|SJ|lochaber-east mallaig|The northern end of the original railway and its extension to the coast. The Fort William approach follows the present alignment.|wcr 156 five|fw
+1889|A railway into the Highlands|Parliament authorised a railway from the Clyde to Fort William. The North British Railway agreed to work it, giving the new company access to trains from Glasgow.
+1894|A terminus by the loch|Trains reached Fort William in August. Within a year a short branch to Banavie Pier offered a connection with steamers on the Caledonian Canal.
+1901–08|A harbour of its own|The extension to Mallaig opened in April 1901. The North British absorbed the company in 1908, bringing the owner and operator together.
+Reading the photographs|The route survived several changes of owner. The photographs show later operations on the railway the company built. The colours here are a map key.|146c65 e0c58e
+
+wcr|West Coast Railways|From 1995|JS|mallaig|The Jacobite steam excursion. Most of the stations shown are passed en route.|wh five|jac
+1984|British Rail tries a summer train|Diesels had taken over the ordinary passenger service. A summer steam working gave visitors a reason to make the return journey from Fort William in a single day.
+1995|The Jacobite name|West Coast Railways took on the operation and called the train The Jacobite. The train’s name belongs to the service. Different steam locomotives can head the same rake of coaches.
+2027 timetable|Two departures|The published programme pairs a morning round trip with an afternoon one in high season. Each train spends time at Mallaig before the run back to Fort William.
+Maroon coaches|Look along the curve behind the engine. The dark red coaches make the length of the train particularly easy to pick out against the hillside.|692030 d7b875

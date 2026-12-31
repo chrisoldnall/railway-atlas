@@ -78,7 +78,8 @@ async function preview(node, r) {
       .fitBounds(lines.flatMap(coords), { padding: [26, 24], animate: false });
   fit();
   new ResizeObserver(fit).observe(node);
-  if (r.type === "historic") { await sea(map, "regions/east-coast/"); } else if (r.type === "mainline") {
+  if (r.type === "highland") await sea(map,"regions/lochaber/");
+  else if (r.type === "historic") { await sea(map, "regions/east-coast/"); } else if (r.type === "mainline") {
     await sea(map, "regions/east-coast/");
   } else if (rail) await sea(map);
   else if (r.basemap)
@@ -89,7 +90,7 @@ async function preview(node, r) {
       color: line.properties.period === "current" ? r.colour || teal : amber,
       interactive: false,
     }).addTo(map);
-  const names = r.type === "historic" ? [lines[0].geometry.coordinates[0],lines[0].geometry.coordinates.at(-1)].map(([x,y],i)=>[y,x,r.subtitle.split(" → ")[i],i?"left":"right"]) : r.id === "west-coast"
+  const names = r.type === "highland" ? [[57.006,-5.83,"Mallaig"],[56.821,-5.105,"Fort William",r.replay?"left":"right"],...(r.replay?[]:[[56.76,-4.69,"Corrour","left"]])] : r.type === "historic" ? [lines[0].geometry.coordinates[0],lines[0].geometry.coordinates.at(-1)].map(([x,y],i)=>[y,x,r.subtitle.split(" → ")[i],i?"left":"right"]) : r.id === "west-coast"
     ? [[55.858,-4.258,"Glasgow"],[54.89,-2.933,"Carlisle"],[53.756,-2.708,"Preston"],[51.529,-.134,"London","left"]]
     : r.id === "preston-manchester"
     ? [[53.756,-2.708,"Preston"],[53.543,-2.633,"Wigan","left"],[53.57,-2.43,"Bolton"],[53.365,-2.273,"Airport"]]
@@ -125,7 +126,7 @@ async function preview(node, r) {
 }
 async function home() {
   const page = document.documentElement.dataset.page;
-  const collections = await read("regions.json?v=16");
+  const collections = await read("regions.json?v=17");
   if (!page) return network(collections.sort((a,b)=>a.category.localeCompare(b.category)));
   if (["companies","trains"].includes(page)) return guideDirectory(page,collections);
   const [title, description] = shelves[page];
@@ -137,7 +138,7 @@ async function home() {
     a.className = "collection";
     a.href = "./?region=" + r.id;
     const rail = ["corridor","mainline"].includes(r.type);
-    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${r.type==="historic" ? "Historic railway" : r.overview ? "Through service" : rail ? "Main line" : "Regional network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail ? "Follow the journey" : "Explore the network"} →</strong></div>`;
+    a.innerHTML = `<div class="preview" aria-hidden="true"></div><div class="intro"><small>${r.type==="historic" ? "Historic railway" : r.id==="jacobite" ? "Steam excursion" : r.overview ? "Through service" : rail ? "Main line" : "Regional network"}</small><h2>${r.name}</h2><b class="endpoints">${r.subtitle || ""}</b><p>${r.description}</p><strong>${rail || r.category==="routes" ? "Follow the journey" : "Explore the network"} →</strong></div>`;
     const card = document.createElement("div");
     card.style.cssText = "display:flex;flex-direction:column;gap:12px";
     a.style.flex = "auto";
@@ -179,7 +180,7 @@ async function corridor(r) {
   const [tracks, sites, regions] = await Promise.all([
     read(root + "routes.geojson"),
     read(root + "stations.geojson?v=14"),
-    read("regions.json?v=16"),
+    read("regions.json?v=17"),
   ]);
   const [main, old] = tracks.features.map(coords);
   const places = sites.features.map((f) => ({

@@ -21,6 +21,9 @@ def build(stage):
     add('All stations', 'Station', 'stations.html', '', 'directory')
     for key, info in directory['collections'].items():
         add(info['name'], 'Map', '?region=' + key, key, 'network route ' + info['subtitle'])
+        if key == 'jacobite':
+            add('Glenfinnan Viaduct', 'Map', '?region=jacobite&focus=viaduct', key,
+                'Harry Potter Hogwarts Express Glenfinan steam train West Highland Line', 'highlands/wh25.webp')
         for section, title in info['views'].items():
             add(title, 'Map', f'?region={key}&section={section}', key, 'journey section')
     if (stage / "guides.json").exists():

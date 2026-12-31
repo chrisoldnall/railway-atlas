@@ -1,0 +1,35 @@
+{
+  "category": "regions",
+  "name": "Lochaber",
+  "subtitle": "Corrour · Fort William · Mallaig",
+  "description": "Trace the West Highland Line off Rannoch Moor, through the Great Glen and out to the islands’ ferry port.",
+  "type": "highland",
+  "colour": "#146c65",
+  "priority": [
+    "fort-william",
+    "mallaig",
+    "glenfinnan",
+    "corrour",
+    "spean-bridge",
+    "arisaig"
+  ],
+  "guide": "../lochaber/history.html",
+  "guideTitle": "West Highland railway history",
+  "stationSources": {
+    "corrour": "https://en.wikipedia.org/wiki/Corrour_railway_station",
+    "tulloch": "https://en.wikipedia.org/wiki/Tulloch_railway_station",
+    "roy-bridge": "https://en.wikipedia.org/wiki/Roy_Bridge_railway_station",
+    "spean-bridge": "https://en.wikipedia.org/wiki/Spean_Bridge_railway_station",
+    "fort-william": "https://en.wikipedia.org/wiki/Fort_William_railway_station",
+    "banavie": "https://en.wikipedia.org/wiki/Banavie_railway_station",
+    "corpach": "https://en.wikipedia.org/wiki/Corpach_railway_station",
+    "loch-eil-outward-bound": "https://en.wikipedia.org/wiki/Loch_Eil_Outward_Bound_railway_station",
+    "locheilside": "https://en.wikipedia.org/wiki/Locheilside_railway_station",
+    "glenfinnan": "https://en.wikipedia.org/wiki/Glenfinnan_railway_station",
+    "lochailort": "https://en.wikipedia.org/wiki/Lochailort_railway_station",
+    "beasdale": "https://en.wikipedia.org/wiki/Beasdale_railway_station",
+    "arisaig": "https://en.wikipedia.org/wiki/Arisaig_railway_station",
+    "morar": "https://en.wikipedia.org/wiki/Morar_railway_station",
+    "mallaig": "https://en.wikipedia.org/wiki/Mallaig_railway_station"
+  }
+}

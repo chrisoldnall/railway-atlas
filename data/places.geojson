@@ -3798,6 +3798,246 @@
           53.4772
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corrour",
+        "name": "Corrour",
+        "status": "open",
+        "crs": "CRR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.690624,
+          56.760243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tulloch",
+        "name": "Tulloch",
+        "status": "open",
+        "crs": "TUL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7012,
+          56.884093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "roy-bridge",
+        "name": "Roy Bridge",
+        "status": "open",
+        "crs": "RYB"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.837588,
+          56.888428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "spean-bridge",
+        "name": "Spean Bridge",
+        "status": "open",
+        "crs": "SBR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.921498,
+          56.889893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fort-william",
+        "name": "Fort William",
+        "status": "open",
+        "crs": "FTW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.1047,
+          56.8207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "banavie",
+        "name": "Banavie",
+        "status": "open",
+        "crs": "BNV"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.096066,
+          56.843856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corpach",
+        "name": "Corpach",
+        "status": "open",
+        "crs": "CPA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.122106,
+          56.842753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "loch-eil-outward-bound",
+        "name": "Loch Eil Outward Bound",
+        "status": "open",
+        "crs": "LHE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.19291,
+          56.855357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "locheilside",
+        "name": "Locheilside",
+        "status": "open",
+        "crs": "LCS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.290318,
+          56.855935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "glenfinnan",
+        "name": "Glenfinnan",
+        "status": "open",
+        "crs": "GLF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.449489,
+          56.872511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lochailort",
+        "name": "Lochailort",
+        "status": "open",
+        "crs": "LCL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663356,
+          56.881394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beasdale",
+        "name": "Beasdale",
+        "status": "open",
+        "crs": "BSL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.763993,
+          56.90005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "arisaig",
+        "name": "Arisaig",
+        "status": "open",
+        "crs": "ARG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.839506,
+          56.912973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "morar",
+        "name": "Morar",
+        "status": "open",
+        "crs": "MRR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.822092,
+          56.969013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mallaig",
+        "name": "Mallaig",
+        "status": "open",
+        "crs": "MLG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.830328,
+          57.00554
+        ]
+      }
     }
   ]
 }

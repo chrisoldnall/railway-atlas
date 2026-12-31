@@ -76,7 +76,7 @@ async function network(collections) {
   el("toggleLayers").onclick=()=>expand(!panel.classList.contains("opened"));
   el("netFit").onclick=()=>{expand(false);map.closePopup();fit(all);};
   map.on("click",()=>expand(false));
-  const priority = ["glasgow-central","edinburgh-waverley","newcastle","carlisle","preston","york",
+  const priority = ["fort-william","mallaig","glenfinnan","glasgow-central","edinburgh-waverley","newcastle","carlisle","preston","york",
     "liverpool-central","manchester-airport","crewe","london-euston","peterborough","rugby","doncaster","lancaster","southport"];
   const stationLayer=L.layerGroup().addTo(map);
   const labels=L.layerGroup().addTo(map);
@@ -106,7 +106,7 @@ async function network(collections) {
           box.append(history);
         }
         for(const {r} of maps){
-          if(r.type==="historic"){
+          if(r.type==="historic" || r.id==="lochaber"){
             const story=text("a","Station story · "+r.name);
             story.href="regions/"+r.id+"/stations/"+p.id+".html";
             box.append(story);

@@ -114,7 +114,7 @@ async function basemap(base, spec) {
   return { layer, places };
 }
 async function start() {
-  const regions = await read("regions.json?v=16");
+  const regions = await read("regions.json?v=17");
   const region =
     regions.find(
       (r) => r.id === new URLSearchParams(location.search).get("region"),
@@ -126,7 +126,8 @@ async function start() {
     (location.search = "?region=" + e.target.value);
   const mainline = region.type === "mainline";
   const base = "regions/" + region.id + "/";
-  if (mainline) document.documentElement.style.setProperty("--rail",region.colour);
+  const highland = region.type === "highland";
+  if (mainline || highland) document.documentElement.style.setProperty("--rail",region.colour);
   document.querySelector("h1").textContent = region.name;
   document.title = region.name + " · Railway Atlas";
   el("description").textContent = region.description || "";
@@ -171,7 +172,7 @@ async function start() {
     const narrow = map.getSize().x < 550;
     map.fitBounds(bounds, {
       paddingTopLeft: [narrow ? 22 : 90, 86],
-      paddingBottomRight: [narrow ? 24 : 90, region.type==="historic"?115:76],
+      paddingBottomRight: [narrow ? 24 : 90, highland && region.replay ? 150 : region.type==="historic" ? 115 : 76],
       maxZoom: 16,
       animate: false,
     });
@@ -217,12 +218,12 @@ async function start() {
         console.warn(error);
         layerMode(true);
       });
-  } else if (mainline) {
+  } else if (mainline || highland) {
     map.setMinZoom(Math.floor(map.getZoom()));
     map.setMaxZoom(19);
     map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a>');
-    sea(map, "regions/east-coast/").catch(console.warn);
-    const detail = () => layerMode(map.getZoom() >= 8);
+    sea(map, highland ? "regions/lochaber/" : "regions/east-coast/").catch(console.warn);
+    const detail = () => layerMode(map.getZoom() >= (highland ? 12 : 8));
     map.on("zoomend", detail);
     detail();
   } else {
@@ -325,10 +326,10 @@ async function start() {
       profile.className = "profile";
       popup.append(profile);
     }
-    if (region.type==="historic") {
+    if (highland || region.type==="historic") {
       const story=text("a","Read the station story →");
       story.className="profile";
-      story.href=base+"stations/"+p.id+".html";
+      story.href=(region.reader ? "regions/"+region.reader+"/" : base)+"stations/"+p.id+".html";
       popup.append(story);
     }
     if (region.stationSources) {
@@ -358,6 +359,11 @@ async function start() {
       [0, h - 76, 165, h],
       [0, h - 22, w, h],
     ];
+    if (highland) {
+      const bridge=map.latLngToContainerPoint([56.876285,-5.431914]);
+      taken.push([bridge.x-18,bridge.y-15,bridge.x+18,bridge.y+15]);
+      if(region.replay)taken.push([0,h-140,w,h]);
+    }
     const visible = markers.filter(m => map.hasLayer(m.marker) && (!mainline || zoom >= 8 || priority.includes(m.p.id)));
     for (const { ll } of visible) {
       const { x, y } = map.latLngToContainerPoint(ll);
@@ -373,6 +379,7 @@ async function start() {
             [-width / 2 - 7, 0],
             [0, 21],
             [0, -21],
+            ...(highland && name==="Glenfinnan" ? [[0,34],[0,-34]] : []),
           ]
         : [[0, 0]]) {
         let l = x + dx - width / 2,
@@ -454,13 +461,16 @@ async function start() {
   if (region.type==="historic") {
     reveal=heritage(map,region,lines.features[0],markers,updateLabels,locate);
   } else renderRoutes();
+  if (highland) highlands(map,region,lines.features,points.features,locate,filter);
   function locate(id) {
     const stop = markers.find(m => m.p.id === id);
     if (!stop) return;
     panel(false);
+    if (highland && !map.hasLayer(stop.marker)) filter("all");
     map.setView(stop.ll, 13, {animate:false});
     stop.marker.openPopup();
     const url = new URL(location.href);
+    url.searchParams.delete("focus");
     url.searchParams.set("station", id);
     history.replaceState(null, "", url);
   }
@@ -515,7 +525,7 @@ async function start() {
   }
   const selected = new URLSearchParams(location.search).get("station");
   const target = markers.find((m) => m.p.id === selected);
-  if (target && mainline) locate(selected);
+  if (target && (mainline || highland)) locate(selected);
   else if (target) {
     map.setView(target.ll, 16, { animate: false });
     target.marker.openPopup();
@@ -537,7 +547,7 @@ async function start() {
         hide();
         search.blur();
         search.value = "";
-        if (mainline) return locate(p.id);
+        if (mainline || highland) return locate(p.id);
         if (!map.hasLayer(marker)) reveal ? reveal() : filter("all");
         map.setView(ll, 16, { animate: false });
         marker.openPopup();

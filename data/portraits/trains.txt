@@ -130,7 +130,7 @@ duchess|LMS Princess Coronation Class|1937–1964|W|wcml|London to Glasgow via C
 1964–2009|A transformation in preservation|The last examples retired as electric working spread north from London. Duchess of Hamilton later regained a streamlined casing for exhibition, allowing two very different outlines to be compared on the same locomotive.
 Blue and crimson|The first streamlined engines wore blue with silver lines. A later group carried crimson lake with gold stripes. British Railways used green and later maroon on members of the class.|21477d c8ced4 822239
 
-five|LMS Black Five|1934–1968|WL|shap preston-wigan|Representative North West main-line sections for a class that also worked secondary lines widely.|lms jub nine|preston
+five|LMS Black Five|From 1934|WLJS|shap preston-wigan mallaig|North West examples and preserved Black Fives working The Jacobite in Scotland.|lms jub nine wcr|preston
 1934|One engine for two jobs|Stanier designed a two-cylinder 4-6-0 that could haul a goods train and then a passenger working. Wheels large enough for reasonable speed still left the engine useful for starting heavy loads.
 1948–51|Building through nationalisation|Orders continued after British Railways took over. By the end of construction 842 had been built, with variations in boilers, bearings and valve gear that reward a close look at photographs.
 1968|Steam’s final Sunday|Black Fives worked sections of the Fifteen Guinea Special in August. Their presence on the last British Rail standard-gauge steam excursion of the era reflected how long ordinary mixed-traffic engines had remained useful.
@@ -178,7 +178,7 @@ A long paint history|Two-tone green gave way to blue. Later InterCity and Railfr
 2020|The last diagrams|New electric and diesel units and transfers of older stock finally allowed withdrawal. Several Pacers went to community projects, where a complete carriage could become a classroom or meeting space.
 Local colours|The orange and brown associated with Greater Manchester gave way on many services to the blues and purples of later Northern operators.|df7229 6b3921 393569
 
-156|Class 156 · Super Sprinter|From 1987|LR|preston-bolton|A North West example of a much wider regional network.|142 northern 331|preston
+156|Class 156 · Super Sprinter|From 1987|LRS|preston-bolton lochaber-east mallaig|Examples on both the Bolton corridor and the West Highland Line.|142 northern 331|preston
 1987–89|A regional workhorse|Metro-Cammell built 114 two-car sets. Each vehicle carried an engine beneath the floor and rode on bogies. End gangways let passengers and staff move between coupled units.
 1989 onwards|Changing regions|The same design could cover local stopping trains and long journeys across rural Scotland. Single-leaf doors near the ends left a relatively uninterrupted saloon for passengers spending several hours aboard.
 2010s|Making room|Accessibility work on surviving sets introduced larger toilets and improved passenger information. The space needed for a wheelchair and turning circle changed the internal layout even where the exterior looked familiar.

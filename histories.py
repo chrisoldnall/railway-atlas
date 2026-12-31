@@ -6,8 +6,15 @@ import json
 from portraits import media, figure
 
 DATA = Path(__file__).parent/'data/histories'
-LINES = {'liverpool-manchester':'liverpool-and-manchester', 'overhead':'liverpool-overhead'}
+LINES = {'lochaber':'west-highland', 'liverpool-manchester':'liverpool-and-manchester', 'overhead':'liverpool-overhead'}
 SOURCES = {
+    'wh': ('West Highland Railway · construction history and bibliography','https://en.wikipedia.org/wiki/West_Highland_Railway'),
+    'fw': ('Friends of the West Highland Lines · Fort William','https://westhighlandline.org.uk/fort-william/2/'),
+    'nr': ('Network Rail · Glenfinnan Viaduct and the horse in the pier','https://www.networkrail.co.uk/stories/film-the-magic-of-the-glenfinnan-viaduct'),
+    'bridge': ('Glenfinnan Viaduct · structure and engineering references','https://en.wikipedia.org/wiki/Glenfinnan_Viaduct'),
+    'jac': ('West Coast Railways · the journey','https://westcoastrailways.co.uk/jacobite/steam-train-trip'),
+    'steam': ('The Jacobite · service history and references','https://en.wikipedia.org/wiki/The_Jacobite_(steam_train)'),
+    'times': ('West Coast Railways · published timetable','https://westcoastrailways.co.uk/jacobite/timetables'),
     'bill': ('Liverpool & Manchester Railway · March 1831 passenger notice', 'https://commons.wikimedia.org/wiki/File:Liverpool_and_Manchester_Railway_1831_billboard.jpg'),
     'points': ('Rainhill Railway & Heritage Society · engineering and landmarks','https://www.rainhilltrials.org/lm-points-of-interest.html'),
     'trials': ('Rainhill Railway & Heritage Society · station chronology','https://www.rainhilltrials.org/lm-stations.html'),
@@ -93,10 +100,15 @@ def build(stage, db):
         stops={k:esc(v['properties']['name']) for k,v in route.sites.items()}
         prefix='../../'
         history=f'<a href="{prefix}?region={region}" class="back">← Route map &amp; replay</a><small>Illustrated line history</small><h1>{esc(name)}</h1>'
+        if region=='lochaber':
+            history=history.replace('Route map &amp; replay','Lochaber map')
         history+=f'<nav><a href="#stations">{len(stops)} station stories</a><a href="../../companies/{company}.html">Company archive</a><a href="../../trains.html?collection={region}">Trains</a>'
         if region=='liverpool-manchester':
             history+='<a href="#fares">1831 fares</a>'
         cover = 'lm_0' if region=='liverpool-manchester' else 'lor_5'
+        if region=='lochaber':
+            cover='wh25'
+            history+='<a href="../../?region=jacobite">Replay The Jacobite →</a>'
         history+='</nav><div class="cover">'+figure(images[cover],prefix).replace('loading="lazy"','loading="eager"')+'</div><ol class="chapters">'
         sections=''
         for key,(heading,pics,refs,rows) in chapters:
@@ -123,6 +135,8 @@ def build(stage, db):
 <a href="https://maps.nls.uk/geo/explore/#zoom=16&amp;lat={y}&amp;lon={x}&amp;layers=6&amp;b=1">Historic OS map ↗</a>
 <a href="../history.html">Read the line history</a></nav><div class="columns stationText"><article>'''
 
+            if region=='lochaber' and key in db.collections['jacobite'].sites:
+                body=body.replace('</nav>',f'<a href="../../../?region=jacobite&amp;station={key}">The Jacobite map</a></nav>')
             for row in rows:
                 when,copy=row.split('|')
                 body+=f'<section><small>{esc(when)}</small><p>{esc(copy)}</p></section>'

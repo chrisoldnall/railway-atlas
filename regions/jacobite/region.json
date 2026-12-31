@@ -1,0 +1,32 @@
+{
+  "reader": "lochaber",
+  "category": "routes",
+  "name": "The Jacobite",
+  "subtitle": "Fort William → Mallaig",
+  "description": "Follow the steam train over Glenfinnan Viaduct to the fishing port of Mallaig. Replay a summer day in 2027.",
+  "type": "highland",
+  "colour": "#a33436",
+  "priority": [
+    "fort-william",
+    "mallaig",
+    "glenfinnan",
+    "corrour",
+    "spean-bridge",
+    "arisaig"
+  ],
+  "guide": "../lochaber/history.html",
+  "guideTitle": "West Highland railway history",
+  "stationSources": {
+    "fort-william": "https://en.wikipedia.org/wiki/Fort_William_railway_station",
+    "banavie": "https://en.wikipedia.org/wiki/Banavie_railway_station",
+    "corpach": "https://en.wikipedia.org/wiki/Corpach_railway_station",
+    "loch-eil-outward-bound": "https://en.wikipedia.org/wiki/Loch_Eil_Outward_Bound_railway_station",
+    "locheilside": "https://en.wikipedia.org/wiki/Locheilside_railway_station",
+    "glenfinnan": "https://en.wikipedia.org/wiki/Glenfinnan_railway_station",
+    "lochailort": "https://en.wikipedia.org/wiki/Lochailort_railway_station",
+    "beasdale": "https://en.wikipedia.org/wiki/Beasdale_railway_station",
+    "arisaig": "https://en.wikipedia.org/wiki/Arisaig_railway_station",
+    "morar": "https://en.wikipedia.org/wiki/Morar_railway_station",
+    "mallaig": "https://en.wikipedia.org/wiki/Mallaig_railway_station"
+  }
+}

@@ -7,9 +7,9 @@ import railway_guides as g
 import guide
 
 DATA = Path(__file__).parent / 'data' / 'portraits'
-MAPS = dict(H='liverpool-manchester', O='overhead', M='liverpool', E='east-coast', W='west-coast',
+MAPS = dict(J='jacobite', S='lochaber', H='liverpool-manchester', O='overhead', M='liverpool', E='east-coast', W='west-coast',
             R='anglo-scottish', L='preston-manchester')
-SLUGS = dict(
+SLUGS = dict(wh='west-highland', wcr='west-coast-railways',
     lm='liverpool-and-manchester',
     gj='grand-junction',
     lnwr='lnwr',
@@ -39,7 +39,7 @@ nu='north-union', bp='bolton-and-preston', lc='lancaster-and-carlisle',
     tp='transpennine-trains', ne='lner', av='avanti-west-coast',
     jub='jubilee', a1='gresley-a1', a3='gresley-a3')
 SLUGS.update({'1904':'southport-electrics', '4472':'flying-scotsman','350':'class-350-4'})
-PHOTOS = {
+PHOTOS = {'wh':'wh15 wh23', 'wcr':'wh24 wh25',
     'lm':'lm_0 lm_4 lm_3 lm_8',
     'gj':'gj_0 lm_0',
     'lnwr':'lnwr_0',
@@ -90,6 +90,8 @@ PHOTOS = {
     '800':'8000 ne1', '801':'8010 8015', '777':'7773 777',
 }
 SOURCES = {
+ 'fw':('Friends of the West Highland Lines · Fort William','https://westhighlandline.org.uk/fort-william/2/'),
+ 'jac':('West Coast Railways · The Jacobite','https://westcoastrailways.co.uk/jacobite/steam-train-trip'),
  'museum':('Science and Industry Museum · Liverpool Road','https://www.scienceandindustrymuseum.org.uk/sites/default/files/2023-07/2703_REV_MAN_Move-LPG_DIGITAL_AW-compressed.pdf#page=14'),
  'lm':('Liverpool & Manchester · opening print','https://collection.sciencemuseumgroup.org.uk/objects/co65572'),
  'dock':('Class 507 Preservation Society · Overhead','https://www.class507.org.uk/railway200/liverpool-overhead-railway/'),
@@ -114,6 +116,7 @@ SOURCES = {
 
 def media():
     result = json.loads((DATA/'media.json').read_text())
+    result.update(json.loads((DATA/'highlands.json').read_text()))
     for k,(file,caption,name,author,cc) in g.pictures.items():
         if file.startswith('../../'):
             src = file[6:]
@@ -182,7 +185,7 @@ SLICES = {
  'walton':('ormskirk','walton','ormskirk'), 'kirkby-old':('kirkby','sandhills','kirkby'),
  'wigan-lancaster':('wcml','wigan-north-western','lancaster'),
 }
-LABELS = {'liverpool-manchester':'Crown Street to Liverpool Road', 'overhead':'Seaforth Sands to Dingle', 'via-wigan':'Edinburgh via Wigan','bolton':'Edinburgh via Bolton',
+LABELS = {'mallaig':'Fort William to Mallaig','lochaber-east':'Corrour to Fort William','liverpool-manchester':'Crown Street to Liverpool Road', 'overhead':'Seaforth Sands to Dingle', 'via-wigan':'Edinburgh via Wigan','bolton':'Edinburgh via Bolton',
  'trunk':'Hunts Cross to Sandhills','exchange':'Exchange approach','central':'Central to Lord Street',
  'kirkby':'Headbolt Lane branch','southport':'Southport branch','ormskirk':'Ormskirk branch',
  'local-bolton':'Preston to the airport','wcml':'West Coast trunk','ecml':'East Coast trunk'}

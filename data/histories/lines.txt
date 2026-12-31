@@ -53,3 +53,22 @@ In 1902 the end-to-end trip could take 22 minutes. From 1908 a slower run took a
 lor-princes-dock|The cost of keeping the deck in service|lor-7 x14-0|sub soc
 1940–57|Repair, closure and demolition|The Blitz brought the importance of access to the docks into sharp focus. Bomb damage was repaired to keep trains moving, although Princes Dock never reopened. Investment in rolling stock continued. By 1955 eight of nineteen three-car sets had been modernised. A passenger stepping into a refurbished train might have had little reason to suspect how close the railway was to closure.
 The company faced a much larger bill beneath the rails. Renewing the deck plates was estimated at about £2 million. Appeals to the city and the Dock Board failed to secure the necessary support. The last regular trains ran on 30 December 1956. Attempts to save the line continued into 1957 before dismantling began in September. A few pieces fixed to dock walls outlived the stations they had supported.
+
+lochaber|Why stop at Fort William?|wh22 wh15|wh fw
+1889–95|The first West Highland line|In January 1889 a small party including the contractor Robert McAlpine set out on foot from Spean Bridge to inspect the country the railway would cross. On the map the hardest part of their journey lies south of Tulloch, where the railway climbs towards the open ground of Rannoch Moor.
+An early scheme looked beyond Fort William to a harbour at Roshven. Opposition helped remove that section from the parliamentary proposal. The railway authorised in August 1889 therefore ended at Fort William. On 7 August 1894 the North British Railway began working trains into a terminus squeezed between the town and Loch Linnhe.
+The first step towards the coast was a short branch to Banavie Pier in June 1895. Its purpose was to meet canal steamers. Follow a train from Spean Bridge into Fort William and back out towards Banavie to see why the driver of a through train still has to change ends.
+
+glenfinnan|Concrete across the glen|wh20 wh21|nr bridge wh
+1897–1901|The Mallaig extension|A harbour with access to the fishing grounds and the islands gave the promoters a reason to push west again. The government helped pay for the line. Beyond Loch Eil the engineers faced a wide valley with a river at the bottom and a bend in the railway above it.
+Robert McAlpine’s contractors built a curve of 21 arches in mass concrete. The arches work in compression, carrying the load down through the piers. Look beneath them in the second photograph, then follow the bend on the map. The train is already turning towards the station as it crosses the River Finnan.
+For years people told a story about a horse and cart entombed in one of these piers. Radar investigations in 2001 put the accident on a different part of the journey. The evidence was at Loch nan Uamh Viaduct, further west towards Beasdale.
+
+fort-william|The railway gives way to a road|wh16 wh4|fw steam
+1967–75|Fort William waterfront|Regular steam working ended in 1967. The change from steam to diesel was soon followed by a change that affected every passenger walking into town. The station itself moved.
+In 1973 the loch wall still ran alongside the trains. There was little room for a larger station or a road on the same narrow shelf. British Rail brought the platforms back towards the approach tracks and opened the new terminus on 13 June 1975. The road took the waterfront. The atlas shows the replacement station.
+
+mallaig|A steam train returns to the coast|wh24 wh19|steam jac times nr
+1984 onwards|The Jacobite|British Rail’s Scottish operation brought summer steam back in 1984. A return ticket could now be a day out in its own right. The train ran as the West Highlander and later the Lochaber before West Coast Railways took over in 1995 and introduced the name The Jacobite.
+The Harry Potter films made the view of the Hogwarts Express on Glenfinnan Viaduct familiar around the world. The real train shares the single line with ordinary passenger services. A pause at Glenfinnan depends on the timetable, and the station is a separate place from the crossing seen on screen.
+Try the afternoon train in the 2027 replay. At 12.50 the morning passengers are already in Mallaig. Their return train leaves before the afternoon excursion arrives. Only the times at Fort William and Mallaig are published in this programme, so the map estimates progress between them.

@@ -1,0 +1,8 @@
+{
+  "source": "https://westcoastrailways.co.uk/jacobite/timetables",
+  "year": 2027,
+  "services": [
+    {"name":"Morning", "season":"5 April – 29 October", "times":[615,745,850,963]},
+    {"name":"Afternoon", "season":"3 May – 24 September", "times":[770,906,1020,1132]}
+  ]
+}

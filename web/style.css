@@ -1063,3 +1063,17 @@ body:has(#home) {
 #departures button {width:23%;margin:0 2% 5px 0;padding:8px 0;font-size:13px;color:#163847}
 #departures .first {background:#ffe5a1}
 #departures .second {background:#c4ecff}
+
+.highlandLinks {display:grid;gap:6px}
+.highlandLinks button,.highlandLinks a {text-align:left;background:#e4efeb;color:#07554c;padding:11px 12px;border-radius:10px;font:600 14px system-ui;text-decoration:none}
+.highlandLinks small {float:right}
+.arch {background:#843713;color:white;border:2px solid white;border-radius:8px;box-shadow:0 2px 6px #44201055;text-align:center;font:bold 17px/21px Georgia}
+.steam {position:absolute;bottom:23px;left:50%;transform:translateX(-50%);width:min(440px,96%);background:white;box-shadow:0 5px 24px #20393035;border-radius:18px;padding:10px 12px;font:600 13px system-ui;text-align:center}
+.steam div {display:flex;gap:7px;align-items:center;justify-content:space-between}
+.steam select,.steam button {padding:7px;border:0;background:#edf3ef;color:#154a41;border-radius:9px;font:inherit}
+.steam .play {background:#982e32;color:white;width:62px}
+.steam input {accent-color:#982e32;flex:1;min-width:0}
+.steam a {color:#086257}
+.steam output {font:bold 16px monospace}
+.steam div+div {margin:6px 0 2px}
+@media(max-width:420px){.steam{font-size:12px;padding:8px}.steam div{gap:3px}}
